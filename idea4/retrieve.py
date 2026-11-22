@@ -2,6 +2,7 @@
 
   CUDA_VISIBLE_DEVICES=0 python retrieve.py pages     # embeds every page of the sampled documents (cached)
   CUDA_VISIBLE_DEVICES=0 python retrieve.py queries   # embeds every query variant, scores all pages, writes out/partB/scores.jsonl
+  CUDA_VISIBLE_DEVICES=0 python retrieve.py pages --dataset longdocurl --docs all   # final phase: LongDocURL pages
 
 Query variants, per pool question (proposer/id_map.csv):
   q_text     the question as text
@@ -19,10 +20,10 @@ import pandas as pd
 import torch
 from PIL import Image
 
-from common import IDEA4, OUT, doc_stem, page_image_path
+from common import EMB_CACHE, IDEA4, OUT, doc_stem, page_image_path
 
 MODEL = "vidore/colqwen2.5-v0.2"
-EMB = IDEA4 / "cache" / "colqwen"
+EMB = EMB_CACHE  # cache/colqwen for mmlb; under STORE for --dataset longdocurl
 PDIR = IDEA4 / "proposer"
 RENDERS = IDEA4 / "renders"
 OUTB = OUT / "partB"
@@ -63,7 +64,9 @@ def embed_texts(model, proc, texts):
 def pages():
     model, proc = load_model()
     EMB.mkdir(parents=True, exist_ok=True)
-    for d in (OUT / "sample_docs.txt").read_text().split():
+    # --docs sample (default) | pool | all: reads out/<name>_docs.txt of the chosen dataset
+    docs_file = (sys.argv[sys.argv.index("--docs") + 1] if "--docs" in sys.argv else "sample") + "_docs.txt"
+    for d in (OUT / docs_file).read_text().split():
         path = EMB / f"{doc_stem(d)}.pt"
         if path.exists():
             continue
@@ -148,4 +151,4 @@ def queries():
 
 
 if __name__ == "__main__":
-    {"pages": pages, "queries": queries}[sys.argv[1]]()
+    {"pages": pages, "queries": queries}[sys.argv[1]]()  # retrieve.py pages --docs pool

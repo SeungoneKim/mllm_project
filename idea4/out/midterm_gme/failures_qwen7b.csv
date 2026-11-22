@@ -1,0 +1,49 @@
+pid,gold_type,prop_type,render,rank_question,rank_fuse_code,gold_page,winner_page,winner_types,gold_types,added_words,added_on_gold,added_on_winner,causes,question
+Q001,chart,chart,True,5,7,4,3,"chart,text","chart,text",10,2,3,look-alike page of the drawn type; added words match the winner more,list the top-3 models in Figure 3
+Q003,text,text,False,1,2,1,13,,,2,0,0,non-chart/table question,Who is the defendant of this case?
+Q008,figure,layout,True,17,18,20,1,text,"figure,text",6,0,0,type wrong; non-chart/table question,How many slides include more than one figure? Here don't consider the charts.  
+Q010,table,table,True,8,9,40,27,"table,text","table,text",2,0,1,look-alike page of the drawn type; added words match the winner more,"what is the change of  Best Buy's gross margins change from FY2022 to FY2021? Answer in percentage terms, round to 2 decimal places."
+Q013,figure,text,False,3,4,10,11,"figure,table,text","figure,text",1,0,0,question names a page number; type wrong; non-chart/table question; look-alike page of the drawn type,"How many dogs and cats are there in page 17? Please write the answer in list format, e.g., [""1"",""2""]"
+Q047,text,table,True,3,7,7,6,text,text,0,0,0,type wrong; non-chart/table question,What is the title of case study given under unit-8 in table?
+Q050,text,text,False,4,11,45,32,text,"table,text",17,7,10,non-chart/table question; look-alike page of the drawn type; added words match the winner more,how does Best Buy record Merchandise inventories?
+Q052,figure,text,False,12,15,17,10,"table,text",,11,0,0,question names a page number; type wrong; non-chart/table question; look-alike page of the drawn type,"How many ""Redacted"" signals in Page 0286 in all?"
+Q075,figure,figure,True,1,3,1,7,"figure,table,text","figure,text",28,3,6,non-chart/table question; look-alike page of the drawn type; added words match the winner more,How many green bars appear in Figure 1?
+Q077,chart,chart,True,1,2,6,7,"chart,text","chart,text",0,0,0,look-alike page of the drawn type,"At which step, the loss spikes when without QK-norm?"
+Q078,table,text,False,3,4,8,7,"chart,text","table,text",1,1,1,type wrong; look-alike page of the drawn type,Does llama-1 apply qknorm? Directly answer 'yse' or 'no'
+Q097,table,table,True,2,3,9,8,table,"table,text",5,1,0,look-alike page of the drawn type,Who are the non-executive and independent directors of GODFREY PHILLIPS INDIA LIMITED? Enumerate all of them in a list.
+Q098,figure,chart,True,1,2,6,15,"figure,text","figure,text",8,1,1,type wrong; non-chart/table question,"In the SnapNTell model architecture, what is the image used as an example input in the paper?"
+Q102,text,chart,True,4,11,47,40,"table,text",text,10,5,2,type wrong; non-chart/table question,what is advertsing expense of Neflix in FY 2015? Answer in millions
+Q114,figure,chart,True,1,2,2,7,"figure,text","figure,text",4,0,2,type wrong; non-chart/table question; added words match the winner more,What task is on the top of the planning branch of the tree?
+Q121,text,chart,True,5,6,54,40,"table,text",text,11,7,3,type wrong; non-chart/table question,what is operating leases occurred in FY 2015 for Netfilx?Answer in million.
+Q126,text,text,False,1,3,1,5,text,text,6,2,1,non-chart/table question; look-alike page of the drawn type,How many lines are highlighted in yellow on the first page? Give me an integer.
+Q131,text,chart,True,7,11,24,40,"table,text",table,11,3,2,type wrong; non-chart/table question,What amount did  personnel-related costs increase for Netfilx in 2015? Answer in millions.
+Q136,table,table,True,11,28,49,45,text,table,14,1,0,unclear,How many slots are missed in Table 21?
+Q138,figure,figure,True,27,39,77,19,"figure,table,text","figure,text",13,0,0,non-chart/table question; look-alike page of the drawn type,"What position is the man with the red shirt in the figure on the last page, directly answer 'bottom', 'middle' or 'top'?"
+Q143,table,table,True,5,6,6,12,figure,"figure,table,text",14,6,4,unclear,How much higher is the accuracy of PaLM-2L + RAG compared to PaLM-2L on TimeQA?
+Q144,chart,chart,True,1,4,2,13,"chart,table","table,text",3,0,2,look-alike page of the drawn type; added words match the winner more,"What are the years specified in the pie chart of the document? Format all of the years in a list like ['2006', '2007', '2011']"
+Q145,text,text,False,2,3,5,1,text,text,0,0,0,non-chart/table question; look-alike page of the drawn type,What date is mentioned at the beginning of page(1)? Format the date as YYYY-MM-DD
+Q147,figure,figure,True,9,12,10,1,"figure,other,text","figure,text",6,1,1,non-chart/table question; look-alike page of the drawn type,What is the name of the workspace shown as an example?
+Q157,text,chart,True,12,14,9,21,"chart,table,text",text,12,5,3,type wrong; non-chart/table question; look-alike page of the drawn type,What does Costco rely heavily on for its financial performance in FY2021?
+Q166,table,chart,True,4,6,19,21,"chart,table,text","table,text",12,4,5,type wrong; look-alike page of the drawn type; added words match the winner more,How many membership warehouses did COSTCO operate at 2021?
+Q171,layout,text,False,52,57,1,40,text,"figure,text",4,1,1,type wrong; non-chart/table question; look-alike page of the drawn type,What is NTU standing for in this guidebook?
+Q174,figure,figure,True,3,7,34,8,"figure,text","figure,text",3,0,0,non-chart/table question; look-alike page of the drawn type,What is the coffee brand name shown in figure of the document?
+Q177,chart,figure,True,13,19,14,43,chart,"figure,text",7,2,1,type wrong,"In Figure 9 including three subfigures, among six different methods, which one is the best?"
+Q179,layout,text,False,3,4,22,23,text,text,2,0,0,type wrong; non-chart/table question; look-alike page of the drawn type,The quote colored in blue is said by whom?
+Q187,figure,figure,True,3,6,1,39,"table,text","other,text",3,0,0,non-chart/table question,How many black arrows are part of the DISCIPLINED AGILE logo?
+Q195,figure,figure,True,4,6,3,15,"table,text","figure,text",4,0,0,non-chart/table question,How many cars appear on page three?
+Q196,text,text,False,1,2,1,12,"figure,text",,13,1,2,non-chart/table question; look-alike page of the drawn type; added words match the winner more,"Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?"
+Q201,text,text,False,24,26,25,27,"figure,text",figure,28,0,2,non-chart/table question; look-alike page of the drawn type; added words match the winner more,How many steps are needed to apply for housing and themed engagement communities?
+Q214,chart,chart,True,1,2,8,5,chart,"chart,text",8,0,0,look-alike page of the drawn type,"How many years have there been more than 4,000 births (thousands)?"
+Q227,figure,figure,True,2,3,22,21,"figure,text","figure,text",4,0,0,non-chart/table question; look-alike page of the drawn type,"In the photo provided by BRYAN VOON,  how many different people are there wearing glasses?"
+Q230,chart,chart,True,1,2,19,20,"table,text","table,text",21,7,6,unclear,"In the United States, which group has the highest proportion of people who believe that the U.S. will have less influence in world affairs after the coronavirus outbreak compared to before the outbreak?"
+Q238,figure,chart,True,12,13,4,19,"figure,table","figure,text",7,3,1,type wrong; non-chart/table question,"According to the definition in the paper, how many directed edges are there in a chain-type causal graph?"
+Q239,text,text,False,28,29,21,22,"figure,text","figure,text",3,1,0,non-chart/table question; look-alike page of the drawn type,List the STAFF MEMBERS IN the RESIDENCE HALL
+Q244,figure,figure,True,2,5,4,11,"figure,text","figure,text",11,4,4,non-chart/table question; look-alike page of the drawn type,"In figure 3, how many distinct icons are used?"
+Q247,text,text,False,1,2,11,12,text,text,1,0,0,non-chart/table question; look-alike page of the drawn type,What are the amounts on checks issued to the Mont Blanc company? Enumerate each amount within a list.
+Q258,text,text,False,1,3,1,9,text,text,2,0,1,non-chart/table question; look-alike page of the drawn type; added words match the winner more,What is the date of the document? Format your answer as YYYY-MM-DD.
+Q261,text,text,False,1,4,1,9,text,text,18,2,4,non-chart/table question; look-alike page of the drawn type; added words match the winner more,WHAT IS USCA CASE NUMBER?
+Q277,figure,chart,True,1,2,24,16,,"figure,other,text",10,2,1,type wrong; non-chart/table question,How many social media accounts might NUS Business School have?
+Q295,layout,table,False,2,3,3,9,"other,text",text,0,0,0,type wrong; non-chart/table question,What year is the report for?
+Q301,table,chart,True,2,3,38,39,,"table,text",8,1,1,type wrong,What is common equity  for COSTCO in FY2021? 
+Q302,layout,table,False,14,40,33,8,"other,text","figure,other,text",5,0,0,type wrong; non-chart/table question,What is the 8th (out of top10) findings listed in this presentation?
+Q303,figure,chart,True,2,3,7,6,"table,text","table,text",9,2,1,type wrong; non-chart/table question,What is the button to click for up-to-the-minute portfolio balances?

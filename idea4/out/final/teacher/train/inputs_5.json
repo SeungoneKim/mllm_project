@@ -1,0 +1,821 @@
+[
+ {
+  "id": "R0727",
+  "question": "What's name of the table at the page which contains a figure whose name is \"Evolution of total numbers of uses of animals between 2015 and 2018 within EU-28 and Norway\"?",
+  "document_type": "Research report / Introduction",
+  "pages": 103,
+  "inventory": "Contains charts on 17 pages (bar 15, pie or donut 5), tables on 65 pages, figures on 18 pages (other 16, diagram or flowchart 2), and text on 70 pages. Style: white, black, blue, bars, header."
+ },
+ {
+  "id": "R0728",
+  "question": "What are the key titles related to 'charity' across the document?",
+  "document_type": "Academic paper",
+  "pages": 103,
+  "inventory": "Contains no charts, tables on 55 pages, figures on 6 pages (screenshot 5, diagram or flowchart 1), and text on 91 pages. Style: black, white, orange, colorful, arabic."
+ },
+ {
+  "id": "R0729",
+  "question": "What is the largest expenditure item in the Ontario government budget?",
+  "document_type": "Brochure",
+  "pages": 56,
+  "inventory": "Contains charts on 2 pages (pie or donut 2, bar 1), tables on 9 pages, figures on 11 pages (illustration or icon 9, other 7, diagram or flowchart 2), and text on 54 pages. Style: white, black, teal, red, serif."
+ },
+ {
+  "id": "R0730",
+  "question": "List the mean and median number of clients that respondents have had who were buying or selling residential properties within the City of Ottawa boundary?",
+  "document_type": "Research report / Introduction",
+  "pages": 67,
+  "inventory": "Contains charts on 13 pages (pie or donut 9, bar 4), tables on 51 pages, figures on 1 page (photo 1), and text on 60 pages. Style: white, black, red, logo, blue."
+ },
+ {
+  "id": "R0731",
+  "question": "Which chapters detail experiments conducted on fish and frogs within the MistraPharma programme?",
+  "document_type": "Research report / Introduction",
+  "pages": 147,
+  "inventory": "Contains no charts, tables on 14 pages, figures on 64 pages (photo 62, diagram or flowchart 7, other 1, map 1), and text on 139 pages. Style: white, black, serif, standard, blue."
+ },
+ {
+  "id": "R0732",
+  "question": "What is defined as an action of a group G on an object A in a category C, as per Definition 4.5?",
+  "document_type": "Academic paper",
+  "pages": 147,
+  "inventory": "Contains no charts, tables on 30 pages, figures on 6 pages (diagram or flowchart 10), and text on 143 pages. Style: white, black, academic, standard, formatting."
+ },
+ {
+  "id": "R0733",
+  "question": "Which sections of the document discuss the perspectives and experiences of atheists and secularists?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Brochure",
+  "pages": 58,
+  "inventory": "Contains no charts, tables on 24 pages, figures on 30 pages (illustration or icon 31, photo 26), and text on 50 pages. Style: white, black, red, design, serif."
+ },
+ {
+  "id": "R0734",
+  "question": "Compare the number of inpatient beds for \"South Wing Phase 2\" and \"South Wing Phase l\". Which one has more beds?",
+  "document_type": "Administration/Industry file",
+  "pages": 66,
+  "inventory": "Contains no charts, tables on 56 pages, no figures, and text on 46 pages. Style: white, black, header, gray, simple."
+ },
+ {
+  "id": "R0736",
+  "question": "Which has the highest value of compressive strength among samples A, B, and C?\n(A). sample A\n(B). sample B\n(C). sample C\nChoose the letter name in front of the right option from A, B, C.",
+  "document_type": "Academic paper",
+  "pages": 52,
+  "inventory": "Contains charts on 3 pages (line 3, bar 1), tables on 17 pages, figures on 15 pages (photo 19, diagram or flowchart 7, other 2), and text on 42 pages. Style: white, blue, black, green, header."
+ },
+ {
+  "id": "R0738",
+  "question": "Enumerate all the titles that belong to 'Accounting Changes'.",
+  "document_type": "Financial report",
+  "pages": 71,
+  "inventory": "Contains no charts, tables on 48 pages, no figures, and text on 58 pages. Style: white, black, blue, header, serif."
+ },
+ {
+  "id": "R0739",
+  "question": "List names of the other tables at the page which contains a table whose name is \"Table 9.. General switching specifications (continued)\".",
+  "document_type": "Brochure",
+  "pages": 67,
+  "inventory": "Contains charts on 9 pages (line 10), tables on 60 pages, figures on 15 pages (diagram or flowchart 18, illustration or icon 1), and text on 65 pages. Style: white, black, monospace, blue, lines."
+ },
+ {
+  "id": "R0740",
+  "question": "Which sections delve into cultural histories and literary works?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Brochure",
+  "pages": 58,
+  "inventory": "Contains no charts, tables on 24 pages, figures on 30 pages (illustration or icon 31, photo 26), and text on 50 pages. Style: white, black, red, design, serif."
+ },
+ {
+  "id": "R0741",
+  "question": "Does financial aid have a significant impact on university access, yes or no?",
+  "document_type": "Research report / Introduction",
+  "pages": 64,
+  "inventory": "Contains charts on 1 page (scatter 1), tables on 15 pages, no figures, and text on 58 pages. Style: white, black, serif, teal, simple."
+ },
+ {
+  "id": "R0742",
+  "question": "Which tables provide detailed information on the pressure and leakage test procedures for pipes?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Guidebook",
+  "pages": 83,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 83 pages. Style: white, black, serif, stripes, red."
+ },
+ {
+  "id": "R0743",
+  "question": "Which tables outline the requirements for disinfection and flushing of pipelines?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Guidebook",
+  "pages": 83,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 83 pages. Style: white, black, serif, stripes, red."
+ },
+ {
+  "id": "R0744",
+  "question": "What is the total installed price for the Multi-Purpose Room?",
+  "document_type": "Brochure",
+  "pages": 77,
+  "inventory": "Contains charts on 3 pages (pie or donut 2, bar 2, other 1), tables on 31 pages, figures on 3 pages (illustration or icon 2, photo 1), and text on 68 pages. Style: white, black, serif, blue, professional."
+ },
+ {
+  "id": "R0745",
+  "question": "Identify and count the logos present within the Age-Related Degeneration Testing section.",
+  "document_type": "Tutorial/Workshop",
+  "pages": 118,
+  "inventory": "Contains charts on 3 pages (bar 2, pie or donut 2, line 1), tables on 21 pages, figures on 83 pages (photo 49, diagram or flowchart 39, screenshot 35, other 11, illustration or icon 10), and text on 82 pages. Style: blue, white, dark, medical, yellow."
+ },
+ {
+  "id": "R0746",
+  "question": "The document mention addressing the fairness issue of the \"benefiting conscientious objector\"-alternative service,yes or no?",
+  "document_type": "Academic paper",
+  "pages": 110,
+  "inventory": "Contains no charts, tables on 27 pages, no figures, and text on 108 pages. Style: white, black, serif, simple."
+ },
+ {
+  "id": "R0747",
+  "question": "Engine cylinders exposed to temperatures above 100°C for more than about 50 hours will cause dimensional shrinkage，yes or no？",
+  "document_type": "Academic paper",
+  "pages": 143,
+  "inventory": "Contains charts on 18 pages (line 11, bar 11), tables on 34 pages, figures on 52 pages (other 41, diagram or flowchart 39, photo 7, illustration or icon 4), and text on 129 pages. Style: white, black, serif, simple, lines."
+ },
+ {
+  "id": "R0748",
+  "question": "What are the overall dimensions of the tape and reel for TLV320AIC32IRHBR according to the provided tables?\n(A). diameter of 330.0mm, width of 12.4mm\n(B). diameter of 180.0mm, width of 12.4mm\n(C). diameter of 330.0mm, width of 10.4mm\n(D). diameter of 180.0mm, width of 10.4mm\nChoose the letter name in front of the right option from A, B, C, D.",
+  "document_type": "Brochure",
+  "pages": 82,
+  "inventory": "Contains charts on 3 pages (line 6), tables on 51 pages, figures on 29 pages (diagram or flowchart 34, illustration or icon 1), and text on 73 pages. Style: white, black, monospace, technical, sans-serif."
+ },
+ {
+  "id": "R0749",
+  "question": "Which sections provide information on the scope of work and civil engineering work for the project?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Administration/Industry file",
+  "pages": 115,
+  "inventory": "Contains no charts, tables on 69 pages, no figures, and text on 110 pages. Style: white, black, serif, simple, standard."
+ },
+ {
+  "id": "R0750",
+  "question": "What's name of the section that 'DIY Activities' belong to?",
+  "document_type": "Academic paper",
+  "pages": 128,
+  "inventory": "Contains charts on 5 pages (bar 8), tables on 29 pages, figures on 21 pages (diagram or flowchart 12, screenshot 11, other 9, photo 3, illustration or icon 2), and text on 105 pages. Style: white, black, simple, blue, serif."
+ },
+ {
+  "id": "R0753",
+  "question": "Where can we find information about the categories and APIs with their corresponding whitelists?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Academic paper",
+  "pages": 67,
+  "inventory": "Contains no charts, tables on 14 pages, figures on 18 pages (screenshot 20, diagram or flowchart 9, other 3), and text on 64 pages. Style: white, black, serif, red, monospace."
+ },
+ {
+  "id": "R0754",
+  "question": "What measurement technique is used to assess skin carotenoid status non-invasively?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 118,
+  "inventory": "Contains charts on 3 pages (bar 2, pie or donut 2, line 1), tables on 21 pages, figures on 83 pages (photo 49, diagram or flowchart 39, screenshot 35, other 11, illustration or icon 10), and text on 82 pages. Style: blue, white, dark, medical, yellow."
+ },
+ {
+  "id": "R0755",
+  "question": "List names of the figures at the page which contains a table whose name is \"Table 11. Debug trace operating behaviors\".",
+  "document_type": "Brochure",
+  "pages": 67,
+  "inventory": "Contains charts on 9 pages (line 10), tables on 60 pages, figures on 15 pages (diagram or flowchart 18, illustration or icon 1), and text on 65 pages. Style: white, black, monospace, blue, lines."
+ },
+ {
+  "id": "R0756",
+  "question": "List names of the other figures at the page which contains a figure whose name is \"Program and Financing Iin mllors st dallars)\".",
+  "document_type": "Financial report",
+  "pages": 130,
+  "inventory": "Contains no charts, tables on 92 pages, no figures, and text on 80 pages. Style: white, black, serif, standard, simple."
+ },
+ {
+  "id": "R0758",
+  "question": "What is the company's weighted average common shares outstanding, basic and diluted, for the three months ended April 30, 2021?\n(A). $37521 million\n(B). $41307 million\n(C). $37521 thousand\n(D). $41307 thousand\nChoose the letter name in front of the right option from A, B, C, D.",
+  "document_type": "Financial report",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 60 pages. Style: white, black, legal, document, formal."
+ },
+ {
+  "id": "R0759",
+  "question": "What is the highest value mentioned for \"tax year 2013 net assessed value\" ?",
+  "document_type": "Financial report",
+  "pages": 51,
+  "inventory": "Contains no charts, tables on 32 pages, no figures, and text on 49 pages. Style: white, black, blue, sans-serif, header."
+ },
+ {
+  "id": "R0760",
+  "question": "Which sections provide information on the training and outreach activities conducted for volunteers?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Guidebook",
+  "pages": 94,
+  "inventory": "Contains charts on 7 pages (bar 7, line 1), tables on 17 pages, figures on 53 pages (photo 60, other 21, map 10, screenshot 1), and text on 86 pages. Style: white, black, blue, dark, serif."
+ },
+ {
+  "id": "R0761",
+  "question": "Which year did the SAR Roundtable begin?",
+  "document_type": "Research report / Introduction",
+  "pages": 69,
+  "inventory": "Contains no charts, tables on 11 pages, figures on 16 pages (photo 18, illustration or icon 9, screenshot 1, map 1), and text on 64 pages. Style: black, white, orange, blue, logo."
+ },
+ {
+  "id": "R0764",
+  "question": "Which has higher total project costs between the Tree Growth Regulator project and the Earthing Information System project?",
+  "document_type": "Brochure",
+  "pages": 114,
+  "inventory": "Contains charts on 3 pages (line 2, bar 1), tables on 84 pages, figures on 21 pages (photo 9, illustration or icon 8, map 4, diagram or flowchart 3, screenshot 1, other 1), and text on 94 pages. Style: white, black, orange, sans-serif, design."
+ },
+ {
+  "id": "R0765",
+  "question": "Which town has the largest population in the Criestine Colonies?",
+  "document_type": "Guidebook",
+  "pages": 120,
+  "inventory": "Contains no charts, tables on 22 pages, figures on 46 pages (illustration or icon 47), and text on 104 pages. Style: white, black, serif, simple, illustration."
+ },
+ {
+  "id": "R0766",
+  "question": "Which section best matches the follwing description: \n<description>Divers organizations have suggested solutions to address policy incoherence, with the OECD identifying five key criteria for evaluating institutional and decision-making practices in sustainable development. These criteria emphasize the need for a common approach, clear commitment and direction, conducive conditions for integration, stakeholder participation in decision-making, and effective management of diverse knowledge and scientific inputs.</description>\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Research report / Introduction",
+  "pages": 70,
+  "inventory": "Contains charts on 1 page (bar 1), tables on 21 pages, figures on 2 pages (map 2), and text on 65 pages. Style: white, black, serif, blue, design."
+ },
+ {
+  "id": "R0767",
+  "question": "At 0.23s, what is the maximum velocity in the rigid wall bioprosthetic tissue valve model?\n(A). 1.31 m/s\n(B). 0.88 m/s\n(C). 1.05 m/s\n(D). 1.314 m/s\nChoose the letter name in front of the right option from A, B, C, D.",
+  "document_type": "Academic paper",
+  "pages": 119,
+  "inventory": "Contains charts on 11 pages (line 14, bar 1), tables on 12 pages, figures on 39 pages (diagram or flowchart 40, other 19, photo 3, illustration or icon 1), and text on 112 pages. Style: black, white, blue, red, lines."
+ },
+ {
+  "id": "R0768",
+  "question": "What was the total cash contribution by the company for employee post-retirement benefits in 2016?",
+  "document_type": "Financial report",
+  "pages": 71,
+  "inventory": "Contains no charts, tables on 48 pages, no figures, and text on 58 pages. Style: white, black, blue, header, serif."
+ },
+ {
+  "id": "R0769",
+  "question": "Which year did the defendant submit three original summonses in the High Court?",
+  "document_type": "Financial report",
+  "pages": 71,
+  "inventory": "Contains no charts, no tables, no figures, and text on 70 pages. Style: black, white, serif, simple, monospace."
+ },
+ {
+  "id": "R0770",
+  "question": "What is the maximum velocity magnitude observed at 0.23s in the rigid wall bioprosthetic tissue valve model？",
+  "document_type": "Academic paper",
+  "pages": 119,
+  "inventory": "Contains charts on 11 pages (line 14, bar 1), tables on 12 pages, figures on 39 pages (diagram or flowchart 40, other 19, photo 3, illustration or icon 1), and text on 112 pages. Style: black, white, blue, red, lines."
+ },
+ {
+  "id": "R0771",
+  "question": "What is the primary conclusion about the effectiveness of skin carotenoid status as a biomarker?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 118,
+  "inventory": "Contains charts on 3 pages (bar 2, pie or donut 2, line 1), tables on 21 pages, figures on 83 pages (photo 49, diagram or flowchart 39, screenshot 35, other 11, illustration or icon 10), and text on 82 pages. Style: blue, white, dark, medical, yellow."
+ },
+ {
+  "id": "R0772",
+  "question": "David Cairol and Judy Mowatt co-wrote \"Echoes From The Jungle\", yes or no?",
+  "document_type": "Guidebook",
+  "pages": 138,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 97 pages (photo 117, illustration or icon 51, other 4, screenshot 1), and text on 122 pages. Style: black, white, bold, vibrant, serif."
+ },
+ {
+  "id": "R0773",
+  "question": "What are the essential capacities of doctoral students according to the Assurance of Learning Standards?",
+  "document_type": "Guidebook",
+  "pages": 78,
+  "inventory": "Contains no charts, tables on 10 pages, no figures, and text on 77 pages. Style: white, black, serif, simple."
+ },
+ {
+  "id": "R0774",
+  "question": "What was the ratio of vacant properties to the total housing stock in the 1995 Census?",
+  "document_type": "Financial report",
+  "pages": 133,
+  "inventory": "Contains charts on 19 pages (line 19, bar 8), tables on 91 pages, figures on 2 pages (illustration or icon 1, other 1), and text on 117 pages. Style: black, white, light, blue, serif."
+ },
+ {
+  "id": "R0775",
+  "question": "In the Duffing oscillator example (Figure 25), what is the value of the grid resolution?",
+  "document_type": "Academic paper",
+  "pages": 55,
+  "inventory": "Contains charts on 4 pages (line 5), no tables, figures on 34 pages (diagram or flowchart 29, other 9), and text on 50 pages. Style: black, white, blue, lines, serif."
+ },
+ {
+  "id": "R0776",
+  "question": "Count the number of construction drawings specifically for \"Leonora\" across multiple pages.",
+  "document_type": "Academic paper",
+  "pages": 113,
+  "inventory": "Contains no charts, tables on 14 pages, figures on 77 pages (photo 67, illustration or icon 50, diagram or flowchart 9, other 1), and text on 99 pages. Style: white, black, simple, serif, illustration."
+ },
+ {
+  "id": "R0777",
+  "question": "Based on Tables 6.1, 6.2, and 6.3, what is the maximum glide range gain over the standard profile (in feet) achieved by the Grob and Blanik (flaps up and flaps down) at a 50 KTAS headwind?",
+  "document_type": "Academic paper",
+  "pages": 132,
+  "inventory": "Contains charts on 14 pages (line 10, scatter 4), tables on 28 pages, figures on 11 pages (diagram or flowchart 9, other 2), and text on 125 pages. Style: white, black, serif, monospace, simple."
+ },
+ {
+  "id": "R0778",
+  "question": "Which is the first step for the Pre-Construction process listed?\n(A). Discussion of administrative and operating procedures for the project.\n(B). Receiving written notice of approved construction plans eligible for Pre-Con Meeting.\n(C). Meeting with Town Engineer and officials discussing the process.\n(D). Approval of the construction plans, compliance with pre-construction requirements.\nSelect the letter number before the option as the final answer.",
+  "document_type": "Guidebook",
+  "pages": 92,
+  "inventory": "Contains no charts, tables on 77 pages, no figures, and text on 88 pages. Style: white, black, blue, header, formal."
+ },
+ {
+  "id": "R0779",
+  "question": "High-risk patients may transition to wet AMD at any time during the follow-up period, yes or no?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 118,
+  "inventory": "Contains charts on 3 pages (bar 2, pie or donut 2, line 1), tables on 21 pages, figures on 83 pages (photo 49, diagram or flowchart 39, screenshot 35, other 11, illustration or icon 10), and text on 82 pages. Style: blue, white, dark, medical, yellow."
+ },
+ {
+  "id": "R0780",
+  "question": "How many all-way stop controlled intersections had delays exceeding the standard during the AM peak hour, as noted in Table A-3?",
+  "document_type": "Brochure",
+  "pages": 78,
+  "inventory": "Contains charts on 7 pages (pie or donut 4, line 3, bar 2, stacked bar 1, other 1), tables on 29 pages, figures on 44 pages (map 31, photo 15, illustration or icon 8, other 4), and text on 60 pages. Style: white, green, blue, header, black."
+ },
+ {
+  "id": "R0781",
+  "question": "What is the maximum tensile strength (along) of Sample 1?\n(A). ≥225 N/50mm / ≥270 N/50mm\n(B). ≥330 N/50mm / ≥450 N/50mm\n(C). ≥540 N/50mm / ≥570 N/50mm\nChoose the letter name in front of the right option from A, B, C.",
+  "document_type": "Academic paper",
+  "pages": 52,
+  "inventory": "Contains charts on 3 pages (line 3, bar 1), tables on 17 pages, figures on 15 pages (photo 19, diagram or flowchart 7, other 2), and text on 42 pages. Style: white, blue, black, green, header."
+ },
+ {
+  "id": "R0783",
+  "question": "In 1995, what was the ratio of the net monetary value of the housing stock to nominal GDP?",
+  "document_type": "Financial report",
+  "pages": 133,
+  "inventory": "Contains charts on 19 pages (line 19, bar 8), tables on 91 pages, figures on 2 pages (illustration or icon 1, other 1), and text on 117 pages. Style: black, white, light, blue, serif."
+ },
+ {
+  "id": "R0784",
+  "question": "What terminologies are used in ODiSI Measurement Streaming Protocol to describe its components?",
+  "document_type": "Guidebook",
+  "pages": 73,
+  "inventory": "Contains charts on 3 pages (line 4), tables on 47 pages, figures on 35 pages (screenshot 38, photo 11, illustration or icon 2), and text on 69 pages. Style: blue, header, black, white, orange."
+ },
+ {
+  "id": "R0785",
+  "question": "The main potential consequences of participating in tribal negotiations include law enforcement action, yes or no?",
+  "document_type": "Brochure",
+  "pages": 52,
+  "inventory": "Contains charts on 1 page (other 1), tables on 22 pages, figures on 45 pages (photo 135, map 31, screenshot 10, diagram or flowchart 3), and text on 42 pages. Style: blue, header, white, orange, black."
+ },
+ {
+  "id": "R0786",
+  "question": "Which type of miscellaneous crop accounted for the highest CIF value in 2020?",
+  "document_type": "Brochure",
+  "pages": 102,
+  "inventory": "Contains charts on 29 pages (bar 21, pie or donut 7, other 1, line 1), tables on 78 pages, figures on 11 pages (photo 10, illustration or icon 4, diagram or flowchart 1, map 1), and text on 72 pages. Style: white, green, logo, orange, leaf."
+ },
+ {
+  "id": "R0787",
+  "question": "Which tables provide information on the dietary benefits of plant carbohydrates and their properties in the gut?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Academic paper",
+  "pages": 149,
+  "inventory": "Contains charts on 7 pages (bar 6, line 6, other 1), tables on 31 pages, figures on 5 pages (other 4, diagram or flowchart 1), and text on 141 pages. Style: white, black, serif, simple, scientific."
+ },
+ {
+  "id": "R0788",
+  "question": "Compare the local and imported livestock feed totals in 2020. Which one is greater?",
+  "document_type": "Brochure",
+  "pages": 102,
+  "inventory": "Contains charts on 29 pages (bar 21, pie or donut 7, other 1, line 1), tables on 78 pages, figures on 11 pages (photo 10, illustration or icon 4, diagram or flowchart 1, map 1), and text on 72 pages. Style: white, green, logo, orange, leaf."
+ },
+ {
+  "id": "R0793",
+  "question": "AutoCAD is not required in the research methods of vertebrate technology in the Imilchil region, yes or no?",
+  "document_type": "Academic paper",
+  "pages": 108,
+  "inventory": "Contains charts on 7 pages (scatter 9, line 3, bar 1), tables on 36 pages, figures on 57 pages (map 36, photo 32, diagram or flowchart 25, other 13, illustration or icon 1), and text on 95 pages. Style: white, black, serif, scientific, paper."
+ },
+ {
+  "id": "R0794",
+  "question": "The \"Mouse Lite\" can be installed in gardens, landscapes, step lighting in stone walls, or any environment where a recessed fixture cannot be used，yes or no？",
+  "document_type": "Brochure",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 49 pages, figures on 39 pages (photo 64, diagram or flowchart 14, illustration or icon 4), and text on 59 pages. Style: white, black, sans-serif, simple, design."
+ },
+ {
+  "id": "R0795",
+  "question": "What is the total number of inpatient beds in Building BLD-01483, considering all service types?",
+  "document_type": "Administration/Industry file",
+  "pages": 66,
+  "inventory": "Contains no charts, tables on 56 pages, no figures, and text on 46 pages. Style: white, black, header, gray, simple."
+ },
+ {
+  "id": "R0796",
+  "question": "From which tables can we learn about the key objectives of the Limerick 2030 Economic and Spatial Plan?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Research report / Introduction",
+  "pages": 107,
+  "inventory": "Contains charts on 10 pages (bar 11, scatter 1), tables on 73 pages, figures on 14 pages (other 12, map 5, photo 1, diagram or flowchart 1), and text on 105 pages. Style: white, blue, black, header, serif."
+ },
+ {
+  "id": "R0797",
+  "question": "What are the operating lease liabilities listed on SeaChange International, Inc.’s consolidated balance sheet as of April 30, 2021, and January 31, 2021?",
+  "document_type": "Financial report",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 60 pages. Style: white, black, legal, document, formal."
+ },
+ {
+  "id": "R0799",
+  "question": "François Furet believed that terrorism was a precursor to modern terrorism, yes or no?",
+  "document_type": "Academic paper",
+  "pages": 111,
+  "inventory": "Contains no charts, tables on 8 pages, no figures, and text on 106 pages. Style: white, black, serif, simple, list."
+ },
+ {
+  "id": "R0800",
+  "question": "Which section best matches the follwing description: \n<description>The text discusses the Karratha Regional HotSpots Land Supply Update, which provides an overview of land supply within Karratha based on the status of major projects and current and anticipated lot creation activity. The subject site is identified on Map 6 as being area KA24 and KA24A and intended to be developed as mixed use to include a neighborhood center with a range of residential dwelling types and other uses. The document is relevant to the planning of the site as it guides infrastructure agencies in the planning of future servicing requirements.</description>\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Brochure",
+  "pages": 79,
+  "inventory": "Contains no charts, tables on 20 pages, figures on 16 pages (map 15, diagram or flowchart 2), and text on 71 pages. Style: white, black, red, header, minimalist."
+ },
+ {
+  "id": "R0801",
+  "question": "What were the total options vested (in millions) in 2016?",
+  "document_type": "Financial report",
+  "pages": 71,
+  "inventory": "Contains no charts, tables on 48 pages, no figures, and text on 58 pages. Style: white, black, blue, header, serif."
+ },
+ {
+  "id": "R0802",
+  "question": "The premiums for the first three places in the diverse division of the Elizabethtown Fair Essay Contest are the same, yes or no?",
+  "document_type": "Brochure",
+  "pages": 84,
+  "inventory": "Contains no charts, tables on 60 pages, figures on 29 pages (photo 26, illustration or icon 19, map 1), and text on 62 pages. Style: white, black, serif, simple, blue."
+ },
+ {
+  "id": "R0803",
+  "question": "Which is more reliable, objective method or subjective method?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 118,
+  "inventory": "Contains charts on 3 pages (bar 2, pie or donut 2, line 1), tables on 21 pages, figures on 83 pages (photo 49, diagram or flowchart 39, screenshot 35, other 11, illustration or icon 10), and text on 82 pages. Style: blue, white, dark, medical, yellow."
+ },
+ {
+  "id": "R0804",
+  "question": "How many team members did \"Spike It Up Sports Track Club A\" confirm for the 4x100 Meter Relay 17-18 year old Men?",
+  "document_type": "Administration/Industry file",
+  "pages": 71,
+  "inventory": "Contains no charts, tables on 68 pages, no figures, and text on 44 pages. Style: white, black, table, simple, text-based."
+ },
+ {
+  "id": "R0805",
+  "question": "Which section best matches the follwing description: \n<description>The text discusses the boundaries and standards used by Konica Minolta, Inc. to calculate CO2 emissions across various stages of their operations. These include procurement, production/R&D, distribution, sales and service, and usage. Each stage has specific boundaries and methods for calculating CO2 emissions, often involving multiplying activity levels by standardized CO2 emission coefficients. There are also footnotes indicating that some energy and fuel usage values are estimated, and that the electricity consumption for office and healthcare equipment is estimated using standardized methods.</description>\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Brochure",
+  "pages": 105,
+  "inventory": "Contains charts on 19 pages (bar 35, line 6, pie or donut 5, other 4, scatter 2), tables on 39 pages, figures on 38 pages (photo 45, diagram or flowchart 16, screenshot 4, other 4, illustration or icon 1, map 1), and text on 99 pages. Style: white, black, green, blue, clean."
+ },
+ {
+  "id": "R0807",
+  "question": "What's name of the figure at the page which contains a table whose name is \"Table 4.2: Gender performance using shape features and full face. Top section is without PCA. while the bottom section of the table is results using PCA for feature reduction. Percentage values represent the class-specific accuracies and the average class-specific accuracy for each experiment. VeriLook refrained from predicting gender on 2.75% and 0.89% of male and female images respec-tively in the FRGC dataset. In the MORPH dataset it predicted no gender on 0.5% and 11.26% of male and female images.\"?",
+  "document_type": "Academic paper",
+  "pages": 130,
+  "inventory": "Contains charts on 30 pages (bar 68, pie or donut 9, line 7, area 1), tables on 27 pages, figures on 25 pages (photo 22, other 19, diagram or flowchart 1), and text on 111 pages. Style: black, white, bars, serif, charts."
+ },
+ {
+  "id": "R0808",
+  "question": "Enumerate the various markets for compost and digestate in Ireland as identified in the report.",
+  "document_type": "Research report / Introduction",
+  "pages": 84,
+  "inventory": "Contains charts on 2 pages (pie or donut 1, line 1), tables on 54 pages, figures on 5 pages (other 7, diagram or flowchart 4), and text on 72 pages. Style: white, black, blue, header, serif."
+ },
+ {
+  "id": "R0809",
+  "question": "Which section best matches the follwing description: \n<description>The text discusses guidelines and requirements for the design and maintenance of retention basins in stormwater management. It differentiates retention basins from detention basins, outlines conditions for their use based on soil infiltration rates, and specifies design criteria such as storage volume, freeboard, and side slopes. It also includes the need for emergency spillways, maintenance agreements, and access easements, as well as restrictions on locations such as flood plains.</description>\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Guidebook",
+  "pages": 78,
+  "inventory": "Contains charts on 1 page (line 1), tables on 13 pages, figures on 14 pages (diagram or flowchart 13, map 1), and text on 74 pages. Style: white, black, serif, simple, design."
+ },
+ {
+  "id": "R0810",
+  "question": "Which sections would you refer to for understanding the company's accounting principles and recent changes in accounting standards?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Financial report",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 60 pages. Style: white, black, legal, document, formal."
+ },
+ {
+  "id": "R0811",
+  "question": "HSTS (HTTP Strict Transport Security) can prevent man-in-the-middle (MITM) attacks, yes or no?",
+  "document_type": "Guidebook",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 13 pages, figures on 21 pages (illustration or icon 12, diagram or flowchart 5, photo 2, map 1, screenshot 1), and text on 63 pages. Style: white, black, simple, blue, design."
+ },
+ {
+  "id": "R0813",
+  "question": "The unemployed was affected seldomly during COVID-19, yes or no?",
+  "document_type": "Research report / Introduction",
+  "pages": 76,
+  "inventory": "Contains charts on 14 pages (bar 23), tables on 19 pages, figures on 9 pages (photo 7, other 3, diagram or flowchart 1, map 1), and text on 74 pages. Style: white, blue, black, header, red."
+ },
+ {
+  "id": "R0814",
+  "question": "Identify the mediation process for addressing inappropriate conduct as per the document?",
+  "document_type": "Guidebook",
+  "pages": 122,
+  "inventory": "Contains no charts, tables on 34 pages, figures on 1 page (illustration or icon 1), and text on 100 pages. Style: black, white, simple, design, calendar."
+ },
+ {
+  "id": "R0815",
+  "question": "What's name of the table at the page which contains a figure whose name is \"Figure 4:Average diameter at breast height (cm)\"?",
+  "document_type": "Academic paper",
+  "pages": 122,
+  "inventory": "Contains charts on 9 pages (bar 13, scatter 3), tables on 23 pages, figures on 12 pages (other 23, map 5, diagram or flowchart 2), and text on 117 pages. Style: white, black, simple, serif, monospace."
+ },
+ {
+  "id": "R0816",
+  "question": "Which tables provide insights into the relationship between disturbance levels and peat depth in tree plots?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Academic paper",
+  "pages": 122,
+  "inventory": "Contains charts on 9 pages (bar 13, scatter 3), tables on 23 pages, figures on 12 pages (other 23, map 5, diagram or flowchart 2), and text on 117 pages. Style: white, black, simple, serif, monospace."
+ },
+ {
+  "id": "R0817",
+  "question": "List the values of Δt, Co, and uo used to compute the asymptotic safe set in Figure 20(a).",
+  "document_type": "Academic paper",
+  "pages": 55,
+  "inventory": "Contains charts on 4 pages (line 5), no tables, figures on 34 pages (diagram or flowchart 29, other 9), and text on 50 pages. Style: black, white, blue, lines, serif."
+ },
+ {
+  "id": "R0818",
+  "question": "What's name of the table at the page which contains a figure whose name is \"Flgure 7-1. Capital equlpment costs.\"?",
+  "document_type": "Research report / Introduction",
+  "pages": 86,
+  "inventory": "Contains charts on 1 page (line 1), tables on 38 pages, figures on 6 pages (photo 3, diagram or flowchart 2, other 2, screenshot 1), and text on 74 pages. Style: white, black, serif, monospace, logo."
+ },
+ {
+  "id": "R0819",
+  "question": "A specific feature of the amphitheater in the Williamsburg Park Master Plan is the development of an amphitheater facing the water at the back of Battery Blair's bevel, yes or no？",
+  "document_type": "Brochure",
+  "pages": 51,
+  "inventory": "Contains no charts, tables on 14 pages, figures on 39 pages (map 38, photo 5, diagram or flowchart 2), and text on 47 pages. Style: black, white, monochrome, sans-serif, design."
+ },
+ {
+  "id": "R0820",
+  "question": "Which sections discuss the company's forward-looking statements and overall business overview?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Financial report",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 60 pages. Style: white, black, legal, document, formal."
+ },
+ {
+  "id": "R0821",
+  "question": "Did the company have the right to repurchase 645,000 shares within 60 days of March 31, 1998, yes or no?",
+  "document_type": "Financial report",
+  "pages": 128,
+  "inventory": "Contains no charts, tables on 36 pages, figures on 2 pages (photo 5), and text on 119 pages. Style: white, black, monospace, serif, simple."
+ },
+ {
+  "id": "R0822",
+  "question": "What were the amounts of total lease payments and total operating lease liabilities as of April 30, 2021?",
+  "document_type": "Financial report",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 60 pages. Style: white, black, legal, document, formal."
+ },
+ {
+  "id": "R0823",
+  "question": "Enumerate all the cybersecurity-related certifications offered by CompTIA as mentioned in the document.",
+  "document_type": "Guidebook",
+  "pages": 122,
+  "inventory": "Contains no charts, tables on 52 pages, figures on 14 pages (screenshot 8, diagram or flowchart 7, photo 1), and text on 82 pages. Style: black, white, monospace, serif, monochrome."
+ },
+ {
+  "id": "R0824",
+  "question": "Calculate the change over a 6-month period (in Ebn) for Retail Banking & Insurance from Dec. 31, 2020, to June 30, 2021.",
+  "document_type": "Financial report",
+  "pages": 58,
+  "inventory": "Contains charts on 16 pages (bar 19, pie or donut 7), tables on 31 pages, figures on 4 pages (illustration or icon 4, other 2, diagram or flowchart 1), and text on 37 pages. Style: purple, white, black, theme, header."
+ },
+ {
+  "id": "R0825",
+  "question": "What positions were added under SCHEDULE AAA - SUPERVISION?",
+  "document_type": "Guidebook",
+  "pages": 122,
+  "inventory": "Contains no charts, tables on 34 pages, figures on 1 page (illustration or icon 1), and text on 100 pages. Style: black, white, simple, design, calendar."
+ },
+ {
+  "id": "R0827",
+  "question": "From which tables can we learn about the significant wind power capacity in Europe, especially in Germany and Spain?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Research report / Introduction",
+  "pages": 72,
+  "inventory": "Contains charts on 22 pages (line 19, stacked bar 9, bar 8, area 7, grouped bar 2, pie or donut 1), tables on 48 pages, figures on 14 pages (photo 10, other 3, map 3, illustration or icon 1), and text on 60 pages. Style: white, black, green, clean, modern."
+ },
+ {
+  "id": "R0829",
+  "question": "Which industries showed the highest baseline satisfaction in the 1994 ACSI measurements?",
+  "document_type": "Guidebook",
+  "pages": 69,
+  "inventory": "Contains charts on 3 pages (line 2, bar 1), tables on 18 pages, figures on 1 page (illustration or icon 1), and text on 47 pages. Style: white, black, serif, monospace, blue."
+ },
+ {
+  "id": "R0830",
+  "question": "Which documents drive Cummins' ethical principles?",
+  "document_type": "Brochure",
+  "pages": 72,
+  "inventory": "Contains charts on 8 pages (pie or donut 13, line 5, bar 2), tables on 25 pages, figures on 20 pages (photo 27, map 1), and text on 60 pages. Style: white, black, blue, red, clean."
+ },
+ {
+  "id": "R0831",
+  "question": "Which section best matches the follwing description: \n<description>The text discusses the Asclepias species, commonly known as butterfly milkweed, and its role as a food source for monarch butterfly caterpillars. The species is toxic to some livestock, particularly when present in harvested hay. The text also mentions the debate among scientists regarding the importance of planting milkweeds for monarchs, with some studies suggesting that drought and reduced nectar sources may be more significant factors in population decline. The text concludes with a reference to a book on toxic plants and thanks to contributors.</description>\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Guidebook",
+  "pages": 92,
+  "inventory": "Contains no charts, tables on 41 pages, figures on 63 pages (photo 160, diagram or flowchart 5, illustration or icon 2), and text on 76 pages. Style: white, green, serif, simple, black."
+ },
+ {
+  "id": "R0832",
+  "question": "List names of the other tables at the page which contains a table whose name is \"Table 33. VREF limited-range operating requirements\".",
+  "document_type": "Brochure",
+  "pages": 67,
+  "inventory": "Contains charts on 9 pages (line 10), tables on 60 pages, figures on 15 pages (diagram or flowchart 18, illustration or icon 1), and text on 65 pages. Style: white, black, monospace, blue, lines."
+ },
+ {
+  "id": "R0834",
+  "question": "In which sections can we find information about the company's stock-based compensation plans and related expenses?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Financial report",
+  "pages": 68,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 60 pages. Style: white, black, legal, document, formal."
+ },
+ {
+  "id": "R0835",
+  "question": "What is the conclusion of Theorem 4.8 regarding non-Abelian groups and their centers?",
+  "document_type": "Academic paper",
+  "pages": 147,
+  "inventory": "Contains no charts, tables on 30 pages, figures on 6 pages (diagram or flowchart 10), and text on 143 pages. Style: white, black, academic, standard, formatting."
+ },
+ {
+  "id": "R0836",
+  "question": "What is the radius of the ABC used in Example 8a of the Neumann case (Figure 36)?\n(A). 10A/3\n(B). 5A/3\n(C). 10λ/3\n(D). 5λ/3\nChoose the letter name in front of the right option from A, B, C, D.",
+  "document_type": "Research report / Introduction",
+  "pages": 57,
+  "inventory": "Contains charts on 13 pages (line 21), tables on 3 pages, figures on 25 pages (other 19, diagram or flowchart 10, illustration or icon 1), and text on 35 pages. Style: white, black, lines, blue, serif."
+ },
+ {
+  "id": "R0837",
+  "question": "List the p-values for the \"Violence (V)\" source in Co-variance analysis for \"Anger\" and \"Fear\".",
+  "document_type": "Academic paper",
+  "pages": 98,
+  "inventory": "Contains charts on 1 page (line 1), tables on 44 pages, no figures, and text on 64 pages. Style: black, white, serif, simple, academic."
+ },
+ {
+  "id": "R0838",
+  "question": "The Gunditjmara people's labor with basalt is depicted as extensive and enduring, linking both past and present efforts，yes or no？",
+  "document_type": "Guidebook",
+  "pages": 51,
+  "inventory": "Contains no charts, tables on 1 page, figures on 2 pages (map 3), and text on 45 pages. Style: white, black, minimalist, design, serif."
+ },
+ {
+  "id": "R0840",
+  "question": "Which tables would be useful for understanding the deflection limits and time requirements for pipe testing?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Guidebook",
+  "pages": 83,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 1 page (illustration or icon 1), and text on 83 pages. Style: white, black, serif, stripes, red."
+ },
+ {
+  "id": "R0841",
+  "question": "List names of the figures at the page which contains a table whose name is \"Table 21: Repeated dose toxicity by type of uses and severity in 2018\".",
+  "document_type": "Research report / Introduction",
+  "pages": 103,
+  "inventory": "Contains charts on 17 pages (bar 15, pie or donut 5), tables on 65 pages, figures on 18 pages (other 16, diagram or flowchart 2), and text on 70 pages. Style: white, black, blue, bars, header."
+ },
+ {
+  "id": "R0842",
+  "question": "What are the planned increases in transit service levels by 2024?",
+  "document_type": "Brochure",
+  "pages": 111,
+  "inventory": "Contains charts on 52 pages (bar 41, line 20, other 4), tables on 10 pages, figures on 22 pages (map 14, diagram or flowchart 8, photo 5, other 1), and text on 62 pages. Style: white, black, blue, dark, simple."
+ },
+ {
+  "id": "R0843",
+  "question": "List names of the other tables at the page which contains a table whose name is \"Table 2.6 Spawning site assessment\".",
+  "document_type": "Research report / Introduction",
+  "pages": 55,
+  "inventory": "Contains no charts, tables on 16 pages, figures on 14 pages (map 16, photo 1), and text on 54 pages. Style: black, white, green, light, simple."
+ },
+ {
+  "id": "R0844",
+  "question": "Which tables provide data on GPS stations, including their coordinates, time intervals, and velocities?\nSelect table names from the doc that best answer the question, do not alter or analyze the table names themselves.",
+  "document_type": "Academic paper",
+  "pages": 108,
+  "inventory": "Contains charts on 9 pages (line 11, bar 8, scatter 1), tables on 22 pages, figures on 33 pages (diagram or flowchart 22, map 10, other 7, photo 5, screenshot 2, illustration or icon 1), and text on 92 pages. Style: black, white, simple, serif, monospace."
+ },
+ {
+  "id": "R0846",
+  "question": "What was the issue related to microcode in the Allen-Myland case?",
+  "document_type": "Academic paper",
+  "pages": 91,
+  "inventory": "Contains no charts, tables on 25 pages, no figures, and text on 75 pages. Style: black, white, monospace, serif, blue."
+ },
+ {
+  "id": "R0847",
+  "question": "List all the key contents mentioned in the portable carotenoid testing section.",
+  "document_type": "Tutorial/Workshop",
+  "pages": 118,
+  "inventory": "Contains charts on 3 pages (bar 2, pie or donut 2, line 1), tables on 21 pages, figures on 83 pages (photo 49, diagram or flowchart 39, screenshot 35, other 11, illustration or icon 10), and text on 82 pages. Style: blue, white, dark, medical, yellow."
+ },
+ {
+  "id": "R0848",
+  "question": "What initiatives mentioned in the document are geared towards women's safety?",
+  "document_type": "Research report / Introduction",
+  "pages": 136,
+  "inventory": "Contains charts on 1 page (other 1), tables on 82 pages, figures on 78 pages (photo 43, screenshot 40, illustration or icon 9, diagram or flowchart 2, other 1, map 1), and text on 121 pages. Style: white, orange, black, blue, red."
+ },
+ {
+  "id": "R0849",
+  "question": "David Robertson identify de-traditionalization as threats to the Religious Studies field, yes or no?",
+  "document_type": "Academic paper",
+  "pages": 59,
+  "inventory": "Contains no charts, tables on 5 pages, figures on 10 pages (photo 7, illustration or icon 2, other 1), and text on 51 pages. Style: white, black, serif, purple, header."
+ },
+ {
+  "id": "R0851",
+  "question": "How many pages detail the method to \"Concatenate documents associated with each expert into a pseudo-document for every expert\"?",
+  "document_type": "Academic paper",
+  "pages": 63,
+  "inventory": "Contains charts on 15 pages (bar 31, line 4), tables on 7 pages, figures on 11 pages (photo 19, diagram or flowchart 6), and text on 51 pages. Style: red, white, black, university, logo."
+ },
+ {
+  "id": "R0852",
+  "question": "How many total grants for research projects were sponsored by non-government sources year-wise during the last five years (in INR Lakhs)?",
+  "document_type": "Guidebook",
+  "pages": 78,
+  "inventory": "Contains no charts, tables on 58 pages, no figures, and text on 71 pages. Style: white, black, serif, simple."
+ },
+ {
+  "id": "R0853",
+  "question": "Identify all court rulings that reference IBM's 3090 mainframe computer systems in the text.",
+  "document_type": "Academic paper",
+  "pages": 91,
+  "inventory": "Contains no charts, tables on 25 pages, no figures, and text on 75 pages. Style: black, white, monospace, serif, blue."
+ },
+ {
+  "id": "R0854",
+  "question": "What percentage of the professors in the Linguistics and Literary Studies departments at Europa-Universität Viadrina are Slavists?",
+  "document_type": "Academic paper",
+  "pages": 98,
+  "inventory": "Contains no charts, tables on 31 pages, figures on 3 pages (illustration or icon 2, photo 1), and text on 79 pages. Style: white, black, serif, header, green."
+ },
+ {
+  "id": "R0856",
+  "question": "Which sections discuss the inherent slowness of sequential software and the need for parallel processing to improve performance?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Academic paper",
+  "pages": 59,
+  "inventory": "Contains no charts, tables on 6 pages, figures on 20 pages (diagram or flowchart 21, illustration or icon 3, photo 2), and text on 51 pages. Style: blue, white, black, simple, red."
+ },
+ {
+  "id": "R0857",
+  "question": "For how long have the majority of participants been working in the culinary sector?",
+  "document_type": "Research report / Introduction",
+  "pages": 63,
+  "inventory": "Contains charts on 18 pages (pie or donut 35, bar 2), tables on 21 pages, no figures, and text on 59 pages. Style: white, black, blue, professional, clean."
+ },
+ {
+  "id": "R0858",
+  "question": "Which chapters contain the term 'assessment' in their titles?",
+  "document_type": "Guidebook",
+  "pages": 64,
+  "inventory": "Contains charts on 2 pages (other 2), tables on 19 pages, figures on 12 pages (diagram or flowchart 7, illustration or icon 5, photo 2, screenshot 1), and text on 51 pages. Style: white, black, blue, header, simple."
+ },
+ {
+  "id": "R0859",
+  "question": "The repeated significance of the 340-day interval in the document is that it is often not associated with important celestial bodies and prophetic events that are associated with the same important dates, yes or no?",
+  "document_type": "Brochure",
+  "pages": 77,
+  "inventory": "Contains charts on 2 pages (other 1, line 1), tables on 18 pages, figures on 14 pages (diagram or flowchart 10, photo 4), and text on 77 pages. Style: white, black, simple, purple, tables."
+ },
+ {
+  "id": "R0861",
+  "question": "Using the chapter titles and contents headings, list all subsections under 'Appendix1- 8D-Method' that deal with different \"D\" steps of the 8D method.",
+  "document_type": "Guidebook",
+  "pages": 62,
+  "inventory": "Contains charts on 1 page (line 1, scatter 1), tables on 35 pages, figures on 31 pages (diagram or flowchart 38, photo 3, other 1), and text on 56 pages. Style: white, black, serif, blue, header."
+ },
+ {
+  "id": "R0863",
+  "question": "What was the total expenditure of the Cree School Board for the year ending June 30, 2014?",
+  "document_type": "Guidebook",
+  "pages": 102,
+  "inventory": "Contains charts on 11 pages (bar 8, pie or donut 5, line 1), tables on 33 pages, figures on 53 pages (photo 54, illustration or icon 4, screenshot 1, map 1), and text on 90 pages. Style: blue, white, green, serif, black."
+ },
+ {
+  "id": "R0866",
+  "question": "List names of the other tables at the page which contains a table whose name is \"Table 6-2. Ohio Lumex SRM Comparison\".",
+  "document_type": "Research report / Introduction",
+  "pages": 86,
+  "inventory": "Contains charts on 1 page (line 1), tables on 38 pages, figures on 6 pages (photo 3, diagram or flowchart 2, other 2, screenshot 1), and text on 74 pages. Style: white, black, serif, monospace, logo."
+ },
+ {
+  "id": "R0867",
+  "question": "According to Holland (1998), what two worldviews does his theory aim to move beyond regarding people's behavior?",
+  "document_type": "Academic paper",
+  "pages": 65,
+  "inventory": "Contains no charts, tables on 4 pages, figures on 5 pages (diagram or flowchart 6), and text on 65 pages. Style: white, black, serif, simple, blue."
+ },
+ {
+  "id": "R0868",
+  "question": "What is the objectives of 'The Very Hungry Caterpillar'  under the recreation-leisure domain?",
+  "document_type": "Academic paper",
+  "pages": 126,
+  "inventory": "Contains no charts, tables on 14 pages, no figures, and text on 115 pages. Style: white, black, simple, monospace, list."
+ },
+ {
+  "id": "R0870",
+  "question": "Which sections discuss the specific rights managed by collective management organizations for music composers and audiovisual authors?\nSelect titles from the doc that best answer the question, do not alter or analyze the titles themselves.",
+  "document_type": "Research report / Introduction",
+  "pages": 105,
+  "inventory": "Contains charts on 1 page (bar 1), tables on 12 pages, figures on 3 pages (illustration or icon 1, other 1, diagram or flowchart 1), and text on 97 pages. Style: white, black, serif, red, cisac."
+ }
+]

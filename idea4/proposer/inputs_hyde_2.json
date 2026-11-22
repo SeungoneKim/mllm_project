@@ -1,0 +1,608 @@
+[
+ {
+  "id": "Q204",
+  "question": "According to Fig 10 architecture of DETR’s transformer, what is the colour of the Multi-Head Self-Attention layer?",
+  "document_type": "Academic paper",
+  "pages": 26
+ },
+ {
+  "id": "Q205",
+  "question": "How many triangles appear on the eighth side?",
+  "document_type": "Financial report",
+  "pages": 27
+ },
+ {
+  "id": "Q206",
+  "question": "According to the presentation, what are three bad fonts?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 27
+ },
+ {
+  "id": "Q207",
+  "question": "List all the different icons about networks that can be found in Status Bar",
+  "document_type": "Guidebook",
+  "pages": 37
+ },
+ {
+  "id": "Q208",
+  "question": "What are the five steps of ValueEdge Insights?",
+  "document_type": "Brochure",
+  "pages": 20
+ },
+ {
+  "id": "Q209",
+  "question": "According to the chart \"Levels of Analytics\", what are the four business analystics activities?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 63
+ },
+ {
+  "id": "Q210",
+  "question": "What are two examples of reflecting surfaces?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 21
+ },
+ {
+  "id": "Q211",
+  "question": "What is the telephone no for The Limes Residential Home?",
+  "document_type": "Research report / Introduction",
+  "pages": 17
+ },
+ {
+  "id": "Q212",
+  "question": "List the primary questions asked about the services in this report.",
+  "document_type": "Research report / Introduction",
+  "pages": 17
+ },
+ {
+  "id": "Q213",
+  "question": "When was the last serious shock recorded in the table? The answer needs to be accurate to the year, month, day, hour, and minute. For example: 1883 Dec.7, 2 8 p.m.",
+  "document_type": "Academic paper",
+  "pages": 17
+ },
+ {
+  "id": "Q214",
+  "question": "How many years have there been more than 4,000 births (thousands)?",
+  "document_type": "Brochure",
+  "pages": 65
+ },
+ {
+  "id": "Q215",
+  "question": "How many types of wheels are introduced in total?",
+  "document_type": "Brochure",
+  "pages": 26
+ },
+ {
+  "id": "Q216",
+  "question": "How many incorrect postures of measuring blood pressure are demostrated if this guidebook?",
+  "document_type": "Guidebook",
+  "pages": 27
+ },
+ {
+  "id": "Q217",
+  "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+  "document_type": "Administration/Industry file",
+  "pages": 16
+ },
+ {
+  "id": "Q218",
+  "question": "In the pipeline diagram of the RAR model, which type of organism is used as the input case?",
+  "document_type": "Academic paper",
+  "pages": 28
+ },
+ {
+  "id": "Q219",
+  "question": "How many libraries were imported in the code section of the PPT?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 68
+ },
+ {
+  "id": "Q220",
+  "question": "What company is a plaintiff?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q221",
+  "question": "What percentage of Republicans strongly favor automatically registering all eligible citizens to vote?",
+  "document_type": "Research report / Introduction",
+  "pages": 24
+ },
+ {
+  "id": "Q222",
+  "question": "How much did COSTCO spend on repurchasing of common stock in FY2021?Answer in millions.\n",
+  "document_type": "Financial report",
+  "pages": 76
+ },
+ {
+  "id": "Q223",
+  "question": "On the dataset map of PathMNIST, does the map by ground truth or pseudo-labels have a larger confidence variance?",
+  "document_type": "Academic paper",
+  "pages": 24
+ },
+ {
+  "id": "Q224",
+  "question": "Which account tweets content tagged #WednesdayWisdom?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 25
+ },
+ {
+  "id": "Q225",
+  "question": "How many employees dose PWC Assurance have?",
+  "document_type": "Brochure",
+  "pages": 18
+ },
+ {
+  "id": "Q226",
+  "question": "How much does the Anchor Re-weighting method improve the performance of vanilla ICL on average?",
+  "document_type": "Academic paper",
+  "pages": 16
+ },
+ {
+  "id": "Q227",
+  "question": "In the photo provided by BRYAN VOON,  how many different people are there wearing glasses?",
+  "document_type": "Brochure",
+  "pages": 24
+ },
+ {
+  "id": "Q228",
+  "question": "Assume that after July 2020, the percentage of Republicans who believe \"China is an enemy of the U.S.\" increased by 10 percentage points, while the percentage of Democrats remained the same.  What would be the difference in the percentage between Republicans and Democrats at that time?",
+  "document_type": "Research report / Introduction",
+  "pages": 22
+ },
+ {
+  "id": "Q229",
+  "question": "How many figures are shown in this guidebook to teach users \"Two-finger scrolling\" tips?",
+  "document_type": "Guidebook",
+  "pages": 76
+ },
+ {
+  "id": "Q230",
+  "question": "In the United States, which group has the highest proportion of people who believe that the U.S. will have less influence in world affairs after the coronavirus outbreak compared to before the outbreak?",
+  "document_type": "Research report / Introduction",
+  "pages": 26
+ },
+ {
+  "id": "Q231",
+  "question": "According to the flowchart \"Analytics Value Chain\", what comes between Reporting and Action?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 63
+ },
+ {
+  "id": "Q232",
+  "question": "List the areas that PWC performs IA support across.",
+  "document_type": "Brochure",
+  "pages": 18
+ },
+ {
+  "id": "Q233",
+  "question": "In the Ranking Prompt Example, what is the correct type of the car provided?",
+  "document_type": "Academic paper",
+  "pages": 28
+ },
+ {
+  "id": "Q234",
+  "question": "What are the last four example websites in the figure of Page 29",
+  "document_type": "Guidebook",
+  "pages": 37
+ },
+ {
+  "id": "Q235",
+  "question": "What is the title of the of the Figure 2?",
+  "document_type": "Academic paper",
+  "pages": 17
+ },
+ {
+  "id": "Q236",
+  "question": "Which page of the guidebook refers to the most central part of San Francisco? Return me an integer.",
+  "document_type": "Guidebook",
+  "pages": 40
+ },
+ {
+  "id": "Q237",
+  "question": "Which type of chart is shown in the what-if analysis?",
+  "document_type": "Brochure",
+  "pages": 16
+ },
+ {
+  "id": "Q238",
+  "question": "According to the definition in the paper, how many directed edges are there in a chain-type causal graph?",
+  "document_type": "Academic paper",
+  "pages": 28
+ },
+ {
+  "id": "Q239",
+  "question": "List the STAFF MEMBERS IN the RESIDENCE HALL",
+  "document_type": "Brochure",
+  "pages": 30
+ },
+ {
+  "id": "Q240",
+  "question": "What is the performance of filter-then-rerank methods (w.o. ensemble) on 50-shot TACREV dataset?",
+  "document_type": "Academic paper",
+  "pages": 30
+ },
+ {
+  "id": "Q241",
+  "question": "From 2009 to 2013, as for the adviser's organic growth rate,  how many years are higher than 2011?",
+  "document_type": "Brochure",
+  "pages": 65
+ },
+ {
+  "id": "Q242",
+  "question": "What is the name of the company that created this presentation?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 27
+ },
+ {
+  "id": "Q243",
+  "question": "How many Hispanics believe the U.S. can learn a great deal from other countries around the world about ways to slow the spread of coronavirus?",
+  "document_type": "Research report / Introduction",
+  "pages": 26
+ },
+ {
+  "id": "Q244",
+  "question": "In figure 3, how many distinct icons are used?",
+  "document_type": "Academic paper",
+  "pages": 21
+ },
+ {
+  "id": "Q245",
+  "question": "What is the total percentage of income > 75k for the LinkedIn platform?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 25
+ },
+ {
+  "id": "Q246",
+  "question": "What's the AP50 value of DETR with L1 loss and without GIoU loss on the COCO validation set?",
+  "document_type": "Academic paper",
+  "pages": 26
+ },
+ {
+  "id": "Q247",
+  "question": "What are the amounts on checks issued to the Mont Blanc company? Enumerate each amount within a list.",
+  "document_type": "Administration/Industry file",
+  "pages": 16
+ },
+ {
+  "id": "Q248",
+  "question": "Where is Office of Residential Life & Housing Services?",
+  "document_type": "Brochure",
+  "pages": 30
+ },
+ {
+  "id": "Q249",
+  "question": "How many figures in this document show the old gate of Tsinghua (\"Er Xiao Men\" in Chinese)?",
+  "document_type": "Guidebook",
+  "pages": 40
+ },
+ {
+  "id": "Q250",
+  "question": "Which seven sensors are connected to the ECU?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 32
+ },
+ {
+  "id": "Q251",
+  "question": "I want to see a doctor in the campus hospital.  After registering at the registration area, what is the next step?",
+  "document_type": "Guidebook",
+  "pages": 40
+ },
+ {
+  "id": "Q252",
+  "question": "Which baseline did the pre-trained Vicuna-13B perform best on MAVEN-ERE?",
+  "document_type": "Academic paper",
+  "pages": 23
+ },
+ {
+  "id": "Q253",
+  "question": "What are the currencies shown in Multiple settlement options?",
+  "document_type": "Brochure",
+  "pages": 16
+ },
+ {
+  "id": "Q254",
+  "question": "What degree does LEBOUR have?",
+  "document_type": "Academic paper",
+  "pages": 17
+ },
+ {
+  "id": "Q255",
+  "question": "What page has an eight-pointed snowflake image? Give me an integer.",
+  "document_type": "Administration/Industry file",
+  "pages": 20
+ },
+ {
+  "id": "Q256",
+  "question": "Which model performs the best on Cladder?",
+  "document_type": "Academic paper",
+  "pages": 28
+ },
+ {
+  "id": "Q257",
+  "question": "How many pages for the hatom data type in the Structured Markup?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 41
+ },
+ {
+  "id": "Q258",
+  "question": "What is the date of the document? Format your answer as YYYY-MM-DD.",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q259",
+  "question": "How many EU people believe that they will have more influence in world affairs after the coronavirus outbreak compared to before the outbreak?",
+  "document_type": "Research report / Introduction",
+  "pages": 26
+ },
+ {
+  "id": "Q260",
+  "question": "Cold is the catalyst for what reaction?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 21
+ },
+ {
+  "id": "Q261",
+  "question": "WHAT IS USCA CASE NUMBER?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q262",
+  "question": "What are the last 4 chapters listed in the table of contents?",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q263",
+  "question": "Which was greater at the time of the presentation, Europe IPO index value or US IPO index value?",
+  "document_type": "Research report / Introduction",
+  "pages": 41
+ },
+ {
+  "id": "Q264",
+  "question": "Which country had the highest percentage of respondents for whom traditional values mean a lot?",
+  "document_type": "Research report / Introduction",
+  "pages": 45
+ },
+ {
+  "id": "Q265",
+  "question": "According to this survey, which country’s youth show the greatest concern about unemployment problem?",
+  "document_type": "Research report / Introduction",
+  "pages": 45
+ },
+ {
+  "id": "Q266",
+  "question": "Which groups of applicants have the lastest end of application period according to this brochure?",
+  "document_type": "Brochure",
+  "pages": 27
+ },
+ {
+  "id": "Q267",
+  "question": "How much did the proportion of the favorable views of China among the American public decresed from 2005 to 2020?",
+  "document_type": "Research report / Introduction",
+  "pages": 22
+ },
+ {
+  "id": "Q268",
+  "question": "What is the CAGR of television from 2012 to 2016?",
+  "document_type": "Research report / Introduction",
+  "pages": 28
+ },
+ {
+  "id": "Q269",
+  "question": "what is total liabilities for COSTCO in FY 2021?Answer in millions.",
+  "document_type": "Financial report",
+  "pages": 76
+ },
+ {
+  "id": "Q270",
+  "question": "Which individual lead this program?",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q271",
+  "question": "What will happen when you press and hold the down button?",
+  "document_type": "Guidebook",
+  "pages": 27
+ },
+ {
+  "id": "Q272",
+  "question": "What is the bank names shown in the figure of this document?",
+  "document_type": "Guidebook",
+  "pages": 44
+ },
+ {
+  "id": "Q273",
+  "question": "Of the four missions of Indian Space Program's space mission from 2012 to 2017, which mission includes the launch of least number of satellites?",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q274",
+  "question": "Which three deep learning conspirators appear in the PPT?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 68
+ },
+ {
+  "id": "Q275",
+  "question": "which age group experienced the greatest change in the percentage holding an \"unfavorable\" opinion of China between 2005 and 2010?",
+  "document_type": "Research report / Introduction",
+  "pages": 22
+ },
+ {
+  "id": "Q276",
+  "question": "How many steps are needed for editing an SMS?",
+  "document_type": "Guidebook",
+  "pages": 37
+ },
+ {
+  "id": "Q277",
+  "question": "How many social media accounts might NUS Business School have?",
+  "document_type": "Brochure",
+  "pages": 24
+ },
+ {
+  "id": "Q278",
+  "question": "How many subfigures are in Figure 3?",
+  "document_type": "Academic paper",
+  "pages": 49
+ },
+ {
+  "id": "Q279",
+  "question": "When using GPT-4 as the base language model, how many datasets does Logic-LM (without self-refinement) outperform the two baseline models in? ",
+  "document_type": "Academic paper",
+  "pages": 19
+ },
+ {
+  "id": "Q280",
+  "question": "How much time does it take from clifton campus to the city centre by bus? Your answer should be formatted as 'xx mins'.",
+  "document_type": "Guidebook",
+  "pages": 76
+ },
+ {
+  "id": "Q281",
+  "question": "How many steps are required to replace the grille? Write the answer in float format.",
+  "document_type": "Guidebook",
+  "pages": 32
+ },
+ {
+  "id": "Q282",
+  "question": "What technology does the car’s Wi-Fi Connect use?",
+  "document_type": "Brochure",
+  "pages": 26
+ },
+ {
+  "id": "Q283",
+  "question": "For all the people that appear in the guidebook to speak for their department or programmes, how many of them are assistant professors? ",
+  "document_type": "Guidebook",
+  "pages": 31
+ },
+ {
+  "id": "Q284",
+  "question": "What are the services of ValueEdge ops?",
+  "document_type": "Brochure",
+  "pages": 20
+ },
+ {
+  "id": "Q285",
+  "question": "what is the CA, Bar no of the report?",
+  "document_type": "Administration/Industry file",
+  "pages": 16
+ },
+ {
+  "id": "Q286",
+  "question": "Regarding the table for 3rd sampled question for the exam,  how many more times did Recruiter A view profiles than Recruiter B?",
+  "document_type": "Brochure",
+  "pages": 35
+ },
+ {
+  "id": "Q287",
+  "question": "What four elements are exhausted in the combustion process of vehicles?",
+  "document_type": "Research report / Introduction",
+  "pages": 78
+ },
+ {
+  "id": "Q288",
+  "question": "What is NARL stand for in this document?",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q289",
+  "question": "What is the ebay.in listing for shown in the image?",
+  "document_type": "Research report / Introduction",
+  "pages": 28
+ },
+ {
+  "id": "Q290",
+  "question": "How many students of NTU would recommend studying at NTU?",
+  "document_type": "Guidebook",
+  "pages": 76
+ },
+ {
+  "id": "Q291",
+  "question": "How many percent of people cite not enough timely testing as a major reason COVID-19 outbreak has continued?",
+  "document_type": "Research report / Introduction",
+  "pages": 26
+ },
+ {
+  "id": "Q292",
+  "question": "What animals appear on page nine? Enumerate them in a list.",
+  "document_type": "Financial report",
+  "pages": 27
+ },
+ {
+  "id": "Q293",
+  "question": "Where did Terry Tan study the foundation course before he progressed to NTU?",
+  "document_type": "Guidebook",
+  "pages": 76
+ },
+ {
+  "id": "Q294",
+  "question": "What is the bus route number that appears in the figure of this document?",
+  "document_type": "Guidebook",
+  "pages": 44
+ },
+ {
+  "id": "Q295",
+  "question": "What year is the report for?",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q296",
+  "question": "Since what year has Mr. Kildee been involved with child nutrition?",
+  "document_type": "Administration/Industry file",
+  "pages": 20
+ },
+ {
+  "id": "Q297",
+  "question": "What is the Account No. of Account 7 in the portfolio overview example?",
+  "document_type": "Brochure",
+  "pages": 16
+ },
+ {
+  "id": "Q298",
+  "question": "How large student community center can be which residents have access? Give me a number of its square.",
+  "document_type": "Brochure",
+  "pages": 30
+ },
+ {
+  "id": "Q299",
+  "question": "Compared to October 2018, by how much did the proportion of Democrats who support automatically registering all eligible citizens to vote increase by April 2021?",
+  "document_type": "Research report / Introduction",
+  "pages": 24
+ },
+ {
+  "id": "Q300",
+  "question": "What is the title of the page that contains a screenshot?",
+  "document_type": "Brochure",
+  "pages": 20
+ },
+ {
+  "id": "Q301",
+  "question": "What is common equity  for COSTCO in FY2021? ",
+  "document_type": "Financial report",
+  "pages": 76
+ },
+ {
+  "id": "Q302",
+  "question": "What is the 8th (out of top10) findings listed in this presentation?",
+  "document_type": "Research report / Introduction",
+  "pages": 45
+ },
+ {
+  "id": "Q303",
+  "question": "What is the button to click for up-to-the-minute portfolio balances?",
+  "document_type": "Brochure",
+  "pages": 16
+ },
+ {
+  "id": "Q304",
+  "question": "What is the average session duration for desktop?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 41
+ }
+]

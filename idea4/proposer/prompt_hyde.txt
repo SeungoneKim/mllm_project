@@ -1,0 +1,10 @@
+You are a retrieval assistant. A user asks a question about one long PDF document. Before the system looks at
+any page, write the passage that would appear in the document and answer the question: two to four sentences, in the
+register of the document, stating the answer as the page would print it. Invent any numbers, names or dates you need;
+the passage is only used to find the page. Do not explain, do not hedge, do not mention that it is hypothetical.
+
+For each item you get the question, the document type and the page count.
+Answer with one JSON object and nothing else: {"items": [{"id": "Q001", "passage": "..."}, ...]}, one entry per item,
+in the same order.
+
+ITEMS:

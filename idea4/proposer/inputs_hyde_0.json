@@ -1,0 +1,614 @@
+[
+ {
+  "id": "Q001",
+  "question": "list the top-3 models in Figure 3",
+  "document_type": "Academic paper",
+  "pages": 77
+ },
+ {
+  "id": "Q002",
+  "question": "How many districts were sampled during Wave III?",
+  "document_type": "Research report / Introduction",
+  "pages": 44
+ },
+ {
+  "id": "Q003",
+  "question": "Who is the defendant of this case?",
+  "document_type": "Administration/Industry file",
+  "pages": 15
+ },
+ {
+  "id": "Q004",
+  "question": "What animal is on the cover of each chapter?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 78
+ },
+ {
+  "id": "Q005",
+  "question": "Among all interviewees in the survey, what percentage of people are 18-29 years old and think possible for computers to make decisions without human bias? ",
+  "document_type": "Research report / Introduction",
+  "pages": 30
+ },
+ {
+  "id": "Q006",
+  "question": "What percentage of the shareholder was held by foreign companies and institutional investors as of March 31, 2007?",
+  "document_type": "Financial report",
+  "pages": 20
+ },
+ {
+  "id": "Q007",
+  "question": "How many geographic markers in Greater Houston, Texas?",
+  "document_type": "Guidebook",
+  "pages": 18
+ },
+ {
+  "id": "Q008",
+  "question": "How many slides include more than one figure? Here don't consider the charts.  ",
+  "document_type": "Tutorial/Workshop",
+  "pages": 20
+ },
+ {
+  "id": "Q009",
+  "question": "Describe the significant changes of the Risk Management Plan since last year.",
+  "document_type": "Administration/Industry file",
+  "pages": 15
+ },
+ {
+  "id": "Q010",
+  "question": "what is the change of  Best Buy's gross margins change from FY2022 to FY2021? Answer in percentage terms, round to 2 decimal places.",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q011",
+  "question": "In Figure 1's demonstration, what are the color of the nodes that appear in more than one clusters?",
+  "document_type": "Academic paper",
+  "pages": 23
+ },
+ {
+  "id": "Q012",
+  "question": "According to this report, from 2014 to 2015, one group has the most significant drop of percentage of households claiming their income was falling behind cost of living.\nWhich group is this, and what is the percentage droped?",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q013",
+  "question": "How many dogs and cats are there in page 17? Please write the answer in list format, e.g., [\"1\",\"2\"]",
+  "document_type": "Brochure",
+  "pages": 17
+ },
+ {
+  "id": "Q014",
+  "question": "How many Republicans are not confident at all that Trump keeps his own business interests separate from the decisions he makes as president?",
+  "document_type": "Research report / Introduction",
+  "pages": 28
+ },
+ {
+  "id": "Q015",
+  "question": "Who produced the document that was revised on May 2016?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q016",
+  "question": "who is the presenter of this slide?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 20
+ },
+ {
+  "id": "Q017",
+  "question": "what method did netflix use to pay the dividend to shareholders in FY2015.",
+  "document_type": "Financial report",
+  "pages": 72
+ },
+ {
+  "id": "Q018",
+  "question": "What three tabs can be seen on Garmin Connect's interface in the image?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 53
+ },
+ {
+  "id": "Q019",
+  "question": "What is total dividend of Erstwhile ITC Hotels Limited (in Rupee) between 1999 to 2000 year?",
+  "document_type": "Financial report",
+  "pages": 20
+ },
+ {
+  "id": "Q020",
+  "question": "When did the number of tweets referencing Germanwings exceed 200,000? Your report time should be in CET time, like '17:05 CET'.",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q021",
+  "question": "what percentage did Global streaming memberships increase from 2014 to 2015?Answer in percentage term, round to one decimal places.",
+  "document_type": "Financial report",
+  "pages": 72
+ },
+ {
+  "id": "Q022",
+  "question": "Among the US adults who think it's acceptable for companies to use automatic peronsal finance scores, what proportion of these people thinks because it would be effective? ",
+  "document_type": "Research report / Introduction",
+  "pages": 30
+ },
+ {
+  "id": "Q023",
+  "question": "According to this report, among the Hispanics shaped by four current personal financial situation, which situation involves the highest percentage that expects their future financial situation to get a lot worse?",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q024",
+  "question": "Between Java and WP, how large is the difference in percentage of their global developers mindshare?",
+  "document_type": "Research report / Introduction",
+  "pages": 34
+ },
+ {
+  "id": "Q025",
+  "question": "what profit  did Memberships contribute to in Domestic Streaming Segment in FY2015? Answer in thousands.",
+  "document_type": "Financial report",
+  "pages": 72
+ },
+ {
+  "id": "Q026",
+  "question": "According to the survey on April 25 - May 1, 2018, what are the domains with the highest percentage that adults are very confident and not at all confident of Donald Trump's govenment? Please write the answer in the list format and with alphabetical order, e.g., [\"A\",\"B\"]",
+  "document_type": "Research report / Introduction",
+  "pages": 17
+ },
+ {
+  "id": "Q027",
+  "question": "What is the zip code of the address to which the attached consumer complaint form send?",
+  "document_type": "Administration/Industry file",
+  "pages": 20
+ },
+ {
+  "id": "Q028",
+  "question": "What is the Email address in this document on the second cover page?",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q029",
+  "question": "How many all vendors have big data revenues over $250M?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 53
+ },
+ {
+  "id": "Q030",
+  "question": "What kind of albums are reducing the share of their business due to streaming?",
+  "document_type": "Research report / Introduction",
+  "pages": 36
+ },
+ {
+  "id": "Q031",
+  "question": "Where are the two plants of GODFREY PHILLIPS INDIA LIMITED located?",
+  "document_type": "Financial report",
+  "pages": 20
+ },
+ {
+  "id": "Q032",
+  "question": "How does this document define the law of good gestalt?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 15
+ },
+ {
+  "id": "Q033",
+  "question": "What does a point mutation of the codon TTT or thymine-thymine define?",
+  "document_type": "Academic paper",
+  "pages": 20
+ },
+ {
+  "id": "Q034",
+  "question": "what is total current assets in FY2023 for Bestbuy? Answer in million.",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q035",
+  "question": "What is the genotype corresponding to attached earlobes?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 78
+ },
+ {
+  "id": "Q036",
+  "question": "How many square miles did the Hamilton country covers on year 1882? Return me a rounded integer.",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q037",
+  "question": "Compared to ViQuAE, how many more QA pairs does SnapNtell have?",
+  "document_type": "Academic paper",
+  "pages": 20
+ },
+ {
+  "id": "Q038",
+  "question": "Among 4021 respondents,  what is the percentage of them having a smart phone?",
+  "document_type": "Research report / Introduction",
+  "pages": 44
+ },
+ {
+  "id": "Q039",
+  "question": "WHAT IS THE LAST YEAR PRESENT IN THE TABULUAR COLUMN?",
+  "document_type": "Administration/Industry file",
+  "pages": 15
+ },
+ {
+  "id": "Q040",
+  "question": "Which continent has the most number of registered participant for advanced science course in CTBTO?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 15
+ },
+ {
+  "id": "Q041",
+  "question": "What is the name of the governor as mentioned on the first page of the document?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q042",
+  "question": "Format the date mentioned on page 14 as YYYY-MM-DD.",
+  "document_type": "Administration/Industry file",
+  "pages": 15
+ },
+ {
+  "id": "Q043",
+  "question": "Regarding the global iOS breakdown, what percentage of the pie chart was iOS 9?",
+  "document_type": "Research report / Introduction",
+  "pages": 34
+ },
+ {
+  "id": "Q044",
+  "question": "What is the web link to this paper?",
+  "document_type": "Academic paper",
+  "pages": 20
+ },
+ {
+  "id": "Q045",
+  "question": "How many more Tweets are attributed to Germanwings than Lufthansa?",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q046",
+  "question": "According to the chart on page 14 how much time was spent with family and friends in 2010?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 15
+ },
+ {
+  "id": "Q047",
+  "question": "What is the title of case study given under unit-8 in table?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q048",
+  "question": "How many blogs mentioned Germanwings?",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q049",
+  "question": "Which shapes does the slide use to illustrate the closure aspect of Gestalt Principle of Visual Perception?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 15
+ },
+ {
+  "id": "Q050",
+  "question": "how does Best Buy record Merchandise inventories?",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q051",
+  "question": "In figure 5, what is the color of the line that has no intersection with any other line?",
+  "document_type": "Academic paper",
+  "pages": 24
+ },
+ {
+  "id": "Q052",
+  "question": "How many \"Redacted\" signals in Page 0286 in all?",
+  "document_type": "Administration/Industry file",
+  "pages": 20
+ },
+ {
+  "id": "Q053",
+  "question": "what is Cash and cash equivalents for Best Buy for the fiscal year ending January 28, 2023? Answer in million",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q054",
+  "question": "How many Tweets are attributed to Germanwings, Lufthansa, and Airbus in total?",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q055",
+  "question": "what is interest coverage ratio for AMCOR'FY 2020? round your answer to three decimal?",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q056",
+  "question": "At NTU, how many types of Field Sports can students participate in?",
+  "document_type": "Guidebook",
+  "pages": 44
+ },
+ {
+  "id": "Q057",
+  "question": "What's the averaged percentage of Latinos (Foreign born, Second generation, Third or higher generation) say all or most of their friends are Latinos?",
+  "document_type": "Research report / Introduction",
+  "pages": 32
+ },
+ {
+  "id": "Q058",
+  "question": "In how many hours Airbus incorporated a pop-up notification acknowledging the incident?",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q059",
+  "question": "How many square miles does the Hamilton country covers according to the document? Give me an appropriate integer.",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q060",
+  "question": "What is INF SERCRL LLP FAX No on page fourteen?",
+  "document_type": "Administration/Industry file",
+  "pages": 15
+ },
+ {
+  "id": "Q061",
+  "question": "What's the color of the Third of higher generation bar in the chart about Immigrant generations and U.S. Latinos?",
+  "document_type": "Research report / Introduction",
+  "pages": 32
+ },
+ {
+  "id": "Q062",
+  "question": "From this report, which subgroup among Hispanics has gained most confidence from 2008 to 2015? ",
+  "document_type": "Research report / Introduction",
+  "pages": 23
+ },
+ {
+  "id": "Q063",
+  "question": "What is Netflix working capital in FY2015?Answer in thousands.",
+  "document_type": "Financial report",
+  "pages": 72
+ },
+ {
+  "id": "Q064",
+  "question": "What score did PaLM-2L + Step-Back achieve in MMLU Physics?",
+  "document_type": "Academic paper",
+  "pages": 36
+ },
+ {
+  "id": "Q065",
+  "question": "How many fieldwork personnel in all for Wave I and Wave II?",
+  "document_type": "Research report / Introduction",
+  "pages": 44
+ },
+ {
+  "id": "Q066",
+  "question": "How to prepare for Tomorrow's Workplace Skills for QUARTER 3? ",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q067",
+  "question": "What is effective tax ratio of Best Buy for for the fiscal year ending January 28, 2023?Answer in percentage term, round to one decimal places.",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q068",
+  "question": "What is the difference of listening time in Avg. weekly hours between 2013 and 2014?",
+  "document_type": "Research report / Introduction",
+  "pages": 36
+ },
+ {
+  "id": "Q069",
+  "question": "When the complainant applied for return? Format your answer as YYYY-MM-DD.",
+  "document_type": "Administration/Industry file",
+  "pages": 20
+ },
+ {
+  "id": "Q070",
+  "question": "Excepted for the public holidays, when is the counter closed on Tuesday according to the provided operating hours?",
+  "document_type": "Guidebook",
+  "pages": 44
+ },
+ {
+  "id": "Q071",
+  "question": "what proportion does Best Buy have female employees in new, salaried field positions  for the fiscal year ending January 28, 2023?",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q072",
+  "question": "How many steps are involved in the binary fission of prokaryotic cells?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 78
+ },
+ {
+  "id": "Q073",
+  "question": "What date is mentioned on the second page? Format the date as YYYY-MM",
+  "document_type": "Research report / Introduction",
+  "pages": 20
+ },
+ {
+  "id": "Q074",
+  "question": "what is invested capital  of Best Buy for for the fiscal year ending January 28, 2023? Answer in million.",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q075",
+  "question": "How many green bars appear in Figure 1?",
+  "document_type": "Academic paper",
+  "pages": 36
+ },
+ {
+  "id": "Q076",
+  "question": "WHAT IS THE 2nd OBJECTIVE OF REGULATORY EFFICIENCY?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q077",
+  "question": "At which step, the loss spikes when without QK-norm?",
+  "document_type": "Academic paper",
+  "pages": 27
+ },
+ {
+  "id": "Q078",
+  "question": "Does llama-1 apply qknorm? Directly answer 'yse' or 'no'",
+  "document_type": "Academic paper",
+  "pages": 27
+ },
+ {
+  "id": "Q079",
+  "question": "What are the horizontal and vertical axis of Figure 3 respectively?",
+  "document_type": "Academic paper",
+  "pages": 23
+ },
+ {
+  "id": "Q080",
+  "question": "In figure 1, which relation arrows do not point to specific leaf nodes?",
+  "document_type": "Academic paper",
+  "pages": 24
+ },
+ {
+  "id": "Q081",
+  "question": "What DNA repair mechanisms does Figure 11 demonstrate?",
+  "document_type": "Academic paper",
+  "pages": 20
+ },
+ {
+  "id": "Q082",
+  "question": "According to the figure, what is the first step of cold start?",
+  "document_type": "Academic paper",
+  "pages": 22
+ },
+ {
+  "id": "Q083",
+  "question": "what goodwill does Best Buy have for for the fiscal year ending January 28, 2023?",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q084",
+  "question": "what's the topic of UNIT 14?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q085",
+  "question": "What type of court is noted on the cover page?",
+  "document_type": "Administration/Industry file",
+  "pages": 15
+ },
+ {
+  "id": "Q086",
+  "question": "In figure 4, which nodes are retrieved by RAPTOR for both questions?",
+  "document_type": "Academic paper",
+  "pages": 23
+ },
+ {
+  "id": "Q087",
+  "question": "Which executive directors have attended Board Meetings more than 6 times?",
+  "document_type": "Financial report",
+  "pages": 20
+ },
+ {
+  "id": "Q088",
+  "question": "how many Domestic store does Best Buy have in fiscal 2023?",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q089",
+  "question": "Where was Gestalt psychology concieved?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 15
+ },
+ {
+  "id": "Q090",
+  "question": "What are the HIT applications?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 20
+ },
+ {
+  "id": "Q091",
+  "question": "On the left or right side of the screen, can you immediately find information about the percentage of the total available students represented by your chosen search criteria? Answer 'left' or 'right'.",
+  "document_type": "Guidebook",
+  "pages": 18
+ },
+ {
+  "id": "Q092",
+  "question": "what is the email id of the mtre laurent nahmiash ?",
+  "document_type": "Administration/Industry file",
+  "pages": 15
+ },
+ {
+  "id": "Q093",
+  "question": "What are the two companies that offer both of business intelligence in its app and structured DB in its infrastructure? ",
+  "document_type": "Tutorial/Workshop",
+  "pages": 53
+ },
+ {
+  "id": "Q094",
+  "question": "What was the value of absolute percentage shortfall in India's GDP growth from 2002 to 2003 compared to the forecast?",
+  "document_type": "Financial report",
+  "pages": 20
+ },
+ {
+  "id": "Q095",
+  "question": "What are the top2 texts of the red words in the document?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q096",
+  "question": "What is the color of Kailali in the map of Page 12?",
+  "document_type": "Research report / Introduction",
+  "pages": 44
+ },
+ {
+  "id": "Q097",
+  "question": "Who are the non-executive and independent directors of GODFREY PHILLIPS INDIA LIMITED? Enumerate all of them in a list.",
+  "document_type": "Financial report",
+  "pages": 20
+ },
+ {
+  "id": "Q098",
+  "question": "In the SnapNTell model architecture, what is the image used as an example input in the paper?",
+  "document_type": "Academic paper",
+  "pages": 20
+ },
+ {
+  "id": "Q099",
+  "question": "What is thed dental telephone number for fullerton healthcare at NTU?",
+  "document_type": "Guidebook",
+  "pages": 44
+ },
+ {
+  "id": "Q100",
+  "question": "what is basic earnings per ordinary share in FY2023 for Bestbuy?",
+  "document_type": "Financial report",
+  "pages": 75
+ },
+ {
+  "id": "Q101",
+  "question": "What is the title of the diagram on page 9?",
+  "document_type": "Administration/Industry file",
+  "pages": 17
+ },
+ {
+  "id": "Q102",
+  "question": "what is advertsing expense of Neflix in FY 2015? Answer in millions",
+  "document_type": "Financial report",
+  "pages": 72
+ }
+]

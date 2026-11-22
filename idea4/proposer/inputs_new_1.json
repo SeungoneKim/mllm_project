@@ -1,0 +1,373 @@
+[
+ {
+  "id": "Q199",
+  "question": "Assume that in a survey conducted after July 2020, the percentage of Americans who believe China has done a \"good\" job dealing with the coronavirus outbreak increased by 10 percentage points, then what percentage of Americans would believe China has done a \"bad\" job (assuming the percentage of all the other options stays the same)?",
+  "document_type": "Research report / Introduction",
+  "pages": 22,
+  "inventory": "Contains charts on 14 pages (line 10, bar 6, pie or donut 1), tables on 3 pages, no figures, and text on 17 pages. Style: white, black, simple, blue, clean."
+ },
+ {
+  "id": "Q200",
+  "question": "On the chart showing average exit cap, there is one point that US, Europe, and China have the same average exit cap value. What is this value in USD million? Give me an integer",
+  "document_type": "Research report / Introduction",
+  "pages": 41,
+  "inventory": "Contains charts on 21 pages (bar 13, line 7, pie or donut 3, area 1, other 1), tables on 6 pages, figures on 12 pages (photo 11, map 3), and text on 37 pages. Style: white, blue, dark, black, red."
+ },
+ {
+  "id": "Q201",
+  "question": "How many steps are needed to apply for housing and themed engagement communities?",
+  "document_type": "Brochure",
+  "pages": 30,
+  "inventory": "Contains no charts, no tables, figures on 27 pages (photo 61), and text on 27 pages. Style: white, green, purple, serif, header."
+ },
+ {
+  "id": "Q202",
+  "question": "How much shares did COSTCO repurchase in FY2021?",
+  "document_type": "Financial report",
+  "pages": 76,
+  "inventory": "Contains charts on 1 page (line 1), tables on 33 pages, no figures, and text on 65 pages. Style: white, black, blue, links, simple."
+ },
+ {
+  "id": "Q203",
+  "question": "When number of visible instances = 60, which category has the largest proportion of missed instances?",
+  "document_type": "Academic paper",
+  "pages": 26,
+  "inventory": "Contains charts on 2 pages (line 2), tables on 4 pages, figures on 9 pages (diagram or flowchart 4, photo 4, other 2, illustration or icon 2), and text on 26 pages. Style: white, black, serif, monospace."
+ },
+ {
+  "id": "Q204",
+  "question": "According to Fig 10 architecture of DETR’s transformer, what is the colour of the Multi-Head Self-Attention layer?",
+  "document_type": "Academic paper",
+  "pages": 26,
+  "inventory": "Contains charts on 2 pages (line 2), tables on 4 pages, figures on 9 pages (diagram or flowchart 4, photo 4, other 2, illustration or icon 2), and text on 26 pages. Style: white, black, serif, monospace."
+ },
+ {
+  "id": "Q205",
+  "question": "How many triangles appear on the eighth side?",
+  "document_type": "Financial report",
+  "pages": 27,
+  "inventory": "Contains charts on 13 pages (bar 15, other 2, pie or donut 1, line 1), tables on 9 pages, figures on 7 pages (illustration or icon 5, screenshot 3, photo 1, diagram or flowchart 1), and text on 18 pages. Style: blue, clean, white, design, modern."
+ },
+ {
+  "id": "Q206",
+  "question": "According to the presentation, what are three bad fonts?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 27,
+  "inventory": "Contains charts on 1 page (bar 1, line 1), tables on 2 pages, figures on 25 pages (illustration or icon 21, photo 4, diagram or flowchart 3, screenshot 1), and text on 26 pages. Style: white, dark, border, decorative, vintage."
+ },
+ {
+  "id": "Q207",
+  "question": "List all the different icons about networks that can be found in Status Bar",
+  "document_type": "Guidebook",
+  "pages": 37,
+  "inventory": "Contains no charts, tables on 10 pages, figures on 14 pages (screenshot 12, illustration or icon 1, photo 1), and text on 36 pages. Style: white, blue, black, design, clean."
+ },
+ {
+  "id": "Q208",
+  "question": "What are the five steps of ValueEdge Insights?",
+  "document_type": "Brochure",
+  "pages": 20,
+  "inventory": "Contains no charts, tables on 3 pages, figures on 9 pages (photo 7, screenshot 2), and text on 16 pages. Style: white, blue, black, design, modern."
+ },
+ {
+  "id": "Q209",
+  "question": "According to the chart \"Levels of Analytics\", what are the four business analystics activities?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 63,
+  "inventory": "Contains charts on 8 pages (bar 6, line 3, other 1, scatter 1, area 1), tables on 9 pages, figures on 41 pages (illustration or icon 35, diagram or flowchart 11, photo 6, screenshot 3, other 2), and text on 58 pages. Style: black, white, simple, blue, design."
+ },
+ {
+  "id": "Q210",
+  "question": "What are two examples of reflecting surfaces?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 21,
+  "inventory": "Contains no charts, tables on 8 pages, figures on 15 pages (diagram or flowchart 23, photo 6, map 1), and text on 19 pages. Style: white, green, simple, diagrams, playful."
+ },
+ {
+  "id": "Q211",
+  "question": "What is the telephone no for The Limes Residential Home?",
+  "document_type": "Research report / Introduction",
+  "pages": 17,
+  "inventory": "Contains no charts, tables on 4 pages, no figures, and text on 16 pages. Style: white, header, black, purple, teal."
+ },
+ {
+  "id": "Q212",
+  "question": "List the primary questions asked about the services in this report.",
+  "document_type": "Research report / Introduction",
+  "pages": 17,
+  "inventory": "Contains no charts, tables on 4 pages, no figures, and text on 16 pages. Style: white, header, black, purple, teal."
+ },
+ {
+  "id": "Q213",
+  "question": "When was the last serious shock recorded in the table? The answer needs to be accurate to the year, month, day, hour, and minute. For example: 1883 Dec.7, 2 8 p.m.",
+  "document_type": "Academic paper",
+  "pages": 17,
+  "inventory": "Contains no charts, tables on 2 pages, figures on 2 pages (diagram or flowchart 4, illustration or icon 1), and text on 14 pages. Style: white, black, serif."
+ },
+ {
+  "id": "Q214",
+  "question": "How many years have there been more than 4,000 births (thousands)?",
+  "document_type": "Brochure",
+  "pages": 65,
+  "inventory": "Contains charts on 7 pages (bar 5, area 2), tables on 9 pages, figures on 30 pages (photo 26, diagram or flowchart 9, screenshot 2, illustration or icon 1), and text on 57 pages. Style: white, blue, black, simple, design."
+ },
+ {
+  "id": "Q215",
+  "question": "How many types of wheels are introduced in total?",
+  "document_type": "Brochure",
+  "pages": 26,
+  "inventory": "Contains no charts, tables on 16 pages, figures on 8 pages (photo 23, screenshot 1, diagram or flowchart 1), and text on 23 pages. Style: red, white, black, clean, modern."
+ },
+ {
+  "id": "Q216",
+  "question": "How many incorrect postures of measuring blood pressure are demostrated if this guidebook?",
+  "document_type": "Guidebook",
+  "pages": 27,
+  "inventory": "Contains no charts, tables on 3 pages, figures on 7 pages (diagram or flowchart 9, illustration or icon 4, screenshot 1), and text on 25 pages. Style: white, black, teal, blue, design."
+ },
+ {
+  "id": "Q217",
+  "question": "Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer.",
+  "document_type": "Administration/Industry file",
+  "pages": 16,
+  "inventory": "Contains no charts, tables on 3 pages, figures on 13 pages (photo 19, diagram or flowchart 1), and text on 13 pages. Style: white, black, serif, simple, sans-serif."
+ },
+ {
+  "id": "Q218",
+  "question": "In the pipeline diagram of the RAR model, which type of organism is used as the input case?",
+  "document_type": "Academic paper",
+  "pages": 28,
+  "inventory": "Contains no charts, tables on 11 pages, figures on 10 pages (diagram or flowchart 7, other 3, illustration or icon 1, screenshot 1, photo 1), and text on 25 pages. Style: white, black, blue, links, modern."
+ },
+ {
+  "id": "Q219",
+  "question": "How many libraries were imported in the code section of the PPT?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 68,
+  "inventory": "Contains charts on 5 pages (line 3, scatter 2, other 1), tables on 22 pages, figures on 40 pages (diagram or flowchart 32, photo 20, illustration or icon 6, other 4, map 1), and text on 52 pages. Style: white, blue, black, simple, dark."
+ },
+ {
+  "id": "Q220",
+  "question": "What company is a plaintiff?",
+  "document_type": "Administration/Industry file",
+  "pages": 17,
+  "inventory": "Contains no charts, no tables, no figures, and text on 17 pages. Style: white, black, blue, standard, document."
+ },
+ {
+  "id": "Q221",
+  "question": "What percentage of Republicans strongly favor automatically registering all eligible citizens to vote?",
+  "document_type": "Research report / Introduction",
+  "pages": 24,
+  "inventory": "Contains charts on 8 pages (bar 8), tables on 9 pages, no figures, and text on 18 pages. Style: white, black, red, serif, simple."
+ },
+ {
+  "id": "Q222",
+  "question": "How much did COSTCO spend on repurchasing of common stock in FY2021?Answer in millions.\n",
+  "document_type": "Financial report",
+  "pages": 76,
+  "inventory": "Contains charts on 1 page (line 1), tables on 33 pages, no figures, and text on 65 pages. Style: white, black, blue, links, simple."
+ },
+ {
+  "id": "Q223",
+  "question": "On the dataset map of PathMNIST, does the map by ground truth or pseudo-labels have a larger confidence variance?",
+  "document_type": "Academic paper",
+  "pages": 24,
+  "inventory": "Contains charts on 5 pages (bar 5, scatter 2, line 1), tables on 8 pages, figures on 8 pages (other 12, map 7, photo 1), and text on 23 pages. Style: white, black, serif, scientific, paper."
+ },
+ {
+  "id": "Q224",
+  "question": "Which account tweets content tagged #WednesdayWisdom?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 25,
+  "inventory": "Contains charts on 4 pages (bar 8, pie or donut 2, other 1), tables on 11 pages, figures on 9 pages (photo 7, diagram or flowchart 3, screenshot 3, illustration or icon 1), and text on 22 pages. Style: white, blue, dark, simple, logo."
+ },
+ {
+  "id": "Q225",
+  "question": "How many employees dose PWC Assurance have?",
+  "document_type": "Brochure",
+  "pages": 18,
+  "inventory": "Contains charts on 1 page (other 3), tables on 12 pages, figures on 15 pages (photo 12, illustration or icon 7, other 1), and text on 18 pages. Style: white, red, black, yellow, professional."
+ },
+ {
+  "id": "Q226",
+  "question": "How much does the Anchor Re-weighting method improve the performance of vanilla ICL on average?",
+  "document_type": "Academic paper",
+  "pages": 16,
+  "inventory": "Contains charts on 4 pages (line 10, bar 1), tables on 5 pages, figures on 9 pages (other 12, diagram or flowchart 2), and text on 14 pages. Style: black, white, paper, blue, serif."
+ },
+ {
+  "id": "Q227",
+  "question": "In the photo provided by BRYAN VOON,  how many different people are there wearing glasses?",
+  "document_type": "Brochure",
+  "pages": 24,
+  "inventory": "Contains charts on 2 pages (bar 2, pie or donut 1), tables on 9 pages, figures on 16 pages (photo 18, other 1, illustration or icon 1, diagram or flowchart 1), and text on 20 pages. Style: white, blue, purple, black, orange."
+ },
+ {
+  "id": "Q228",
+  "question": "Assume that after July 2020, the percentage of Republicans who believe \"China is an enemy of the U.S.\" increased by 10 percentage points, while the percentage of Democrats remained the same.  What would be the difference in the percentage between Republicans and Democrats at that time?",
+  "document_type": "Research report / Introduction",
+  "pages": 22,
+  "inventory": "Contains charts on 14 pages (line 10, bar 6, pie or donut 1), tables on 3 pages, no figures, and text on 17 pages. Style: white, black, simple, blue, clean."
+ },
+ {
+  "id": "Q229",
+  "question": "How many figures are shown in this guidebook to teach users \"Two-finger scrolling\" tips?",
+  "document_type": "Guidebook",
+  "pages": 76,
+  "inventory": "Contains no charts, tables on 21 pages, figures on 21 pages (illustration or icon 20, screenshot 7, diagram or flowchart 5), and text on 72 pages. Style: white, black, blue, simple, gray."
+ },
+ {
+  "id": "Q230",
+  "question": "In the United States, which group has the highest proportion of people who believe that the U.S. will have less influence in world affairs after the coronavirus outbreak compared to before the outbreak?",
+  "document_type": "Research report / Introduction",
+  "pages": 26,
+  "inventory": "Contains charts on 10 pages (bar 10, line 4), tables on 12 pages, no figures, and text on 22 pages. Style: white, black, blue, bars, design."
+ },
+ {
+  "id": "Q231",
+  "question": "According to the flowchart \"Analytics Value Chain\", what comes between Reporting and Action?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 63,
+  "inventory": "Contains charts on 8 pages (bar 6, line 3, other 1, scatter 1, area 1), tables on 9 pages, figures on 41 pages (illustration or icon 35, diagram or flowchart 11, photo 6, screenshot 3, other 2), and text on 58 pages. Style: black, white, simple, blue, design."
+ },
+ {
+  "id": "Q232",
+  "question": "List the areas that PWC performs IA support across.",
+  "document_type": "Brochure",
+  "pages": 18,
+  "inventory": "Contains charts on 1 page (other 3), tables on 12 pages, figures on 15 pages (photo 12, illustration or icon 7, other 1), and text on 18 pages. Style: white, red, black, yellow, professional."
+ },
+ {
+  "id": "Q233",
+  "question": "In the Ranking Prompt Example, what is the correct type of the car provided?",
+  "document_type": "Academic paper",
+  "pages": 28,
+  "inventory": "Contains no charts, tables on 11 pages, figures on 10 pages (diagram or flowchart 7, other 3, illustration or icon 1, screenshot 1, photo 1), and text on 25 pages. Style: white, black, blue, links, modern."
+ },
+ {
+  "id": "Q234",
+  "question": "What are the last four example websites in the figure of Page 29",
+  "document_type": "Guidebook",
+  "pages": 37,
+  "inventory": "Contains no charts, tables on 10 pages, figures on 14 pages (screenshot 12, illustration or icon 1, photo 1), and text on 36 pages. Style: white, blue, black, design, clean."
+ },
+ {
+  "id": "Q235",
+  "question": "What is the title of the of the Figure 2?",
+  "document_type": "Academic paper",
+  "pages": 17,
+  "inventory": "Contains no charts, tables on 2 pages, figures on 2 pages (diagram or flowchart 4, illustration or icon 1), and text on 14 pages. Style: white, black, serif."
+ },
+ {
+  "id": "Q236",
+  "question": "Which page of the guidebook refers to the most central part of San Francisco? Return me an integer.",
+  "document_type": "Guidebook",
+  "pages": 40,
+  "inventory": "Contains no charts, tables on 24 pages, figures on 18 pages (map 15, photo 5), and text on 29 pages. Style: blue, beige, map, black, borders."
+ },
+ {
+  "id": "Q237",
+  "question": "Which type of chart is shown in the what-if analysis?",
+  "document_type": "Brochure",
+  "pages": 16,
+  "inventory": "Contains charts on 1 page (pie or donut 1), tables on 11 pages, figures on 4 pages (diagram or flowchart 2, other 1, screenshot 1), and text on 16 pages. Style: clean, modern, design, blue, white."
+ },
+ {
+  "id": "Q238",
+  "question": "According to the definition in the paper, how many directed edges are there in a chain-type causal graph?",
+  "document_type": "Academic paper",
+  "pages": 28,
+  "inventory": "Contains charts on 1 page (bar 20), tables on 10 pages, figures on 8 pages (diagram or flowchart 5, other 2, map 1), and text on 22 pages. Style: white, black, serif, blue, bars."
+ },
+ {
+  "id": "Q239",
+  "question": "List the STAFF MEMBERS IN the RESIDENCE HALL",
+  "document_type": "Brochure",
+  "pages": 30,
+  "inventory": "Contains no charts, no tables, figures on 27 pages (photo 61), and text on 27 pages. Style: white, green, purple, serif, header."
+ },
+ {
+  "id": "Q240",
+  "question": "What is the performance of filter-then-rerank methods (w.o. ensemble) on 50-shot TACREV dataset?",
+  "document_type": "Academic paper",
+  "pages": 30,
+  "inventory": "Contains charts on 3 pages (line 3, bar 2), tables on 19 pages, figures on 5 pages (other 4, diagram or flowchart 2, illustration or icon 1), and text on 18 pages. Style: white, black, serif, table, simple."
+ },
+ {
+  "id": "Q241",
+  "question": "From 2009 to 2013, as for the adviser's organic growth rate,  how many years are higher than 2011?",
+  "document_type": "Brochure",
+  "pages": 65,
+  "inventory": "Contains charts on 7 pages (bar 5, area 2), tables on 9 pages, figures on 30 pages (photo 26, diagram or flowchart 9, screenshot 2, illustration or icon 1), and text on 57 pages. Style: white, blue, black, simple, design."
+ },
+ {
+  "id": "Q242",
+  "question": "What is the name of the company that created this presentation?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 27,
+  "inventory": "Contains charts on 1 page (bar 1, line 1), tables on 2 pages, figures on 25 pages (illustration or icon 21, photo 4, diagram or flowchart 3, screenshot 1), and text on 26 pages. Style: white, dark, border, decorative, vintage."
+ },
+ {
+  "id": "Q243",
+  "question": "How many Hispanics believe the U.S. can learn a great deal from other countries around the world about ways to slow the spread of coronavirus?",
+  "document_type": "Research report / Introduction",
+  "pages": 26,
+  "inventory": "Contains charts on 10 pages (bar 10, line 4), tables on 12 pages, no figures, and text on 22 pages. Style: white, black, blue, bars, design."
+ },
+ {
+  "id": "Q244",
+  "question": "In figure 3, how many distinct icons are used?",
+  "document_type": "Academic paper",
+  "pages": 21,
+  "inventory": "Contains no charts, tables on 4 pages, figures on 6 pages (diagram or flowchart 8), and text on 14 pages. Style: white, black, serif, blue, modern."
+ },
+ {
+  "id": "Q245",
+  "question": "What is the total percentage of income > 75k for the LinkedIn platform?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 25,
+  "inventory": "Contains charts on 4 pages (bar 8, pie or donut 2, other 1), tables on 11 pages, figures on 9 pages (photo 7, diagram or flowchart 3, screenshot 3, illustration or icon 1), and text on 22 pages. Style: white, blue, dark, simple, logo."
+ },
+ {
+  "id": "Q246",
+  "question": "What's the AP50 value of DETR with L1 loss and without GIoU loss on the COCO validation set?",
+  "document_type": "Academic paper",
+  "pages": 26,
+  "inventory": "Contains charts on 2 pages (line 2), tables on 4 pages, figures on 9 pages (diagram or flowchart 4, photo 4, other 2, illustration or icon 2), and text on 26 pages. Style: white, black, serif, monospace."
+ },
+ {
+  "id": "Q247",
+  "question": "What are the amounts on checks issued to the Mont Blanc company? Enumerate each amount within a list.",
+  "document_type": "Administration/Industry file",
+  "pages": 16,
+  "inventory": "Contains no charts, no tables, no figures, and text on 16 pages. Style: white, black, standard, serif."
+ },
+ {
+  "id": "Q248",
+  "question": "Where is Office of Residential Life & Housing Services?",
+  "document_type": "Brochure",
+  "pages": 30,
+  "inventory": "Contains no charts, no tables, figures on 27 pages (photo 61), and text on 27 pages. Style: white, green, purple, serif, header."
+ },
+ {
+  "id": "Q249",
+  "question": "How many figures in this document show the old gate of Tsinghua (\"Er Xiao Men\" in Chinese)?",
+  "document_type": "Guidebook",
+  "pages": 40,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 18 pages (photo 14, map 2, other 1, diagram or flowchart 1, illustration or icon 1), and text on 36 pages. Style: white, blue, black, header, serif."
+ },
+ {
+  "id": "Q250",
+  "question": "Which seven sensors are connected to the ECU?",
+  "document_type": "Tutorial/Workshop",
+  "pages": 32,
+  "inventory": "Contains no charts, tables on 5 pages, figures on 24 pages (photo 22, diagram or flowchart 14, illustration or icon 1), and text on 29 pages. Style: white, black, blue, red, purple."
+ },
+ {
+  "id": "Q251",
+  "question": "I want to see a doctor in the campus hospital.  After registering at the registration area, what is the next step?",
+  "document_type": "Guidebook",
+  "pages": 40,
+  "inventory": "Contains no charts, tables on 19 pages, figures on 18 pages (photo 14, map 2, other 1, diagram or flowchart 1, illustration or icon 1), and text on 36 pages. Style: white, blue, black, header, serif."
+ }
+]

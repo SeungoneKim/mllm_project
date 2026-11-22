@@ -71,6 +71,37 @@ def make_inputs():
     print(f"{len(items)} items in {N_CHUNKS} chunks; types {pool['gold_type'].value_counts().to_dict()}")
 
 
+def make_inputs_pool():
+    """Midterm: extend id_map.csv to the whole 304-question pool. The 144 existing pids are kept unchanged (renders
+    are named by pid); new questions get Q145... in a seeded order. Writes proposer/inputs_all.json (every item, for
+    the open-model proposer) and proposer/inputs_new_<k>.json (new items only, for an upper-bound proposer run)."""
+    qa = load_qa()
+    pool = build_pool(qa)
+    inv = json.loads((OUT / "inventory" / "docs.json").read_text())
+    missing = sorted(set(pool["doc_id"]) - set(inv))
+    assert not missing, f"inventory missing for {len(missing)} documents; run inventory.py --docs pool first"
+    old = pd.read_csv(PDIR / "id_map.csv")
+    new = pool[~pool["qid"].isin(set(old["qid"]))].copy()
+    new = new.iloc[np.random.default_rng(SEED + 1).permutation(len(new))]
+    new["pid"] = [f"Q{len(old) + i + 1:03d}" for i in range(len(new))]
+    sample = pd.read_csv(OUT / "sample.csv")
+    new["item_id"] = new["qid"].map(dict(zip(sample["qid"], sample["item_id"])))
+    cols = ["pid", "qid", "item_id", "doc_id", "gold_page", "gold_type", "question"]
+    ids = pd.concat([old[cols], new[cols]], ignore_index=True)
+    assert ids["pid"].is_unique and ids["qid"].is_unique
+    ids.to_csv(PDIR / "id_map.csv", index=False)
+    meta = pool.set_index("qid")
+    items = [{"id": r.pid, "question": r.question, "document_type": meta.loc[r.qid, "doc_type"],
+              "pages": int(meta.loc[r.qid, "n_pages"]), "inventory": vlm_inventory(inv[r.doc_id])}
+             for r in ids.itertuples()]
+    (PDIR / "inputs_all.json").write_text(json.dumps(items, indent=1, ensure_ascii=False))
+    new_items = [x for x in items if x["id"] not in set(old["pid"])]
+    for k, chunk in enumerate(np.array_split(np.arange(len(new_items)), N_CHUNKS)):
+        (PDIR / f"inputs_new_{k}.json").write_text(json.dumps([new_items[i] for i in chunk], indent=1, ensure_ascii=False))
+    print(f"id_map: {len(old)} kept + {len(new)} new = {len(ids)}; inputs_all.json and {N_CHUNKS} inputs_new chunks; "
+          f"new types {new['gold_type'].value_counts().to_dict()}")
+
+
 def clean_spec(t, spec):
     out = {}
     for k in SPEC_KEYS:
@@ -102,5 +133,29 @@ def collect():
     print(f"wrote {len(got)} specs")
 
 
+def collect_new():
+    """Midterm: add the upper-bound proposer's specs for the new pool questions (proposer/outputs_new_<k>.json)
+    to specs.jsonl. Existing specs are kept; the previous file is backed up as specs_144.jsonl."""
+    ids = pd.read_csv(PDIR / "id_map.csv")["pid"].tolist()
+    old = {json.loads(l)["pid"]: json.loads(l) for l in (PDIR / "specs.jsonl").open()}
+    if not (PDIR / "specs_144.jsonl").exists():
+        (PDIR / "specs_144.jsonl").write_text((PDIR / "specs.jsonl").read_text())
+    got = dict(old)
+    for k in range(N_CHUNKS):
+        data = json.loads((PDIR / f"outputs_new_{k}.json").read_text())
+        want = [x["id"] for x in json.loads((PDIR / f"inputs_new_{k}.json").read_text())]
+        have = [x["id"] for x in data["items"]]
+        assert have == want, f"chunk {k}: ids differ ({len(have)} vs {len(want)})"
+        for x in data["items"]:
+            t = str(x["type"]).lower()
+            assert t in TYPES, (x["id"], t)
+            got[x["id"]] = {"pid": x["id"], "type": t, "render": bool(x["render"]), "spec": clean_spec(t, x["spec"])}
+    assert sorted(got) == sorted(ids), f"{len(got)} specs vs {len(ids)} ids"
+    with (PDIR / "specs.jsonl").open("w") as f:
+        for pid in ids:
+            f.write(json.dumps(got[pid], ensure_ascii=False) + "\n")
+    print(f"wrote {len(got)} specs ({len(old)} kept, {len(got) - len(old)} new)")
+
+
 if __name__ == "__main__":
-    {"inputs": make_inputs, "collect": collect}[sys.argv[1]]()
+    {"inputs": make_inputs, "inputs_pool": make_inputs_pool, "collect": collect, "collect_new": collect_new}[sys.argv[1]]()

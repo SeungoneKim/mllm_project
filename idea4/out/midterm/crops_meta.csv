@@ -1,0 +1,306 @@
+pid,gold_type,in_inventory,element,area_frac,ocr_words,status
+Q001,chart,True,Safety human evaluation results for Llama 2-Chat compared to other open-source a,0.234,118.0,ok
+Q002,table,True,Wave I Wave II Wave III,0.199,96.0,ok
+Q003,text,True,,,,no element of gold type
+Q004,figure,True,,0.281,0.0,ok
+Q005,chart,True,,,,no element of gold type
+Q006,table,True,"Distribution of Shareholding as on 31st March, 2007",0.198,151.0,ok
+Q007,text,True,Major Metropolitan Area,0.07,28.0,ok
+Q008,figure,True,Current system fragments patient information,0.055,0.0,ok
+Q009,text,True,Has the Risk Management Plan been significantly changed since last year's submis,0.027,11.0,ok
+Q010,table,True,Consolidated Statements of Earnings,0.299,143.0,ok
+Q011,figure,True,Tree construction process: RAPTOR recursively clusters chunks of text based on t,0.081,13.0,ok
+Q012,chart,True,,,,no element of gold type
+Q013,figure,True,,0.16,0.0,ok
+Q014,chart,True,,,,no element of gold type
+Q015,text,True,Version 1.3 Revised May 2016,0.018,5.0,ok
+Q016,text,True,Medical Informatics and HIT Systems,0.147,5.0,ok
+Q017,text,True,,,,no element of gold type
+Q018,figure,True,Garmin Watch Display,0.083,0.0,ok
+Q019,table,True,Erstwhile ITC Hotels Limited,0.105,61.0,ok
+Q020,chart,True,Number of Tweets,0.31,15.0,ok
+Q021,table,True,Consolidated performance highlights,0.136,73.0,ok
+Q022,chart,True,,,,no element of gold type
+Q023,chart,True,Future financial expectations among Hispanics shaped by current personal financi,0.194,64.0,ok
+Q024,chart,True,Global Mobile Developers Mindshare,0.168,18.0,ok
+Q025,table,True,Domestic Streaming Segment,0.235,100.0,ok
+Q026,chart,True,Public’s confidence in Trump to handle several policy areas mixed,0.244,85.0,ok
+Q027,table,True,Policyholder information (if complaint is against other party's insurance),0.049,14.0,ok
+Q028,text,True,The Nebraska State Historical Society,0.015,5.0,ok
+Q029,chart,True,Vendors With Big Data Revenues Over $100M,0.436,13.0,ok
+Q030,figure,True,,,,no element of gold type
+Q031,text,True,,,,no element of gold type
+Q032,text,True,"The law of good gestalt focuses on the idea of conciseness, which is what all of",0.023,11.0,ok
+Q033,text,True,Molecular mechanisms of point mutation,0.011,16.0,ok
+Q034,table,True,Consolidated Balance Sheets,0.56,214.0,ok
+Q035,figure,True,Attached earlobe,0.064,0.0,ok
+Q036,text,True,Hamilton County Historic Building Survey,0.012,5.0,ok
+Q037,table,True,Comparison with existing VQA datasets Knowledge means the QA pairs are knowledge,0.096,116.0,ok
+Q038,figure,True,,,,no element of gold type
+Q039,table,True,Planning & Operational Systems - Privacy Table,0.248,224.0,ok
+Q040,figure,True,,,,no element of gold type
+Q041,text,True,GOVERNOR,0.004,1.0,ok
+Q042,text,True,Attorneys for The Toronto-Dominion Bank,0.012,5.0,ok
+Q043,chart,True,GLOBAL iOS BREAKDOWN,0.096,0.0,ok
+Q044,text,True,,,,no element of gold type
+Q045,table,True,Corporate Activity by the Numbers,0.107,0.0,ok
+Q046,chart,True,Time spent on weekends,0.145,0.0,ok
+Q047,text,True,Critical Thinking Case Study-Discrimination in the Workplace Continues-submit on,0.029,29.0,ok
+Q048,figure,True,Trends on Twitter,0.12,0.0,ok
+Q049,figure,True,,0.127,0.0,ok
+Q050,text,True,Merchandise Inventories,0.099,140.0,ok
+Q051,chart,True,Experiment Result on Conscious Incompetence,0.066,22.0,ok
+Q052,figure,True,,,,no element of gold type
+Q053,table,True,"Cash, Cash Equivalents and Restricted Cash",0.031,29.0,ok
+Q054,table,True,Corporate Activity by the Numbers,0.107,0.0,ok
+Q055,table,True,Consolidated Statements of Earnings,0.299,143.0,ok
+Q056,layout,True,,,,no element of gold type
+Q057,chart,True,,,,no element of gold type
+Q058,figure,True,(Airbus.com Hour 3),0.135,2.0,ok
+Q059,text,True,Hamilton County Historic Building Survey,0.012,5.0,ok
+Q060,text,True,INF S.E.N.C.R.L./LLP,0.015,2.0,ok
+Q061,chart,True,Immigrant generations and U.S. Latinos,0.119,30.0,ok
+Q062,chart,True,,,,no element of gold type
+Q063,table,True,CONSOLIDATED BALANCE SHEETS,0.55,188.0,ok
+Q064,table,True,Strong performance of STEP-BACK PROMPTING on STEM tasks achieving state-of-the-a,0.068,56.0,ok
+Q065,table,True,Wave I Wave II Wave III,0.199,96.0,ok
+Q066,text,True,QUARTER 4: Preparing for Tomorrow's Workplace Skills,0.019,7.0,ok
+Q067,table,True,Consolidated Statements of Earnings,0.299,143.0,ok
+Q068,figure,True,,,,no element of gold type
+Q069,text,True,,,,no element of gold type
+Q070,text,True,Monday to Thursday : 8.30am – 5.00pm Friday : 8.30am – 4.45pm Eve of Public Holi,0.031,26.0,ok
+Q071,text,True,Training and Development,0.032,36.0,ok
+Q072,figure,True,Binary fission of a prokaryotic cell,0.453,38.0,ok
+Q073,layout,True,,,,no element of gold type
+Q074,table,True,Consolidated Statements of Earnings,0.299,143.0,ok
+Q075,figure,True,Figure 1: Strong Performance of STEP-BACK PROMPTING,0.116,20.0,ok
+Q076,layout,True,,,,no element of gold type
+Q077,chart,True,An ablation with Chameleon-7B with and without QK-Norm.,0.046,29.0,ok
+Q078,table,True,Summary of core architecture and optimization decisions made in Chameleon in con,0.134,70.0,ok
+Q079,chart,True,,,,no element of gold type
+Q080,chart,True,,,,no element of gold type
+Q081,figure,True,DNA repair mechanisms,0.177,20.0,ok
+Q082,figure,True,Sythus overview.,0.117,33.0,ok
+Q083,text,True,See Notes to Consolidated Financial Statements.,0.03,1.0,ok
+Q084,text,True,Quiz #7 - Comprehension of Twenty Core Concepts from Unit 13 & 14,0.019,20.0,ok
+Q085,text,True,"1. As regards the allegations set forth at paragraphs 1, 2 3 and 4 of the Origin",0.067,8.0,ok
+Q086,chart,True,,,,no element of gold type
+Q087,table,True,Attendance at Board Meetings and last AGM,0.278,147.0,ok
+Q088,table,True,U.S. Stores,0.478,174.0,ok
+Q089,text,True,Gestalt psychology was conceived in the Berlin School of Experimental Psychology,0.089,24.0,ok
+Q090,text,True,,,,no element of gold type
+Q091,figure,True,,0.121,0.0,ok
+Q092,text,True,Attorneys for The Toronto-Dominion Bank,0.012,5.0,ok
+Q093,figure,True,,,,no element of gold type
+Q094,text,True,CIGARETTE INDUSTRY IN INDIA AND ITS POTENTIAL,0.025,8.0,ok
+Q095,layout,True,,,,no element of gold type
+Q096,figure,True,Wave-III Survey Sample Distribution (District Level),0.501,0.0,ok
+Q097,table,True,Attendance at Board Meetings and last AGM,0.278,147.0,ok
+Q098,figure,True,Our SnapNTell model architecture,0.13,46.0,ok
+Q099,table,True,Location,0.091,34.0,ok
+Q100,table,True,Consolidated Statements of Earnings,0.299,143.0,ok
+Q101,chart,True,,,,no element of gold type
+Q102,text,True,,,,no element of gold type
+Q103,text,True,,,,no element of gold type
+Q104,figure,True,People sitting in chairs,0.019,0.0,ok
+Q105,chart,True,Time spent on weekends,0.145,0.0,ok
+Q106,chart,True,,,,no element of gold type
+Q107,chart,True,,,,no element of gold type
+Q108,table,True,"Top Ten Shareholders as on 31st March, 2007",0.153,90.0,ok
+Q109,chart,True,,,,no element of gold type
+Q110,figure,True,Issues with multi-turn memory (left) can be improved with GAtt (right).,0.176,58.0,ok
+Q111,figure,True,Binary fission of a prokaryotic cell,0.453,38.0,ok
+Q112,table,True,Filtering statistics of the entity dataset.,0.26,134.0,ok
+Q113,figure,True,,0.601,22.0,ok
+Q114,figure,True,MIMIC-IT overview,0.197,106.0,ok
+Q115,table,True,Consolidated Balance Sheets,0.56,214.0,ok
+Q116,chart,True,Latinos see economic upward mobility for their children,0.056,7.0,ok
+Q117,figure,True,,,,no element of gold type
+Q118,chart,True,Global Mobile Apps by Number,0.277,13.0,ok
+Q119,table,True,In-context examples for multi-lingual translation query.,0.388,428.0,ok
+Q120,chart,True,,,,no element of gold type
+Q121,text,True,,,,no element of gold type
+Q122,chart,True,,,,no element of gold type
+Q123,text,True,Source: 17th Annual HIMSS Leadership Survey Sponsored by ACS HealthCare Solution,0.029,11.0,ok
+Q124,figure,True,,0.16,0.0,ok
+Q125,text,True,Medical Informatics and HIT Systems,0.147,5.0,ok
+Q126,text,True,This course is the 3rd year of the Logistics and Business Management Pathway tha,0.029,7.0,ok
+Q127,figure,True,,,,no element of gold type
+Q128,layout,True,,,,no element of gold type
+Q129,table,True,Technology and development,0.071,34.0,ok
+Q130,chart,True,"In both nations, young people have the most positive view of U.S.-Germany relati",0.106,45.0,ok
+Q131,text,True,,,,no element of gold type
+Q132,chart,True,% of U.S. adults with Hispanic ancestry who self-identify as,0.099,14.0,ok
+Q133,table,True,,,,no element of gold type
+Q134,chart,True,% who say __ is the world's leading economic power,0.097,2.0,ok
+Q135,table,True,,,,no element of gold type
+Q136,table,True,Performance on standard benchmarks.,0.155,147.0,ok
+Q137,text,True,Major Metropolitan Area,0.07,28.0,ok
+Q138,figure,True,,1.0,,crop covers the page
+Q139,chart,True,Younger Americans see relationship with China as more important than Germany,0.067,23.0,ok
+Q140,table,True,2015 National Survey of Latinos details,0.17,47.0,ok
+Q141,table,True,Category Contact,0.084,13.0,ok
+Q142,table,True,Consolidated Statements of Cash Flows,0.513,259.0,ok
+Q143,table,True,Strong performance of STEP-BACK PROMPTING on Knowledge QA tasks.,0.12,91.0,ok
+Q144,chart,True,,,,no element of gold type
+Q145,text,True,,,,no element of gold type
+Q146,table,True,Statistics of the three datasets used in our study.,0.049,36.0,ok
+Q147,figure,True,Value & Insights Dashboard,0.251,43.0,ok
+Q148,figure,True,,,,no element of gold type
+Q149,figure,True,Heart rate display during an outdoor run,0.078,11.0,ok
+Q150,chart,True,eCommerce Sales (In Billion $),0.28,22.0,ok
+Q151,chart,True,,,,no element of gold type
+Q152,figure,True,,,,no element of gold type
+Q153,figure,True,,,,no element of gold type
+Q154,layout,True,,,,no element of gold type
+Q155,table,True,"TABLE II
+DOWNSTREAM TASKS AND DATASETS OF RAG",0.676,327.0,ok
+Q156,chart,True,"Among Republicans, younger adults more likely than older people to favor policie",0.267,160.0,ok
+Q157,text,True,Business and Operating Risks,0.007,4.0,ok
+Q158,table,True,COSTCO WHOLESALE CORPORATION CONSOLIDATED BALANCE SHEETS,0.372,73.0,ok
+Q159,chart,True,"Wider partisan gap than in 2020 in views of whether U.S. job loss, trade deficit",0.359,151.0,ok
+Q160,figure,True,Basic Features of Your MacBook Air,0.468,28.0,ok
+Q161,table,True,,,,no element of gold type
+Q162,figure,True,Fuel System Block Diagrams - 2,0.215,4.0,ok
+Q163,table,True,3.8 Frequency Table,0.407,112.0,ok
+Q164,table,True,COSTCO WHOLESALE CORPORATION CONSOLIDATED BALANCE SHEETS,0.372,73.0,ok
+Q165,figure,True,,,,no element of gold type
+Q166,table,True,Warehouse Properties,0.114,39.0,ok
+Q167,figure,True,Ports on Your MacBook Air,0.381,0.0,ok
+Q168,table,True,InMail Best Practices Report,0.277,9.0,ok
+Q169,text,True,,,,no element of gold type
+Q170,figure,True,Campus Map,0.501,71.0,ok
+Q171,layout,True,,,,no element of gold type
+Q172,figure,True,Example question in our CLadder dataset featuring an instance of Simpson's parad,0.183,226.0,ok
+Q173,chart,True,Number of Debit Card users in India (In millions),0.05,6.0,ok
+Q174,figure,True,,0.098,0.0,ok
+Q175,table,True,"Sheeting for slabs, beam, column side and beam bottom Joints, ledges Posts",0.145,29.0,ok
+Q176,chart,True,,,,no element of gold type
+Q177,chart,True,,,,no element of gold type
+Q178,chart,True,Gross Profit,0.045,1.0,ok
+Q179,layout,True,,,,no element of gold type
+Q180,chart,True,VALUES AND BELIEFS,0.025,3.0,ok
+Q181,figure,True,2024 Camry,0.719,0.0,ok
+Q182,chart,True,Record share of voters say there was more campaign ‘mudslinging’,0.103,26.0,ok
+Q183,figure,True,Extending our multimodal retriever to zero-shot recognition on object detection ,0.089,41.0,ok
+Q184,text,True,,,,no element of gold type
+Q185,text,True,picture by Dato,0.012,3.0,ok
+Q186,figure,True,,0.441,20.0,ok
+Q187,figure,True,,,,no element of gold type
+Q188,chart,True,GROSS MONTHLY SALARY FOR GRADUATE YEAR 2022 (MEAN),0.061,2.0,ok
+Q189,figure,True,Scrolling Screenshot Example,0.084,12.0,ok
+Q190,chart,True,"Race, age, education differences evident in Trump's job approval",0.328,90.0,ok
+Q191,chart,True,% of U.S. adults who say the number of people killed or injured in traffic accid,0.049,9.0,ok
+Q192,figure,True,,,,no element of gold type
+Q193,chart,True,Our Core User Base,0.194,10.0,ok
+Q194,figure,True,Example question in our CLadder dataset featuring an instance of Simpson's parad,0.183,226.0,ok
+Q195,figure,True,XSE V6 shown in Wind Chill Pearl and Midnight Black Metallic roof(extra-cost col,0.205,18.0,ok
+Q196,text,True,,,,no element of gold type
+Q197,chart,True,"Republicans, older Americans more critical of China’s response to COVID-19",0.116,33.0,ok
+Q198,chart,True,Wide partisan gap on how U.S. has dealt with coronavirus; smaller differences in,0.133,79.0,ok
+Q199,chart,True,Most Americans see China as having dealt poorly with COVID-19,0.073,27.0,ok
+Q200,chart,True,Average Exit Cap ($100M+ Exits) US$M,0.98,,crop covers the page
+Q201,text,True,,,,no element of gold type
+Q202,text,True,,,,no element of gold type
+Q203,figure,True,,,,no element of gold type
+Q204,figure,True,Architecture of DETR's transformer,0.264,21.0,ok
+Q205,figure,True,,,,no element of gold type
+Q206,layout,True,,,,no element of gold type
+Q207,chart,True,,,,no element of gold type
+Q208,figure,True,,,,no element of gold type
+Q209,chart,True,Levels of Analytics,0.507,72.0,ok
+Q210,figure,True,DIFFRACTION Diagram,0.098,0.0,ok
+Q211,text,True,Overall summary,0.281,194.0,ok
+Q212,text,True,,,,no element of gold type
+Q213,table,True,,,,no element of gold type
+Q214,chart,True,U.S. Births: 1940-1980,0.403,11.0,ok
+Q215,figure,True,,,,no element of gold type
+Q216,figure,True,Incorrect postures when measuring blood pressure,0.117,0.0,ok
+Q217,figure,True,Lt. j.g. Michael Rucker treats the infected feet of a 7-year old Djibouti girl a,0.14,18.0,ok
+Q218,figure,True,Pipeline of RAR.,0.133,58.0,ok
+Q219,layout,True,,,,no element of gold type
+Q220,text,True,United States Court of Appeals,0.024,5.0,ok
+Q221,chart,True,Democrats more likely to strongly favor proposals aimed at making it easier to v,0.227,101.0,ok
+Q222,text,True,,,,no element of gold type
+Q223,figure,True,Data Map by ground truth,0.061,48.0,ok
+Q224,figure,True,Target tweet,0.184,35.0,ok
+Q225,figure,True,,0.405,9.0,ok
+Q226,table,True,The effect after adding parameter βi,0.083,46.0,ok
+Q227,figure,True,Bryan and his colleagues from DNV ReWind gathering over a meal,0.13,11.0,ok
+Q228,chart,True,Republicans are much more critical of China's handling of COVID-19 and have more,0.267,157.0,ok
+Q229,figure,True,,0.059,0.0,ok
+Q230,chart,True,,,,no element of gold type
+Q231,chart,True,,,,no element of gold type
+Q232,text,True,We perform IA support across 4 areas:,0.009,7.0,ok
+Q233,figure,True,Ranking Prompt Example,0.088,68.0,ok
+Q234,figure,True,Music app interface,0.023,6.0,ok
+Q235,figure,True,Diagram of Breccia Gash showing process of formation,0.097,0.0,ok
+Q236,figure,True,The 'Painted Ladies' Victorian mansions at Alamo Square Park,0.176,4.0,ok
+Q237,figure,True,,,,no element of gold type
+Q238,figure,True,The data-generating process of the CLADDER dataset,0.154,97.0,ok
+Q239,text,True,WOMEN AT TANDON (OTHMER),0.01,16.0,ok
+Q240,table,True,"Overall results of LLM-based ICL methods, SLM-based supervised methods, and our ",0.199,149.0,ok
+Q241,chart,True,Financial Advisors' Growth Rates,0.306,0.0,ok
+Q242,layout,True,,,,no element of gold type
+Q243,chart,True,% who say the U.S. can learn ___ from other countries around the world about way,0.234,93.0,ok
+Q244,figure,True,Comparison between the three paradigms of RAG,0.269,45.0,ok
+Q245,figure,True,,,,no element of gold type
+Q246,table,True,Effect of loss components on AP,0.142,87.0,ok
+Q247,text,True,The two NTC checks to Mont Blanc were each deposited into a Bank of America bank,0.052,27.0,ok
+Q248,text,True,,,,no element of gold type
+Q249,figure,True,,0.261,0.0,ok
+Q250,figure,True,Fuel System Block Diagrams - 2,0.215,4.0,ok
+Q251,figure,True,,0.206,129.0,ok
+Q252,table,True,Vicuna-13B and Llama2-13B's performance on MAVEN-ERE and Causal-TimeBank after p,0.163,128.0,ok
+Q253,figure,True,,,,no element of gold type
+Q254,layout,True,,,,no element of gold type
+Q255,figure,True,,,,no element of gold type
+Q256,table,True,Performance of all models on our CLADDER dataset v1.5.,0.146,182.0,ok
+Q257,table,True,Structured Markup,0.332,35.0,ok
+Q258,text,True,For the Eleventh Circuit,0.013,4.0,ok
+Q259,chart,True,,,,no element of gold type
+Q260,text,True,"The colder the area the faster the chemical reaction involving CFCs, the quicker",0.072,21.0,ok
+Q261,text,True,United States Court of Appeals,0.024,5.0,ok
+Q262,table,True,,,,no element of gold type
+Q263,chart,True,"US vs. Europe, post-IPO performance of all VC-backed IPOs*",0.633,12.0,ok
+Q264,chart,True,VALUES AND BELIEFS BY COUNTRY,0.443,0.0,ok
+Q265,chart,True,CONCERN ABOUT UNEMPLOYMENT BY COUNTRY,0.46,0.0,ok
+Q266,table,True,,0.236,305.0,ok
+Q267,chart,True,Unfavorable views of China reach new highs in U.S.,0.114,1.0,ok
+Q268,table,True,DIGITAL AD SPEND IN INDIA,0.224,16.0,ok
+Q269,table,True,COSTCO WHOLESALE CORPORATION CONSOLIDATED BALANCE SHEETS,0.372,73.0,ok
+Q270,text,True,Lead Coordinator,0.194,113.0,ok
+Q271,table,True,Down button,0.173,45.0,ok
+Q272,figure,True,,0.098,0.0,ok
+Q273,figure,True,,,,no element of gold type
+Q274,figure,True,Map of North America,0.671,22.0,ok
+Q275,chart,True,Older Americans turn even more negative toward China in recent months,0.124,7.0,ok
+Q276,text,True,Editing An SMS,0.005,3.0,ok
+Q277,figure,True,NUS BUSINESS SCHOOL,0.38,0.0,ok
+Q278,chart,True,Performance gap recovered as a function of strong student size on NLP tasks,0.03,12.0,ok
+Q279,table,True,"Accuracy of standard promoting (Standard), chain-of-thought promoting (CoT), and",0.117,87.0,ok
+Q280,layout,True,,,,no element of gold type
+Q281,text,True,,,,no element of gold type
+Q282,text,True,Wi-Fi Connect,0.004,2.0,ok
+Q283,text,True,South Asian Studies Programme,0.126,129.0,ok
+Q284,figure,True,,,,no element of gold type
+Q285,text,True,(CA. Bar No. 239516),0.014,12.0,ok
+Q286,table,True,InMail Best Practices Report,0.277,9.0,ok
+Q287,figure,True,The Combustion Process,0.123,0.0,ok
+Q288,text,True,National Atmospheric Research Laboratory (NARL),0.018,5.0,ok
+Q289,layout,True,,,,no element of gold type
+Q290,layout,True,,,,no element of gold type
+Q291,chart,True,,,,no element of gold type
+Q292,figure,True,Multi-Categories for Diverse Content Interests,1.0,,crop covers the page
+Q293,layout,True,,,,no element of gold type
+Q294,figure,True,,,,no element of gold type
+Q295,layout,True,,,,no element of gold type
+Q296,text,True,"Today, we will hear from experts who will help shed light on commodity distribut",0.017,46.0,ok
+Q297,figure,True,,,,no element of gold type
+Q298,text,True,Weinstein Hall Description,0.12,0.0,ok
+Q299,chart,True,Partisan gaps on automatic voter registration and removing inactive voters from ,0.157,105.0,ok
+Q300,figure,True,Value & Insights Dashboard,0.251,43.0,ok
+Q301,table,True,COSTCO WHOLESALE CORPORATION CONSOLIDATED BALANCE SHEETS,0.372,73.0,ok
+Q302,layout,True,,,,no element of gold type
+Q303,figure,True,,,,no element of gold type
+Q304,table,True,Mastering Strategic SEO Audits,0.455,67.0,ok

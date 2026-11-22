@@ -1,0 +1,38 @@
+# Rejection-sampling fine-tuning of the proposer (plan, Section 6). Read by train_proposer.py.
+# Command-line --set key=value overrides any entry (e.g. --set max_steps=20 n_train=32 for the dry run).
+run_name: rsft_spec_v1
+model: Qwen/Qwen2.5-VL-7B-Instruct          # text only: no image is ever passed
+train_file: out/final/train/sft_spec.jsonl  # written by build_train.py (relative to idea4/)
+dev_file: out/final/dev/sft_spec.jsonl
+output_root: /media/ephemeral/dre/mmml_idea4/checkpoints   # checkpoints never go under the project folder
+n_train: 0            # 0 = every training row; otherwise a seeded subsample (training-set size ablation)
+n_dev: 0              # 0 = every dev row for the eval loss
+seed: 777
+
+# LoRA on every linear layer of the language model (the vision tower is untouched)
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target_regex: 'model\.language_model\.layers\.\d+\.(self_attn\.(q|k|v|o)_proj|mlp\.(gate|up|down)_proj)'
+
+# optimisation
+learning_rate: 1.0e-4
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+num_train_epochs: 3
+max_steps: -1         # > 0 overrides the epochs (dry run)
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 4   # effective batch 16
+per_device_eval_batch_size: 4
+max_length: 2048
+bf16: true
+gradient_checkpointing: true
+completion_only_loss: true       # loss on the target JSON only, not on the prompt
+
+# logging and checkpoints
+logging_steps: 5
+eval_steps: 50
+save_steps: 50
+save_total_limit: 6
+report_to: wandb      # "none" logs to a local CSV only (log_history.csv in the run directory)
+wandb_project: mmml-idea4

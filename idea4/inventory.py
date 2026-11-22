@@ -5,18 +5,27 @@
   python inventory.py aggregate   # CPU: merges shards into pages.jsonl, writes docs.json and check.txt
 
 Each shard writes out/inventory/pages.shard<k>.jsonl. The run is resumable: pages already written are skipped.
+
+Final phase (LongDocURL, vLLM backend; outputs under out/final/longdocurl/inventory):
+  CUDA_VISIBLE_DEVICES=0 python inventory.py run --dataset longdocurl --docs all --backend vllm --shard 0 --nshards 2
+  python inventory.py aggregate --dataset longdocurl --docs all
+Backend check on a page list (csv with doc_id,page), written to another folder so the midterm files stay untouched:
+  CUDA_VISIBLE_DEVICES=0 python inventory.py run --docs pool --backend vllm --pages out/final/check_vllm/pages.csv \
+      --inv-dir out/final/check_vllm/vllm
 """
 import argparse
 import json
 import math
 import re
+import time
 from collections import Counter
+from pathlib import Path
 
 import pandas as pd
 from PIL import Image
 
-from common import (MIN_TEXT_WORDS, OUT, SOURCE_TO_TYPE, build_pool, doc_texts, load_qa, n_words,
-                    page_image_path)
+from common import (DATASET, DATASETS, MIN_TEXT_WORDS, OUT, SOURCE_TO_TYPE, build_pool, build_train_pool, doc_texts,
+                    load_qa, n_words, page_image_path)
 
 MODEL = "Qwen/Qwen2.5-VL-7B-Instruct"
 MAX_PIXELS = 1024 * 1024  # image budget of about 1 megapixel
@@ -141,7 +150,9 @@ class VLLMBackend:
         self.SamplingParams = SamplingParams
 
     def generate(self, images, prompts, max_tokens):
-        sp = self.SamplingParams(temperature=0.0, max_tokens=max_tokens)
+        # HF generate() applies the checkpoint's generation_config (repetition_penalty 1.05) even when greedy;
+        # vLLM does not when SamplingParams are given, so it is set here to decode the same way.
+        sp = self.SamplingParams(temperature=0.0, max_tokens=max_tokens, repetition_penalty=1.05)
         msgs = [[{"role": "user", "content": [{"type": "image_pil", "image_pil": im},
                                                {"type": "text", "text": p}]}] for im, p in zip(images, prompts)]
         outs = self.llm.chat(msgs, sp, use_tqdm=False)
@@ -175,15 +186,19 @@ class HFBackend:
 
 # ---------- run ----------
 
+DOCS_FILE = "sample_docs.txt"  # or pool_docs.txt (--docs pool)
+
+
 def sampled_docs():
-    return (OUT / "sample_docs.txt").read_text().split()
+    return (OUT / DOCS_FILE).read_text().split()
 
 
 def shard_files():
     return sorted(INV_DIR.glob("pages.shard*.jsonl"))
 
 
-def run(backend_name, limit, batch, shard, nshards):
+def run(backend_name, limit, batch, shard, nshards, only=None):
+    """only: optional set of (doc_id, page) to restrict the run to."""
     INV_DIR.mkdir(parents=True, exist_ok=True)
     done = set()
     for path in shard_files():
@@ -194,7 +209,7 @@ def run(backend_name, limit, batch, shard, nshards):
     todo, k = [], 0
     for d in sampled_docs():
         for i, text in enumerate(doc_texts(d)):
-            if k % nshards == shard and (d, i + 1) not in done:
+            if k % nshards == shard and (d, i + 1) not in done and (only is None or (d, i + 1) in only):
                 todo.append((d, i + 1, n_words(text)))
             k += 1
     if limit:
@@ -204,6 +219,7 @@ def run(backend_name, limit, batch, shard, nshards):
         return
 
     be = VLLMBackend() if backend_name == "vllm" else HFBackend()
+    t0 = time.time()
     with (INV_DIR / f"pages.shard{shard}.jsonl").open("a") as f:
         for k in range(0, len(todo), batch):
             chunk = todo[k:k + batch]
@@ -243,7 +259,9 @@ def run(backend_name, limit, batch, shard, nshards):
                        "ocr_text": ocr[i][0], "ocr_method": ocr[i][1]}
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
             f.flush()
-            print(f"{k + len(chunk)}/{len(todo)} pages, retries {len(retry)}, vlm ocr {len(vlm_ocr)}", flush=True)
+            n = k + len(chunk)
+            print(f"{n}/{len(todo)} pages, retries {len(retry)}, vlm ocr {len(vlm_ocr)}, "
+                  f"{(time.time() - t0) / n:.2f} s/page since model load", flush=True)
 
 
 # ---------- aggregate and check ----------
@@ -297,8 +315,14 @@ def aggregate():
 
 def check(pages):
     """For every pool question in the sampled documents: does the inventory list the gold type on the gold page?
-    The inventory has no layout type, so layout gold counts as found when text or other is listed."""
-    pool = build_pool(load_qa())
+    The inventory has no layout type, so layout gold counts as found when text or other is listed.
+    LongDocURL: single-page, single-type questions; its Figure label covers charts, so chart or figure counts."""
+    if DATASET == "longdocurl":
+        pool = build_train_pool(load_qa())
+        pool = pool[pool["single_page"] & (pool["gold_type"] != "several")].copy()
+        pool["gold_page"] = pool["ev_pages"].str[0]
+    else:
+        pool = build_pool(load_qa())
     pool = pool[pool["doc_id"].isin(set(sampled_docs()))]
     rows = []
     for _, q in pool.iterrows():
@@ -307,6 +331,8 @@ def check(pages):
             continue
         types = {e["type"] for e in r["parsed"]["elements"]} if r["parse_ok"] else set()
         want = {"layout": {"text", "other"}}.get(q["gold_type"], {q["gold_type"]})
+        if DATASET == "longdocurl" and q["gold_type"] == "figure":
+            want = {"chart", "figure"}
         rows.append({"gold_type": q["gold_type"], "parse_ok": r["parse_ok"], "found": bool(types & want)})
     df = pd.DataFrame(rows)
     n_fail = sum(not r["parse_ok"] for r in pages.values())
@@ -333,8 +359,22 @@ if __name__ == "__main__":
     ap.add_argument("--batch", type=int, default=16)
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--nshards", type=int, default=1)
+    ap.add_argument("--docs", default="sample",
+                    help="reads out/<name>_docs.txt. sample: the 37 Part A documents; pool: every document of the "
+                         "304-question pool; all: every LongDocURL document kept after dedup (--dataset longdocurl)")
+    ap.add_argument("--dataset", choices=DATASETS, default=DATASET, help="read by common.py at import")
+    ap.add_argument("--pages", help="csv with doc_id,page: run only these pages")
+    ap.add_argument("--inv-dir", help="write the shard files here instead of out/inventory")
     args = ap.parse_args()
+    DOCS_FILE = f"{args.docs}_docs.txt"
+    if args.inv_dir:
+        INV_DIR = Path(args.inv_dir)
+        PAGES_FILE = INV_DIR / "pages.jsonl"
     if args.cmd == "run":
-        run(args.backend, args.limit, args.batch, args.shard, args.nshards)
+        only = None
+        if args.pages:
+            sel = pd.read_csv(args.pages, dtype={"doc_id": str})
+            only = set(zip(sel["doc_id"], sel["page"].astype(int)))
+        run(args.backend, args.limit, args.batch, args.shard, args.nshards, only)
     else:
         aggregate()

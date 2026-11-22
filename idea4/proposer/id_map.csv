@@ -146,3 +146,165 @@ Q141,988,,SAO-StudentSupport_Guidebook-Content.pdf,13,table,Which email should a
 Q142,1071,,BESTBUY_2023_10K.pdf,42,table,"Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for Best Buy in FY2022?"
 Q143,456,P2,STEPBACK.pdf,6,table,How much higher is the accuracy of PaLM-2L + RAG compared to PaLM-2L on TimeQA?
 Q144,377,,afe620b9beac86c1027b96d31d396407.pdf,2,chart,"What are the years specified in the pie chart of the document? Format all of the years in a list like ['2006', '2007', '2011']"
+Q145,578,,e639029d16094ea71d964e2fb953952b.pdf,5,text,What date is mentioned at the beginning of page(1)? Format the date as YYYY-MM-DD
+Q146,289,,2303.05039v2.pdf,4,table,How many items in total of Amazon related datasets in the paper? Please write the answer in int format. 
+Q147,805,,transform-software-delivery-with-valueedge-brochure.pdf,10,figure,What is the name of the workspace shown as an example?
+Q148,965,,disciplined-agile-business-analysis-160218012713_95.pdf,39,figure,How many different Chinese characters are shown in slide?
+Q149,84,,honor_watch_gs_pro.pdf,23,figure,What is the color on the watch that shows the aerobic zone?
+Q150,416,,ecommerceopportunityindia-141124010546-conversion-gate01_95.pdf,12,chart,What multiple of the 2014 e-commerce sales was achieved in 2018?
+Q151,425,,catvsdogdlpycon15se-150512122612-lva1-app6891_95.pdf,11,chart,The overlap of which two capabilities is considered the danger zone?
+Q152,896,,mi_phone.pdf,16,figure,"How many interface layout examples of virtual keypads are shown in Chapter 3 for text input purpose? 
+"
+Q153,20,,fdac8d1e9ef56519371df7e6532df27d.pdf,17,figure,What does the map in the report shows?
+Q154,160,,avalaunchpresentationsthatkickasteriskv3copy-150318114804-conversion-gate01_95.pdf,2,layout,How many reasons your presentation needs for asterisk kicked?
+Q155,80,,2312.10997v5.pdf,13,table,"According to table II, which are the datasets that has exactly three methods?"
+Q156,925,,PP_2021.04.22_voting-access_REPORT.pdf,11,chart,"Among Republicans, which age group has the highest proportion of support for making Election Day a national holiday?"
+Q157,1027,,COSTCO_2021_10K.pdf,9,text,What does Costco rely heavily on for its financial performance in FY2021?
+Q158,1014,,COSTCO_2021_10K.pdf,38,table,What is total long-term Liabilities for COSTCO in FY 2021? Anwser in millions
+Q159,116,,PG_2021.03.04_US-Views-on-China_FINAL.pdf,22,chart,"According to the survry,  what's the absolute percent change of dem/lean dem respondents viewing China's growing military power a very serious threat from 2020 to 2021?"
+Q160,204,,Macbook_air.pdf,26,figure,"According to this guideline, what is on the left side of the MacBook Air's camera?"
+Q161,139,,efd88e41c5f2606c57929cac6c1c0605.pdf,7,table,How many chapters are in this report?
+Q162,751,,efis-140411041451-phpapp01_95.pdf,15,figure,How many outputs does the example ECU have?
+Q163,311,,91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf,29,table,"In the table at page 28,  which signal has the least frequency in the guidebook?"
+Q164,1021,,COSTCO_2021_10K.pdf,38,table,what is current liabilities to total liabilities for COSTCO in FY2021? Round your answer to three decimal places.
+Q165,50,,ddoseattle-150627210357-lva1-app6891_95.pdf,25,figure,"In the cartoon in page 25, what does the hippo represent?"
+Q166,1028,,COSTCO_2021_10K.pdf,19,table,How many membership warehouses did COSTCO operate at 2021?
+Q167,201,,Macbook_air.pdf,30,figure,"According to this guideline, enumerate all jacks or ports located at the right side of MacBook Air."
+Q168,151,,finalpresentationdeck-whatwhyhowofcertificationsocial-160324220748_95.pdf,12,table,"Regarding the table for 3rd sampled question for the exam, what is the total number of non-response InMails for Recruiter A and B?"
+Q169,977,,2312.04350v3.pdf,3,text,What rung is the second ladder of causation refer to?
+Q170,196,,guojixueshengshenghuozhinanyingwen9.1.pdf,34,figure,"What is the place locating at the intersection between Zijing Road and Xuetang Road? Give me the letter shown in the campus map of this guideline.  For example, ""A"". "
+Q171,992,,Guide-for-international-students-web.pdf,1,layout,What is NTU standing for in this guidebook?
+Q172,974,,2312.04350v3.pdf,2,figure,how many key steps did the author divide causal inference into?
+Q173,414,,ecommerceopportunityindia-141124010546-conversion-gate01_95.pdf,15,chart,How many more debit card users in millions were there in India in 2015 compared to 2014?
+Q174,555,,StudentSupport_Guidebook.pdf,34,figure,What is the coffee brand name shown in figure of the document?
+Q175,720,,formwork-150318073913-conversion-gate01_95.pdf,6,table,Is 20mm Sheeting or 25mm Sheeting an appropriate size for timber formwork?
+Q176,684,,11-21-16-Updated-Post-Election-Release.pdf,10,chart,Do more men or women (in %) think a female president will be elected in a lifetime?
+Q177,889,,2312.09390v1.pdf,14,chart,"In Figure 9 including three subfigures, among six different methods, which one is the best?"
+Q178,488,,q1-2023-bilibili-inc-investor-presentation.pdf,5,chart,By what percentage has gross profit increased in Q1 of 2023 compared to Q1 of 2022?
+Q179,155,,finalpresentationdeck-whatwhyhowofcertificationsocial-160324220748_95.pdf,22,layout,The quote colored in blue is said by whom?
+Q180,171,,asdaaburson-marstellerarabyouthsurvey2014-140407100615-phpapp01_95.pdf,10,chart,"In 2014, respondents who believe traditional values are outdated increased by how many percentage points compared to 2011?"
+Q181,480,,camry_ebrochure.pdf,1,figure,What color is the car on the cover?
+Q182,683,,11-21-16-Updated-Post-Election-Release.pdf,7,chart,What is the highest point of % of voters who say there was more mudslinging than in past elections?
+Q183,448,,RAR.pdf,7,figure,"In the example image for extending RAR to zero-shot recognition on object detection datasets, how many bounding boxes (bboxes) are there in total?"
+Q184,22,,fdac8d1e9ef56519371df7e6532df27d.pdf,6,text,What are the uses of Indian remote sensing satellite constellation?
+Q185,434,,catvsdogdlpycon15se-150512122612-lva1-app6891_95.pdf,34,text,Which dataset was introduced in the 'coding time' section of the PPT for training?
+Q186,157,,avalaunchpresentationsthatkickasteriskv3copy-150318114804-conversion-gate01_95.pdf,3,figure,How many children are being read to in the photograph of Page 3?
+Q187,962,,disciplined-agile-business-analysis-160218012713_95.pdf,1,figure,How many black arrows are part of the DISCIPLINED AGILE logo?
+Q188,998,,NUS-Business-School-BBA-Brochure-2024.pdf,3,chart,"From 2022 graduate employment survey,  graduates with which degree have the highest average monthly salary?"
+Q189,92,,nova_y70.pdf,15,figure,"In the demostration of how to use a Knuckle to Take a Scrolling Screenshot, what buildings appear in the first picture?"
+Q190,694,,PP_2020.08.06_COVID-19-Restrictions_FINAL-1.pdf,20,chart,How many percent of White Americans disapprove of the way Trump does as president?
+Q191,807,,PI_2017.10.04_Automation_FINAL.pdf,36,chart,"In the survey conducted May 1-15, 2017, what percentage of U.S. adults says the number of people killed or injured in traffic accidents will not decrease if driverless vehicles become widespread?"
+Q192,536,,amb-siteaudits-ds15-150204174043-conversion-gate01_95.pdf,28,figure,Which category has the most topical trust flows?
+Q193,490,,q1-2023-bilibili-inc-investor-presentation.pdf,7,chart,What percentage of users are under 35?
+Q194,976,,2312.04350v3.pdf,2,figure,What subskill does we need to collect the available data?
+Q195,482,,camry_ebrochure.pdf,3,figure,How many cars appear on page three?
+Q196,232,,0b85477387a9d0cc33fca0f4becaa0e5.pdf,1,text,"Who Visited the U.S. Naval Medical Research centre on November 29, 2012 in the document?"
+Q197,926,,PG_20.07.30_U.S.-Views-China_final.pdf,11,chart,What percentage does Republicans in the United States rate China's response good to the COVID-19 pandemic?
+Q198,360,,PG_2020.05.21_International-Cooperation-COVID_FINAL.pdf,14,chart,How much greater is the partisan divide in the U.S. compared to the U.K. regarding whether the handling of the coronavirus outbreak has been good/excellent?
+Q199,929,,PG_20.07.30_U.S.-Views-China_final.pdf,5,chart,"Assume that in a survey conducted after July 2020, the percentage of Americans who believe China has done a ""good"" job dealing with the coronavirus outbreak increased by 10 percentage points, then what percentage of Americans would believe China has done a ""bad"" job (assuming the percentage of all the other options stays the same)?"
+Q200,41,,earlybird-110722143746-phpapp02_95.pdf,26,chart,"On the chart showing average exit cap, there is one point that US, Europe, and China have the same average exit cap value. What is this value in USD million? Give me an integer"
+Q201,907,,NYU_graduate.pdf,25,text,How many steps are needed to apply for housing and themed engagement communities?
+Q202,1025,,COSTCO_2021_10K.pdf,29,text,How much shares did COSTCO repurchase in FY2021?
+Q203,546,,2005.12872v3.pdf,25,figure,"When number of visible instances = 60, which category has the largest proportion of missed instances?"
+Q204,549,,2005.12872v3.pdf,22,figure,"According to Fig 10 architecture of DETR’s transformer, what is the colour of the Multi-Head Self-Attention layer?"
+Q205,492,,q1-2023-bilibili-inc-investor-presentation.pdf,8,figure,How many triangles appear on the eighth side?
+Q206,159,,avalaunchpresentationsthatkickasteriskv3copy-150318114804-conversion-gate01_95.pdf,6,layout,"According to the presentation, what are three bad fonts?"
+Q207,894,,mi_phone.pdf,10,chart,List all the different icons about networks that can be found in Status Bar
+Q208,806,,transform-software-delivery-with-valueedge-brochure.pdf,17,figure,What are the five steps of ValueEdge Insights?
+Q209,42,,ddoseattle-150627210357-lva1-app6891_95.pdf,12,chart,"According to the chart ""Levels of Analytics"", what are the four business analystics activities?"
+Q210,958,,b3m5kaeqm2w8n4bwcesw-140602121350-phpapp02_95.pdf,9,figure,What are two examples of reflecting surfaces?
+Q211,132,,379f44022bb27aa53efd5d322c7b57bf.pdf,1,text,What is the telephone no for The Limes Residential Home?
+Q212,134,,379f44022bb27aa53efd5d322c7b57bf.pdf,3,text,List the primary questions asked about the services in this report.
+Q213,130,,fd76bbefe469561966e5387aa709c482.pdf,7,table,"When was the last serious shock recorded in the table? The answer needs to be accurate to the year, month, day, hour, and minute. For example: 1883 Dec.7, 2 8 p.m."
+Q214,953,,csewt7zsecmmbzjufbyx-signature-24d91a254426c21c3079384270e1f138dc43a271cfe15d6d520d68205855b2a3-poli-150306115347-conversion-gate01_95.pdf,8,chart,"How many years have there been more than 4,000 births (thousands)?"
+Q215,484,,camry_ebrochure.pdf,14,figure,How many types of wheels are introduced in total?
+Q216,94,,watch_d.pdf,15,figure,How many incorrect postures of measuring blood pressure are demostrated if this guidebook?
+Q217,236,,0b85477387a9d0cc33fca0f4becaa0e5.pdf,9,figure,"Among all the pictures, in which page the picture contains the most number of people? Give me the page no. as an integer."
+Q218,444,,RAR.pdf,6,figure,"In the pipeline diagram of the RAR model, which type of organism is used as the input case?"
+Q219,435,,catvsdogdlpycon15se-150512122612-lva1-app6891_95.pdf,42,layout,How many libraries were imported in the code section of the PPT?
+Q220,948,,a4f3ced0696009fec3179f493e4f28c4.pdf,1,text,What company is a plaintiff?
+Q221,924,,PP_2021.04.22_voting-access_REPORT.pdf,9,chart,What percentage of Republicans strongly favor automatically registering all eligible citizens to vote?
+Q222,1026,,COSTCO_2021_10K.pdf,29,text,"How much did COSTCO spend on repurchasing of common stock in FY2021?Answer in millions.
+"
+Q223,769,,2210.02442v1.pdf,22,figure,"On the dataset map of PathMNIST, does the map by ground truth or pseudo-labels have a larger confidence variance?"
+Q224,526,,measuringsuccessonfacebooktwitterlinkedin-160317142140_95.pdf,16,figure,Which account tweets content tagged #WednesdayWisdom?
+Q225,916,,PWC_opportunity_of_lifetime.pdf,7,figure,How many employees dose PWC Assurance have?
+Q226,984,,2305.14160v4.pdf,7,table,How much does the Anchor Re-weighting method improve the performance of vanilla ICL on average?
+Q227,1002,,NUS-Business-School-BBA-Brochure-2024.pdf,22,figure,"In the photo provided by BRYAN VOON,  how many different people are there wearing glasses?"
+Q228,930,,PG_20.07.30_U.S.-Views-China_final.pdf,7,chart,"Assume that after July 2020, the percentage of Republicans who believe ""China is an enemy of the U.S."" increased by 10 percentage points, while the percentage of Democrats remained the same.  What would be the difference in the percentage between Republicans and Democrats at that time?"
+Q229,200,,Macbook_air.pdf,33,figure,"How many figures are shown in this guidebook to teach users ""Two-finger scrolling"" tips?"
+Q230,355,,PG_2020.05.21_International-Cooperation-COVID_FINAL.pdf,19,chart,"In the United States, which group has the highest proportion of people who believe that the U.S. will have less influence in world affairs after the coronavirus outbreak compared to before the outbreak?"
+Q231,44,,ddoseattle-150627210357-lva1-app6891_95.pdf,13,chart,"According to the flowchart ""Analytics Value Chain"", what comes between Reporting and Action?"
+Q232,915,,PWC_opportunity_of_lifetime.pdf,8,text,List the areas that PWC performs IA support across.
+Q233,446,,RAR.pdf,8,figure,"In the Ranking Prompt Example, what is the correct type of the car provided?"
+Q234,898,,mi_phone.pdf,29,figure,What are the last four example websites in the figure of Page 29
+Q235,127,,fd76bbefe469561966e5387aa709c482.pdf,3,figure,What is the title of the of the Figure 2?
+Q236,788,,san-francisco-11-contents.pdf,3,figure,Which page of the guidebook refers to the most central part of San Francisco? Return me an integer.
+Q237,800,,BRO-GL-MMONEY.pdf,10,figure,Which type of chart is shown in the what-if analysis?
+Q238,979,,2312.04350v3.pdf,4,figure,"According to the definition in the paper, how many directed edges are there in a chain-type causal graph?"
+Q239,912,,NYU_graduate.pdf,21,text,List the STAFF MEMBERS IN the RESIDENCE HALL
+Q240,186,,2303.08559v2.pdf,9,table,What is the performance of filter-then-rerank methods (w.o. ensemble) on 50-shot TACREV dataset?
+Q241,951,,csewt7zsecmmbzjufbyx-signature-24d91a254426c21c3079384270e1f138dc43a271cfe15d6d520d68205855b2a3-poli-150306115347-conversion-gate01_95.pdf,9,chart,"From 2009 to 2013, as for the adviser's organic growth rate,  how many years are higher than 2011?"
+Q242,158,,avalaunchpresentationsthatkickasteriskv3copy-150318114804-conversion-gate01_95.pdf,1,layout,What is the name of the company that created this presentation?
+Q243,357,,PG_2020.05.21_International-Cooperation-COVID_FINAL.pdf,9,chart,How many Hispanics believe the U.S. can learn a great deal from other countries around the world about ways to slow the spread of coronavirus?
+Q244,77,,2312.10997v5.pdf,4,figure,"In figure 3, how many distinct icons are used?"
+Q245,530,,measuringsuccessonfacebooktwitterlinkedin-160317142140_95.pdf,20,figure,What is the total percentage of income > 75k for the LinkedIn platform?
+Q246,547,,2005.12872v3.pdf,13,table,What's the AP50 value of DETR with L1 loss and without GIoU loss on the COCO validation set?
+Q247,594,,3276a5b991c49cf5f9a4af0f7d6fce67.pdf,11,text,What are the amounts on checks issued to the Mont Blanc company? Enumerate each amount within a list.
+Q248,908,,NYU_graduate.pdf,28,text,Where is Office of Residential Life & Housing Services?
+Q249,194,,guojixueshengshenghuozhinanyingwen9.1.pdf,4,figure,"How many figures in this document show the old gate of Tsinghua (""Er Xiao Men"" in Chinese)?"
+Q250,743,,efis-140411041451-phpapp01_95.pdf,15,figure,Which seven sensors are connected to the ECU?
+Q251,193,,guojixueshengshenghuozhinanyingwen9.1.pdf,27,figure,"I want to see a doctor in the campus hospital.  After registering at the registration area, what is the next step?"
+Q252,973,,2310.09158v1.pdf,8,table,Which baseline did the pre-trained Vicuna-13B perform best on MAVEN-ERE?
+Q253,797,,BRO-GL-MMONEY.pdf,8,figure,What are the currencies shown in Multiple settlement options?
+Q254,126,,fd76bbefe469561966e5387aa709c482.pdf,1,layout,What degree does LEBOUR have?
+Q255,581,,e639029d16094ea71d964e2fb953952b.pdf,1,figure,What page has an eight-pointed snowflake image? Give me an integer.
+Q256,980,,2312.04350v3.pdf,8,table,Which model performs the best on Cladder?
+Q257,537,,amb-siteaudits-ds15-150204174043-conversion-gate01_95.pdf,25,table,How many pages for the hatom data type in the Structured Markup?
+Q258,950,,a4f3ced0696009fec3179f493e4f28c4.pdf,1,text,What is the date of the document? Format your answer as YYYY-MM-DD.
+Q259,353,,PG_2020.05.21_International-Cooperation-COVID_FINAL.pdf,19,chart,How many EU people believe that they will have more influence in world affairs after the coronavirus outbreak compared to before the outbreak?
+Q260,961,,b3m5kaeqm2w8n4bwcesw-140602121350-phpapp02_95.pdf,21,text,Cold is the catalyst for what reaction?
+Q261,949,,a4f3ced0696009fec3179f493e4f28c4.pdf,1,text,WHAT IS USCA CASE NUMBER?
+Q262,140,,efd88e41c5f2606c57929cac6c1c0605.pdf,6,table,What are the last 4 chapters listed in the table of contents?
+Q263,34,,earlybird-110722143746-phpapp02_95.pdf,11,chart,"Which was greater at the time of the presentation, Europe IPO index value or US IPO index value?"
+Q264,174,,asdaaburson-marstellerarabyouthsurvey2014-140407100615-phpapp01_95.pdf,11,chart,Which country had the highest percentage of respondents for whom traditional values mean a lot?
+Q265,178,,asdaaburson-marstellerarabyouthsurvey2014-140407100615-phpapp01_95.pdf,20,chart,"According to this survey, which country’s youth show the greatest concern about unemployment problem?"
+Q266,99,,2024.ug.eprospectus.pdf,25,table,Which groups of applicants have the lastest end of application period according to this brochure?
+Q267,927,,PG_20.07.30_U.S.-Views-China_final.pdf,4,chart,How much did the proportion of the favorable views of China among the American public decresed from 2005 to 2020?
+Q268,420,,ecommerceopportunityindia-141124010546-conversion-gate01_95.pdf,11,table,What is the CAGR of television from 2012 to 2016?
+Q269,1019,,COSTCO_2021_10K.pdf,38,table,what is total liabilities for COSTCO in FY 2021?Answer in millions.
+Q270,137,,efd88e41c5f2606c57929cac6c1c0605.pdf,14,text,Which individual lead this program?
+Q271,97,,watch_d.pdf,3,table,What will happen when you press and hold the down button?
+Q272,556,,StudentSupport_Guidebook.pdf,34,figure,What is the bank names shown in the figure of this document?
+Q273,24,,fdac8d1e9ef56519371df7e6532df27d.pdf,2,figure,"Of the four missions of Indian Space Program's space mission from 2012 to 2017, which mission includes the launch of least number of satellites?"
+Q274,428,,catvsdogdlpycon15se-150512122612-lva1-app6891_95.pdf,23,figure,Which three deep learning conspirators appear in the PPT?
+Q275,931,,PG_20.07.30_U.S.-Views-China_final.pdf,9,chart,"which age group experienced the greatest change in the percentage holding an ""unfavorable"" opinion of China between 2005 and 2010?"
+Q276,897,,mi_phone.pdf,22,text,How many steps are needed for editing an SMS?
+Q277,1001,,NUS-Business-School-BBA-Brochure-2024.pdf,24,figure,How many social media accounts might NUS Business School have?
+Q278,886,,2312.09390v1.pdf,8,chart,How many subfigures are in Figure 3?
+Q279,631,,2023.findings-emnlp.248.pdf,7,table,"When using GPT-4 as the base language model, how many datasets does Logic-LM (without self-refinement) outperform the two baseline models in? "
+Q280,997,,Guide-for-international-students-web.pdf,61,layout,How much time does it take from clifton campus to the city centre by bus? Your answer should be formatted as 'xx mins'.
+Q281,668,,owners-manual-2170416.pdf,17,text,How many steps are required to replace the grille? Write the answer in float format.
+Q282,483,,camry_ebrochure.pdf,6,text,What technology does the car’s Wi-Fi Connect use?
+Q283,656,,NUS-FASS-Graduate-Guidebook-2021-small.pdf,29,text,"For all the people that appear in the guidebook to speak for their department or programmes, how many of them are assistant professors? "
+Q284,801,,transform-software-delivery-with-valueedge-brochure.pdf,17,figure,What are the services of ValueEdge ops?
+Q285,595,,3276a5b991c49cf5f9a4af0f7d6fce67.pdf,15,text,"what is the CA, Bar no of the report?"
+Q286,149,,finalpresentationdeck-whatwhyhowofcertificationsocial-160324220748_95.pdf,12,table,"Regarding the table for 3rd sampled question for the exam,  how many more times did Recruiter A view profiles than Recruiter B?"
+Q287,850,,dr-vorapptchapter1emissionsources-121120210508-phpapp02_95.pdf,19,figure,What four elements are exhausted in the combustion process of vehicles?
+Q288,23,,fdac8d1e9ef56519371df7e6532df27d.pdf,19,text,What is NARL stand for in this document?
+Q289,412,,ecommerceopportunityindia-141124010546-conversion-gate01_95.pdf,4,layout,What is the ebay.in listing for shown in the image?
+Q290,995,,Guide-for-international-students-web.pdf,7,layout,How many students of NTU would recommend studying at NTU?
+Q291,692,,PP_2020.08.06_COVID-19-Restrictions_FINAL-1.pdf,8,chart,How many percent of people cite not enough timely testing as a major reason COVID-19 outbreak has continued?
+Q292,493,,q1-2023-bilibili-inc-investor-presentation.pdf,9,figure,What animals appear on page nine? Enumerate them in a list.
+Q293,996,,Guide-for-international-students-web.pdf,33,layout,Where did Terry Tan study the foundation course before he progressed to NTU?
+Q294,553,,StudentSupport_Guidebook.pdf,12,figure,What is the bus route number that appears in the figure of this document?
+Q295,21,,fdac8d1e9ef56519371df7e6532df27d.pdf,3,layout,What year is the report for?
+Q296,576,,e639029d16094ea71d964e2fb953952b.pdf,8,text,Since what year has Mr. Kildee been involved with child nutrition?
+Q297,795,,BRO-GL-MMONEY.pdf,6,figure,What is the Account No. of Account 7 in the portfolio overview example?
+Q298,914,,NYU_graduate.pdf,18,text,How large student community center can be which residents have access? Give me a number of its square.
+Q299,922,,PP_2021.04.22_voting-access_REPORT.pdf,6,chart,"Compared to October 2018, by how much did the proportion of Democrats who support automatically registering all eligible citizens to vote increase by April 2021?"
+Q300,803,,transform-software-delivery-with-valueedge-brochure.pdf,10,figure,What is the title of the page that contains a screenshot?
+Q301,1013,,COSTCO_2021_10K.pdf,38,table,What is common equity  for COSTCO in FY2021? 
+Q302,175,,asdaaburson-marstellerarabyouthsurvey2014-140407100615-phpapp01_95.pdf,33,layout,What is the 8th (out of top10) findings listed in this presentation?
+Q303,799,,BRO-GL-MMONEY.pdf,7,figure,What is the button to click for up-to-the-minute portfolio balances?
+Q304,531,,amb-siteaudits-ds15-150204174043-conversion-gate01_95.pdf,14,table,What is the average session duration for desktop?

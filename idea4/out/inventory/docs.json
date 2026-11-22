@@ -20,6 +20,27 @@
    "text-based"
   ]
  },
+ "0b85477387a9d0cc33fca0f4becaa0e5.pdf": {
+  "n_pages": 16,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 13,
+   "figure": 13,
+   "table": 3
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 19,
+   "diagram or flowchart": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "simple",
+   "sans-serif"
+  ]
+ },
  "0e94b4197b10096b1f4c699701570fbf.pdf": {
   "n_pages": 15,
   "parse_failures": 0,
@@ -46,6 +67,197 @@
    "red",
    "header",
    "blue"
+  ]
+ },
+ "11-21-16-Updated-Post-Election-Release.pdf": {
+  "n_pages": 45,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 42,
+   "chart": 27,
+   "table": 15,
+   "other": 1
+  },
+  "chart_subtypes": {
+   "bar": 34,
+   "line": 5
+  },
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "simple",
+   "serif",
+   "bars"
+  ]
+ },
+ "2005.12872v3.pdf": {
+  "n_pages": 26,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 26,
+   "figure": 9,
+   "table": 4,
+   "chart": 2,
+   "other": 1
+  },
+  "chart_subtypes": {
+   "line": 2
+  },
+  "figure_subtypes": {
+   "diagram or flowchart": 4,
+   "photo": 4,
+   "other": 2,
+   "illustration or icon": 2
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "monospace"
+  ]
+ },
+ "2023.findings-emnlp.248.pdf": {
+  "n_pages": 19,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 14,
+   "table": 10,
+   "figure": 3,
+   "chart": 1
+  },
+  "chart_subtypes": {
+   "line": 1
+  },
+  "figure_subtypes": {
+   "diagram or flowchart": 2,
+   "screenshot": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "monospace"
+  ]
+ },
+ "2024.ug.eprospectus.pdf": {
+  "n_pages": 27,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 24,
+   "figure": 15,
+   "table": 15,
+   "other": 7
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 33,
+   "illustration or icon": 5
+  },
+  "style_words": [
+   "blue",
+   "white",
+   "clean",
+   "modern",
+   "design"
+  ]
+ },
+ "2210.02442v1.pdf": {
+  "n_pages": 24,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 23,
+   "figure": 8,
+   "table": 8,
+   "chart": 5
+  },
+  "chart_subtypes": {
+   "bar": 5,
+   "scatter": 2,
+   "line": 1
+  },
+  "figure_subtypes": {
+   "other": 12,
+   "map": 7,
+   "photo": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "scientific",
+   "paper"
+  ]
+ },
+ "2303.05039v2.pdf": {
+  "n_pages": 9,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 7,
+   "table": 3,
+   "figure": 2,
+   "other": 1
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 1,
+   "other": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif"
+  ]
+ },
+ "2303.08559v2.pdf": {
+  "n_pages": 30,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "table": 19,
+   "text": 18,
+   "figure": 5,
+   "chart": 3
+  },
+  "chart_subtypes": {
+   "line": 3,
+   "bar": 2
+  },
+  "figure_subtypes": {
+   "other": 4,
+   "diagram or flowchart": 2,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "table",
+   "simple"
+  ]
+ },
+ "2305.14160v4.pdf": {
+  "n_pages": 16,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 14,
+   "figure": 9,
+   "table": 5,
+   "chart": 4
+  },
+  "chart_subtypes": {
+   "line": 10,
+   "bar": 1
+  },
+  "figure_subtypes": {
+   "other": 12,
+   "diagram or flowchart": 2
+  },
+  "style_words": [
+   "black",
+   "white",
+   "paper",
+   "blue",
+   "serif"
   ]
  },
  "2306.05425v1.pdf": {
@@ -124,6 +336,99 @@
    "brown"
   ]
  },
+ "2310.09158v1.pdf": {
+  "n_pages": 23,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "table": 15,
+   "text": 13,
+   "figure": 11
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 5,
+   "other": 4,
+   "screenshot": 4
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "modern",
+   "academic"
+  ]
+ },
+ "2312.04350v3.pdf": {
+  "n_pages": 28,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 22,
+   "table": 10,
+   "figure": 8,
+   "chart": 1
+  },
+  "chart_subtypes": {
+   "bar": 20
+  },
+  "figure_subtypes": {
+   "diagram or flowchart": 5,
+   "other": 2,
+   "map": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "blue",
+   "bars"
+  ]
+ },
+ "2312.09390v1.pdf": {
+  "n_pages": 49,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 43,
+   "chart": 14,
+   "figure": 13,
+   "table": 4,
+   "other": 1
+  },
+  "chart_subtypes": {
+   "line": 19,
+   "bar": 5
+  },
+  "figure_subtypes": {
+   "other": 11,
+   "diagram or flowchart": 2
+  },
+  "style_words": [
+   "white",
+   "black",
+   "lines",
+   "blue",
+   "serif"
+  ]
+ },
+ "2312.10997v5.pdf": {
+  "n_pages": 21,
+  "parse_failures": 5,
+  "pages_with_type": {
+   "text": 14,
+   "figure": 6,
+   "table": 4
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 8
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "blue",
+   "modern"
+  ]
+ },
  "2401.18059v1.pdf": {
   "n_pages": 23,
   "parse_failures": 1,
@@ -171,7 +476,40 @@
    "black",
    "serif",
    "blue",
-   "modern"
+   "clean"
+  ]
+ },
+ "3276a5b991c49cf5f9a4af0f7d6fce67.pdf": {
+  "n_pages": 16,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 16
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "standard",
+   "serif"
+  ]
+ },
+ "379f44022bb27aa53efd5d322c7b57bf.pdf": {
+  "n_pages": 17,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 16,
+   "other": 5,
+   "table": 4
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "header",
+   "black",
+   "purple",
+   "teal"
   ]
  },
  "698bba535087fa9a7f9009e172a7f763.pdf": {
@@ -234,6 +572,28 @@
    "gold"
   ]
  },
+ "91521110100M_4K_UHD_Display_User_Manual_V1.1.pdf": {
+  "n_pages": 40,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 38,
+   "table": 30,
+   "figure": 19
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 19,
+   "screenshot": 16,
+   "illustration or icon": 2
+  },
+  "style_words": [
+   "white",
+   "black",
+   "red",
+   "blue",
+   "structured"
+  ]
+ },
  "936c0e2c2e6c8e0c07c51bfaf7fd0a83.pdf": {
   "n_pages": 15,
   "parse_failures": 1,
@@ -270,6 +630,53 @@
    "document"
   ]
  },
+ "BRO-GL-MMONEY.pdf": {
+  "n_pages": 16,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 16,
+   "table": 11,
+   "figure": 4,
+   "other": 4,
+   "chart": 1
+  },
+  "chart_subtypes": {
+   "pie or donut": 1
+  },
+  "figure_subtypes": {
+   "diagram or flowchart": 2,
+   "other": 1,
+   "screenshot": 1
+  },
+  "style_words": [
+   "clean",
+   "modern",
+   "design",
+   "blue",
+   "white"
+  ]
+ },
+ "COSTCO_2021_10K.pdf": {
+  "n_pages": 76,
+  "parse_failures": 4,
+  "pages_with_type": {
+   "text": 65,
+   "table": 33,
+   "other": 2,
+   "chart": 1
+  },
+  "chart_subtypes": {
+   "line": 1
+  },
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "links",
+   "simple"
+  ]
+ },
  "GPL-Graduate-Studies-Professional-Learning-Brochure-Jul-2021.pdf": {
   "n_pages": 17,
   "parse_failures": 1,
@@ -290,6 +697,52 @@
    "blue",
    "red",
    "light"
+  ]
+ },
+ "Guide-for-international-students-web.pdf": {
+  "n_pages": 76,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 76,
+   "figure": 65,
+   "other": 22,
+   "table": 22
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 99,
+   "screenshot": 1,
+   "map": 1
+  },
+  "style_words": [
+   "pink",
+   "white",
+   "clean",
+   "modern",
+   "black"
+  ]
+ },
+ "Macbook_air.pdf": {
+  "n_pages": 76,
+  "parse_failures": 3,
+  "pages_with_type": {
+   "text": 72,
+   "figure": 21,
+   "table": 21,
+   "other": 16
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "illustration or icon": 20,
+   "screenshot": 7,
+   "diagram or flowchart": 5
+  },
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "simple",
+   "gray"
   ]
  },
  "NETFLIX_2015_10K.pdf": {
@@ -316,6 +769,97 @@
    "simple"
   ]
  },
+ "NUS-Business-School-BBA-Brochure-2024.pdf": {
+  "n_pages": 24,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 20,
+   "figure": 16,
+   "table": 9,
+   "other": 6,
+   "chart": 2
+  },
+  "chart_subtypes": {
+   "bar": 2,
+   "pie or donut": 1
+  },
+  "figure_subtypes": {
+   "photo": 18,
+   "other": 1,
+   "illustration or icon": 1,
+   "diagram or flowchart": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "purple",
+   "black",
+   "orange"
+  ]
+ },
+ "NUS-FASS-Graduate-Guidebook-2021-small.pdf": {
+  "n_pages": 31,
+  "parse_failures": 3,
+  "pages_with_type": {
+   "text": 28,
+   "figure": 23,
+   "table": 21,
+   "other": 2
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 55
+  },
+  "style_words": [
+   "white",
+   "red",
+   "design",
+   "modern",
+   "clean"
+  ]
+ },
+ "NYU_graduate.pdf": {
+  "n_pages": 30,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 27,
+   "figure": 27,
+   "other": 3
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 61
+  },
+  "style_words": [
+   "white",
+   "green",
+   "purple",
+   "serif",
+   "header"
+  ]
+ },
+ "PG_20.07.30_U.S.-Views-China_final.pdf": {
+  "n_pages": 22,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 17,
+   "chart": 14,
+   "table": 3
+  },
+  "chart_subtypes": {
+   "line": 10,
+   "bar": 6,
+   "pie or donut": 1
+  },
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "simple",
+   "blue",
+   "clean"
+  ]
+ },
  "PG_2020.03.09_US-Germany_FINAL.pdf": {
   "n_pages": 21,
   "parse_failures": 0,
@@ -333,8 +877,50 @@
    "white",
    "black",
    "blue",
-   "modern",
+   "design",
+   "modern"
+  ]
+ },
+ "PG_2020.05.21_International-Cooperation-COVID_FINAL.pdf": {
+  "n_pages": 26,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 22,
+   "table": 12,
+   "chart": 10
+  },
+  "chart_subtypes": {
+   "bar": 10,
+   "line": 4
+  },
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "bars",
    "design"
+  ]
+ },
+ "PG_2021.03.04_US-Views-on-China_FINAL.pdf": {
+  "n_pages": 40,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 34,
+   "chart": 15,
+   "table": 15
+  },
+  "chart_subtypes": {
+   "bar": 14,
+   "line": 4
+  },
+  "figure_subtypes": {},
+  "style_words": [
+   "black",
+   "white",
+   "serif",
+   "clean",
+   "simple"
   ]
  },
  "PH_2016.06.08_Economy-Final.pdf": {
@@ -356,7 +942,29 @@
    "black",
    "serif",
    "simple",
-   "header"
+   "gray"
+  ]
+ },
+ "PI_2017.10.04_Automation_FINAL.pdf": {
+  "n_pages": 61,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 51,
+   "chart": 27,
+   "table": 21,
+   "other": 1
+  },
+  "chart_subtypes": {
+   "bar": 31,
+   "pie or donut": 1
+  },
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "simple",
+   "blue"
   ]
  },
  "PI_2018.11.19_algorithms_FINAL.pdf": {
@@ -373,8 +981,8 @@
   },
   "figure_subtypes": {},
   "style_words": [
-   "white",
    "black",
+   "white",
    "simple",
    "blue",
    "bars"
@@ -401,6 +1009,77 @@
    "serif"
   ]
  },
+ "PP_2020.08.06_COVID-19-Restrictions_FINAL-1.pdf": {
+  "n_pages": 26,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 21,
+   "chart": 10,
+   "table": 9,
+   "figure": 1
+  },
+  "chart_subtypes": {
+   "bar": 9,
+   "line": 6,
+   "pie or donut": 1
+  },
+  "figure_subtypes": {
+   "map": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "simple",
+   "bars"
+  ]
+ },
+ "PP_2021.04.22_voting-access_REPORT.pdf": {
+  "n_pages": 24,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 18,
+   "table": 9,
+   "chart": 8
+  },
+  "chart_subtypes": {
+   "bar": 8
+  },
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "red",
+   "serif",
+   "simple"
+  ]
+ },
+ "PWC_opportunity_of_lifetime.pdf": {
+  "n_pages": 18,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 18,
+   "figure": 15,
+   "table": 12,
+   "other": 5,
+   "chart": 1
+  },
+  "chart_subtypes": {
+   "other": 3
+  },
+  "figure_subtypes": {
+   "photo": 12,
+   "illustration or icon": 7,
+   "other": 1
+  },
+  "style_words": [
+   "white",
+   "red",
+   "black",
+   "yellow",
+   "professional"
+  ]
+ },
  "Pew-Research-Center_Hispanic-Identity-Report_12.20.2017.pdf": {
   "n_pages": 32,
   "parse_failures": 0,
@@ -418,6 +1097,31 @@
    "black",
    "simple",
    "serif",
+   "design"
+  ]
+ },
+ "RAR.pdf": {
+  "n_pages": 28,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 25,
+   "table": 11,
+   "figure": 10,
+   "other": 1
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 7,
+   "other": 3,
+   "illustration or icon": 1,
+   "screenshot": 1,
+   "photo": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "links",
    "modern"
   ]
  },
@@ -492,6 +1196,45 @@
    "sans-serif"
   ]
  },
+ "StudentSupport_Guidebook.pdf": {
+  "n_pages": 44,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 41,
+   "figure": 24,
+   "table": 21,
+   "other": 1
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 51,
+   "map": 1,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "header",
+   "black",
+   "modern"
+  ]
+ },
+ "a4f3ced0696009fec3179f493e4f28c4.pdf": {
+  "n_pages": 17,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 17
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "standard",
+   "document"
+  ]
+ },
  "a5879805d70c854ea4361e43a84e3bb2.pdf": {
   "n_pages": 15,
   "parse_failures": 0,
@@ -528,6 +1271,111 @@
    "serif",
    "pink",
    "header"
+  ]
+ },
+ "amb-siteaudits-ds15-150204174043-conversion-gate01_95.pdf": {
+  "n_pages": 41,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 39,
+   "other": 21,
+   "table": 19,
+   "figure": 18,
+   "chart": 10
+  },
+  "chart_subtypes": {
+   "line": 9,
+   "other": 1,
+   "pie or donut": 1
+  },
+  "figure_subtypes": {
+   "illustration or icon": 8,
+   "photo": 7,
+   "other": 4,
+   "diagram or flowchart": 1,
+   "screenshot": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "logo",
+   "clean"
+  ]
+ },
+ "asdaaburson-marstellerarabyouthsurvey2014-140407100615-phpapp01_95.pdf": {
+  "n_pages": 45,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 39,
+   "chart": 24,
+   "other": 19,
+   "table": 16,
+   "figure": 12
+  },
+  "chart_subtypes": {
+   "bar": 26
+  },
+  "figure_subtypes": {
+   "photo": 12,
+   "map": 2
+  },
+  "style_words": [
+   "orange",
+   "white",
+   "blue",
+   "green",
+   "design"
+  ]
+ },
+ "avalaunchpresentationsthatkickasteriskv3copy-150318114804-conversion-gate01_95.pdf": {
+  "n_pages": 27,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 26,
+   "figure": 25,
+   "other": 2,
+   "table": 2,
+   "chart": 1
+  },
+  "chart_subtypes": {
+   "bar": 1,
+   "line": 1
+  },
+  "figure_subtypes": {
+   "illustration or icon": 21,
+   "photo": 4,
+   "diagram or flowchart": 3,
+   "screenshot": 1
+  },
+  "style_words": [
+   "white",
+   "dark",
+   "border",
+   "decorative",
+   "vintage"
+  ]
+ },
+ "b3m5kaeqm2w8n4bwcesw-140602121350-phpapp02_95.pdf": {
+  "n_pages": 21,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 19,
+   "figure": 15,
+   "table": 8
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 23,
+   "photo": 6,
+   "map": 1
+  },
+  "style_words": [
+   "white",
+   "green",
+   "simple",
+   "diagrams",
+   "playful"
   ]
  },
  "bariumswallowpresentation-090810084400-phpapp01_95.pdf": {
@@ -609,6 +1457,59 @@
    "bars"
   ]
  },
+ "camry_ebrochure.pdf": {
+  "n_pages": 26,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 23,
+   "table": 16,
+   "figure": 8,
+   "other": 2
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 23,
+   "screenshot": 1,
+   "diagram or flowchart": 1
+  },
+  "style_words": [
+   "red",
+   "white",
+   "black",
+   "clean",
+   "modern"
+  ]
+ },
+ "catvsdogdlpycon15se-150512122612-lva1-app6891_95.pdf": {
+  "n_pages": 68,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 52,
+   "figure": 40,
+   "table": 22,
+   "chart": 5,
+   "other": 3
+  },
+  "chart_subtypes": {
+   "line": 3,
+   "scatter": 2,
+   "other": 1
+  },
+  "figure_subtypes": {
+   "diagram or flowchart": 32,
+   "photo": 20,
+   "illustration or icon": 6,
+   "other": 4,
+   "map": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "black",
+   "simple",
+   "dark"
+  ]
+ },
  "chapter8-geneticscompatibilitymode-141214140247-conversion-gate02_95.pdf": {
   "n_pages": 78,
   "parse_failures": 0,
@@ -629,6 +1530,138 @@
    "blue",
    "simple",
    "green"
+  ]
+ },
+ "csewt7zsecmmbzjufbyx-signature-24d91a254426c21c3079384270e1f138dc43a271cfe15d6d520d68205855b2a3-poli-150306115347-conversion-gate01_95.pdf": {
+  "n_pages": 65,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 57,
+   "figure": 30,
+   "table": 9,
+   "other": 8,
+   "chart": 7
+  },
+  "chart_subtypes": {
+   "bar": 5,
+   "area": 2
+  },
+  "figure_subtypes": {
+   "photo": 26,
+   "diagram or flowchart": 9,
+   "screenshot": 2,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "black",
+   "simple",
+   "design"
+  ]
+ },
+ "ddoseattle-150627210357-lva1-app6891_95.pdf": {
+  "n_pages": 63,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 58,
+   "figure": 41,
+   "table": 9,
+   "chart": 8
+  },
+  "chart_subtypes": {
+   "bar": 6,
+   "line": 3,
+   "other": 1,
+   "scatter": 1,
+   "area": 1
+  },
+  "figure_subtypes": {
+   "illustration or icon": 35,
+   "diagram or flowchart": 11,
+   "photo": 6,
+   "screenshot": 3,
+   "other": 2
+  },
+  "style_words": [
+   "black",
+   "white",
+   "simple",
+   "blue",
+   "design"
+  ]
+ },
+ "disciplined-agile-business-analysis-160218012713_95.pdf": {
+  "n_pages": 41,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 36,
+   "figure": 28,
+   "other": 8,
+   "table": 5
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 21,
+   "photo": 9,
+   "illustration or icon": 4,
+   "other": 2
+  },
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "green",
+   "arrows"
+  ]
+ },
+ "dr-vorapptchapter1emissionsources-121120210508-phpapp02_95.pdf": {
+  "n_pages": 78,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 53,
+   "chart": 24,
+   "figure": 19,
+   "table": 14,
+   "other": 6
+  },
+  "chart_subtypes": {
+   "bar": 11,
+   "line": 5,
+   "pie or donut": 5,
+   "scatter": 2,
+   "stacked bar": 1,
+   "area": 1
+  },
+  "figure_subtypes": {
+   "photo": 13,
+   "diagram or flowchart": 10,
+   "illustration or icon": 2,
+   "map": 1
+  },
+  "style_words": [
+   "beige",
+   "green",
+   "colorful",
+   "squares",
+   "red"
+  ]
+ },
+ "e639029d16094ea71d964e2fb953952b.pdf": {
+  "n_pages": 20,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 19,
+   "table": 1
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {},
+  "style_words": [
+   "white",
+   "black",
+   "serif",
+   "standard",
+   "simple"
   ]
  },
  "e79deb02a0c0e87511080836c5d4347b.pdf": {
@@ -652,6 +1685,65 @@
    "simple"
   ]
  },
+ "earlybird-110722143746-phpapp02_95.pdf": {
+  "n_pages": 41,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 37,
+   "chart": 21,
+   "figure": 12,
+   "other": 11,
+   "table": 6
+  },
+  "chart_subtypes": {
+   "bar": 13,
+   "line": 7,
+   "pie or donut": 3,
+   "area": 1,
+   "other": 1
+  },
+  "figure_subtypes": {
+   "photo": 11,
+   "map": 3
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "dark",
+   "black",
+   "red"
+  ]
+ },
+ "ecommerceopportunityindia-141124010546-conversion-gate01_95.pdf": {
+  "n_pages": 28,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 23,
+   "figure": 15,
+   "table": 14,
+   "chart": 7,
+   "other": 4
+  },
+  "chart_subtypes": {
+   "bar": 7,
+   "pie or donut": 2,
+   "line": 1,
+   "other": 1
+  },
+  "figure_subtypes": {
+   "photo": 11,
+   "diagram or flowchart": 10,
+   "illustration or icon": 2,
+   "screenshot": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "green",
+   "blue",
+   "footer"
+  ]
+ },
  "edb88a99670417f64a6b719646aed326.pdf": {
   "n_pages": 20,
   "parse_failures": 2,
@@ -665,9 +1757,53 @@
   "style_words": [
    "white",
    "black",
-   "highlights",
    "red",
+   "highlights",
    "handwritten"
+  ]
+ },
+ "efd88e41c5f2606c57929cac6c1c0605.pdf": {
+  "n_pages": 20,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 18,
+   "table": 7,
+   "figure": 6,
+   "other": 3
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 9,
+   "diagram or flowchart": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "black",
+   "serif",
+   "hexagonal"
+  ]
+ },
+ "efis-140411041451-phpapp01_95.pdf": {
+  "n_pages": 32,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 29,
+   "figure": 24,
+   "table": 5
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 22,
+   "diagram or flowchart": 14,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "red",
+   "purple"
   ]
  },
  "f1f5242528411b262be447e61e2eb10f.pdf": {
@@ -686,9 +1822,9 @@
   "style_words": [
    "white",
    "black",
-   "structured",
    "serif",
-   "simple"
+   "structured",
+   "images"
   ]
  },
  "f86d073b0d735ac873a65d906ba82758.pdf": {
@@ -730,6 +1866,49 @@
    "simple"
   ]
  },
+ "fd76bbefe469561966e5387aa709c482.pdf": {
+  "n_pages": 17,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 14,
+   "figure": 2,
+   "table": 2
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 4,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "serif"
+  ]
+ },
+ "fdac8d1e9ef56519371df7e6532df27d.pdf": {
+  "n_pages": 20,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 17,
+   "figure": 8,
+   "table": 2,
+   "other": 2,
+   "chart": 1
+  },
+  "chart_subtypes": {
+   "bar": 1
+  },
+  "figure_subtypes": {
+   "photo": 9
+  },
+  "style_words": [
+   "black",
+   "blue",
+   "pink",
+   "header",
+   "white"
+  ]
+ },
  "finalmediafindingspdf-141228031149-conversion-gate02_95.pdf": {
   "n_pages": 44,
   "parse_failures": 5,
@@ -758,6 +1937,51 @@
    "dark"
   ]
  },
+ "finalpresentationdeck-whatwhyhowofcertificationsocial-160324220748_95.pdf": {
+  "n_pages": 35,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 33,
+   "figure": 14,
+   "table": 5
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 14,
+   "screenshot": 5,
+   "diagram or flowchart": 3,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "design",
+   "blue",
+   "black",
+   "clean"
+  ]
+ },
+ "formwork-150318073913-conversion-gate01_95.pdf": {
+  "n_pages": 60,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 57,
+   "figure": 48,
+   "table": 8
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 41,
+   "photo": 34,
+   "illustration or icon": 3
+  },
+  "style_words": [
+   "white",
+   "black",
+   "design",
+   "simple",
+   "red"
+  ]
+ },
  "germanwingsdigitalcrisisanalysis-150403064828-conversion-gate01_95.pdf": {
   "n_pages": 23,
   "parse_failures": 0,
@@ -782,6 +2006,107 @@
    "red",
    "logo",
    "blue"
+  ]
+ },
+ "guojixueshengshenghuozhinanyingwen9.1.pdf": {
+  "n_pages": 40,
+  "parse_failures": 3,
+  "pages_with_type": {
+   "text": 36,
+   "table": 19,
+   "figure": 18,
+   "other": 11
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 14,
+   "map": 2,
+   "other": 1,
+   "diagram or flowchart": 1,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "black",
+   "header",
+   "serif"
+  ]
+ },
+ "honor_watch_gs_pro.pdf": {
+  "n_pages": 42,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 40,
+   "figure": 8,
+   "other": 4,
+   "table": 3
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "screenshot": 4,
+   "diagram or flowchart": 3,
+   "illustration or icon": 2,
+   "other": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "design",
+   "sans-serif"
+  ]
+ },
+ "measuringsuccessonfacebooktwitterlinkedin-160317142140_95.pdf": {
+  "n_pages": 25,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 22,
+   "table": 11,
+   "figure": 9,
+   "other": 6,
+   "chart": 4
+  },
+  "chart_subtypes": {
+   "bar": 8,
+   "pie or donut": 2,
+   "other": 1
+  },
+  "figure_subtypes": {
+   "photo": 7,
+   "diagram or flowchart": 3,
+   "screenshot": 3,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "dark",
+   "simple",
+   "logo"
+  ]
+ },
+ "mi_phone.pdf": {
+  "n_pages": 37,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 36,
+   "figure": 14,
+   "other": 12,
+   "table": 10
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "screenshot": 12,
+   "illustration or icon": 1,
+   "photo": 1
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "black",
+   "design",
+   "clean"
   ]
  },
  "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95.pdf": {
@@ -814,6 +2139,78 @@
    "lines"
   ]
  },
+ "nova_y70.pdf": {
+  "n_pages": 45,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 41,
+   "table": 7,
+   "other": 5,
+   "figure": 5
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "screenshot": 6,
+   "illustration or icon": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "blue",
+   "teal",
+   "design"
+  ]
+ },
+ "owners-manual-2170416.pdf": {
+  "n_pages": 32,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 29,
+   "figure": 17,
+   "table": 11,
+   "other": 5
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 26,
+   "illustration or icon": 12
+  },
+  "style_words": [
+   "white",
+   "black",
+   "simple"
+  ]
+ },
+ "q1-2023-bilibili-inc-investor-presentation.pdf": {
+  "n_pages": 27,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 18,
+   "chart": 13,
+   "table": 9,
+   "figure": 7,
+   "other": 3
+  },
+  "chart_subtypes": {
+   "bar": 15,
+   "other": 2,
+   "pie or donut": 1,
+   "line": 1
+  },
+  "figure_subtypes": {
+   "illustration or icon": 5,
+   "screenshot": 3,
+   "photo": 1,
+   "diagram or flowchart": 1
+  },
+  "style_words": [
+   "blue",
+   "clean",
+   "white",
+   "design",
+   "modern"
+  ]
+ },
  "reportq32015-151009093138-lva1-app6891_95.pdf": {
   "n_pages": 34,
   "parse_failures": 0,
@@ -840,6 +2237,73 @@
    "black",
    "header",
    "clean"
+  ]
+ },
+ "san-francisco-11-contents.pdf": {
+  "n_pages": 40,
+  "parse_failures": 1,
+  "pages_with_type": {
+   "text": 29,
+   "table": 24,
+   "figure": 18,
+   "other": 13
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "map": 15,
+   "photo": 5
+  },
+  "style_words": [
+   "blue",
+   "beige",
+   "map",
+   "black",
+   "borders"
+  ]
+ },
+ "transform-software-delivery-with-valueedge-brochure.pdf": {
+  "n_pages": 20,
+  "parse_failures": 0,
+  "pages_with_type": {
+   "text": 16,
+   "figure": 9,
+   "other": 3,
+   "table": 3
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "photo": 7,
+   "screenshot": 2
+  },
+  "style_words": [
+   "white",
+   "blue",
+   "black",
+   "design",
+   "modern"
+  ]
+ },
+ "watch_d.pdf": {
+  "n_pages": 27,
+  "parse_failures": 2,
+  "pages_with_type": {
+   "text": 25,
+   "figure": 7,
+   "table": 3,
+   "other": 1
+  },
+  "chart_subtypes": {},
+  "figure_subtypes": {
+   "diagram or flowchart": 9,
+   "illustration or icon": 4,
+   "screenshot": 1
+  },
+  "style_words": [
+   "white",
+   "black",
+   "teal",
+   "blue",
+   "design"
   ]
  }
 }

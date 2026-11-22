@@ -3,6 +3,10 @@
   python render.py specs [--input proposer/specs.jsonl] [--out renders/code]   # one PNG per spec
   python render.py questions                                                  # renders/question/<pid>.png
   python render.py test                                                       # SYNTHETIC hand-written specs -> tests/renders_SYNTHETIC/
+  python render.py generic --input SPECS --out DIR        # control: same element type and subtype, placeholder words
+  python render.py alt --input SPECS --out DIR            # candidate: chart spec drawn as a table and table spec as a chart
+  python render.py dump --control generic|alt|perturb [--kind words] --input SPECS --out FILE.jsonl   # specs for gen_images.py
+  python render.py perturb --kind values|palette|subtype|words --input SPECS --out DIR   # chart and table specs only
 
 Charts use seeded plausible values when the spec gives none. Tables get placeholder numbers.
 Text, figure and layout specs are drawn as a text block with a fixed font, size and canvas.
@@ -57,9 +61,10 @@ def draw_chart(ax, spec, rng):
     cats, sers = cats[:12], sers[:6]
     v = chart_values(spec, len(cats), len(sers), rng, cats, sers)
     x = np.arange(len(cats))
-    cols = PALETTE[:len(sers)]
+    pal = spec.get("_palette") or PALETTE
+    cols = pal[:len(sers)]
     if sub.startswith("pie"):
-        ax.pie(v[0], labels=cats, colors=(PALETTE * 3)[:len(cats)], autopct="%d%%", textprops={"fontsize": 9})
+        ax.pie(v[0], labels=cats, colors=(pal * 3)[:len(cats)], autopct="%d%%", textprops={"fontsize": 9})
         ax.axis("equal")
     elif sub == "line" or sub == "area":
         for i, s in enumerate(sers):
@@ -172,12 +177,140 @@ SYNTHETIC_SPECS = [  # hand-written test specs, not related to any real item
 ]
 
 
+# ---------- controls for the midterm failure analysis ----------
+
+ALT_PALETTE = ["#7f7f7f", "#bcbd22", "#17becf", "#8c564b", "#9467bd", "#d62728", "#1f77b4", "#ff7f0e"]
+ALT_SUBTYPE = {"bar": "line", "grouped bar": "line", "stacked bar": "line", "horizontal bar": "line",
+               "line": "bar", "area": "bar", "scatter": "bar", "pie or donut": "bar", "other": "line", "": "line"}
+
+
+def generic_spec(spec):
+    """Same element type and chart subtype, every word replaced by a placeholder: isolates type from content."""
+    t = spec.get("element")
+    g = {"element": t, "subtype": spec.get("subtype", ""), "values": ""}
+    if t == "chart":
+        n_cat = max(2, min(len(spec.get("categories") or []), 12)) or 4
+        n_ser = max(1, min(len(spec.get("series") or []), 6))
+        g.update({"title": "Chart title", "x_label": "Category", "y_label": "Value",
+                  "categories": [f"Category {i + 1}" for i in range(n_cat)],
+                  "series": [f"Series {i + 1}" for i in range(n_ser)]})
+    elif t == "table":
+        n_col = max(2, min(len(spec.get("columns") or []), 8)) or 3
+        n_row = max(2, min(len(spec.get("rows") or []), 14)) or 5
+        g.update({"caption": "Table caption", "columns": [f"Column {i + 1}" for i in range(n_col)],
+                  "rows": [f"Row {i + 1}" for i in range(n_row)]})
+    else:
+        g.update({"heading": "Heading", "passage": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. " * 4})
+    return g
+
+
+def perturb_spec(spec, kind, donor=None):
+    """One change to a chart or table spec. values: new seeded values; palette: other colours (charts);
+    subtype: other chart type (charts); words: the words of another question's spec of the same type."""
+    p = dict(spec)
+    if kind == "values":
+        p["values"] = ""  # render_spec draws seeded values; the caller passes a different seed key
+    elif kind == "palette":
+        p["_palette"] = ALT_PALETTE
+    elif kind == "subtype":
+        p["subtype"] = ALT_SUBTYPE.get(p.get("subtype") or "", "line")
+    elif kind == "words":
+        assert donor is not None and donor.get("element") == p.get("element")
+        for k in ["title", "x_label", "y_label", "categories", "series", "caption", "columns", "rows", "values"]:
+            p[k] = donor.get(k, [] if k in ("categories", "series", "columns", "rows") else "")
+        p["subtype"] = spec.get("subtype", "")  # keep this item's chart type; only the words change
+    return p
+
+
+def alt_spec(spec):
+    """The other candidate type with the same words: a chart spec drawn as a table, a table spec as a bar chart."""
+    t = spec.get("element")
+    if t == "chart":
+        cats = spec.get("categories") or []
+        sers = spec.get("series") or [spec.get("y_label") or "Value"]
+        return {"element": "table", "caption": spec.get("title", ""), "columns": [spec.get("x_label") or "Category"] + sers,
+                "rows": cats or [f"Row {i + 1}" for i in range(4)], "values": spec.get("values", "")}
+    if t == "table":
+        cols = spec.get("columns") or []
+        rows = spec.get("rows") or []
+        return {"element": "chart", "subtype": "bar", "title": spec.get("caption", ""), "x_label": cols[0] if cols else "",
+                "y_label": "Value", "categories": rows[:12] or [f"Category {i + 1}" for i in range(4)],
+                "series": cols[1:7] or ["Value"], "values": spec.get("values", "")}
+    return None
+
+
+def control_specs(cmd, kind, specs):
+    """The transformed specs of a control: list of (row, spec, seed key). cmd: generic | alt | perturb."""
+    out = []
+    if cmd == "alt":
+        for r in specs:
+            a = alt_spec(r["spec"])
+            if a is not None:
+                out.append((r, a, r["pid"]))
+        return out
+    if cmd == "generic":
+        return [(r, generic_spec(r["spec"]), r["pid"]) for r in specs]
+    ct = [r for r in specs if r["spec"].get("element") in ("chart", "table")]
+    if kind in ("palette", "subtype"):
+        ct = [r for r in ct if r["spec"]["element"] == "chart"]
+    donors = {}
+    if kind == "words":  # a derangement within each element type, seeded
+        for t in ("chart", "table"):
+            rows = [r for r in ct if r["spec"]["element"] == t]
+            if len(rows) < 2:
+                continue
+            idx = np.arange(len(rows))
+            rng = np.random.default_rng(SEED + len(rows))
+            perm = rng.permutation(idx)
+            while (perm == idx).any():
+                perm = rng.permutation(idx)
+            for i, j in zip(idx, perm):
+                donors[rows[i]["pid"]] = rows[j]["spec"]
+    for r in ct:
+        if kind == "words" and r["pid"] not in donors:
+            continue
+        p = perturb_spec(r["spec"], kind, donors.get(r["pid"]))
+        out.append((r, p, f"{r['pid']}:{kind}" if kind == "values" else r["pid"]))
+    return out
+
+
+def render_control(cmd, kind, inp, out):
+    specs = [json.loads(l) for l in open(inp)]
+    out.mkdir(parents=True, exist_ok=True)
+    rows = control_specs(cmd, kind, specs)
+    for r, p, key in rows:
+        render_spec(p, out / f"{r['pid']}.png", key)
+    print(f"wrote {len(rows)} {cmd}{'-' + kind if kind else ''} renders to {out}")
+
+
+def dump_control(cmd, kind, inp, out):
+    """Write the transformed specs as a jsonl (same rows as specs.jsonl) so gen_images.py can draw them."""
+    specs = [json.loads(l) for l in open(inp)]
+    rows = control_specs(cmd, kind, specs)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with open(out, "w") as f:
+        for r, p, _ in rows:
+            p = {k: v for k, v in p.items() if not k.startswith("_")}
+            f.write(json.dumps({"pid": r["pid"], "type": p["element"], "render": True, "spec": p}, ensure_ascii=False) + "\n")
+    print(f"wrote {len(rows)} {cmd}{'-' + kind if kind else ''} specs to {out}")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["specs", "questions", "test"])
+    ap.add_argument("cmd", choices=["specs", "questions", "test", "generic", "perturb", "alt", "dump"])
+    ap.add_argument("--control", choices=["generic", "alt", "perturb"], help="for dump: which control to dump")
     ap.add_argument("--input", default=str(IDEA4 / "proposer" / "specs.jsonl"))
     ap.add_argument("--out", default=str(IDEA4 / "renders" / "code"))
+    ap.add_argument("--kind", choices=["values", "palette", "subtype", "words"])
     args = ap.parse_args()
+    if args.cmd == "dump":
+        assert args.control and (args.control != "perturb" or args.kind), "dump needs --control (and --kind for perturb)"
+        dump_control(args.control, args.kind, args.input, Path(args.out))
+        return
+    if args.cmd in ("generic", "perturb", "alt"):
+        assert args.cmd in ("generic", "alt") or args.kind, "--kind is required for perturb"
+        render_control(args.cmd, args.kind, args.input, Path(args.out))
+        return
     if args.cmd == "test":
         out = IDEA4 / "tests" / "renders_SYNTHETIC"
         out.mkdir(parents=True, exist_ok=True)

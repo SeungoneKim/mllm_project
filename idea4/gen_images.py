@@ -2,6 +2,8 @@
 
   CUDA_VISIBLE_DEVICES=1 python gen_images.py --shard 0 --nshards 2   # renders/gen/<pid>.png, resumable
   python gen_images.py --specs proposer/human_specs.jsonl --out renders/gen_human   # André's step-2 specs
+  python gen_images.py --specs out/final/eval/distill_v3_ck100/specs.jsonl --types chart,figure,table \
+      --seed 778 --out renders/final/mmlb/gen_distill_v3/seed778     # final phase: distilled specs, one seed per call
 
 The prompt is built only from the specification and the document type. Fixed seed per item.
 """
@@ -62,6 +64,8 @@ def main():
     ap.add_argument("--nshards", type=int, default=1)
     ap.add_argument("--specs", default=str(PDIR / "specs.jsonl"))
     ap.add_argument("--out", default=str(OUTD))
+    ap.add_argument("--seed", type=int, default=SEED, help="generator seed (several seeds = several candidates)")
+    ap.add_argument("--types", default="", help="comma list of spec types to draw (empty = all)")
     args = ap.parse_args()
     outd = Path(args.out)
 
@@ -70,6 +74,8 @@ def main():
         for x in json.loads(f.read_text()):
             doc_type[x["id"]] = x["document_type"]
     specs = [json.loads(l) for l in open(args.specs)]
+    if args.types:
+        specs = [s for s in specs if s["type"] in args.types.split(",")]
     outd.mkdir(parents=True, exist_ok=True)
     todo = [s for i, s in enumerate(specs) if i % args.nshards == args.shard and not (outd / f"{s['pid']}.png").exists()]
     print(f"{len(todo)} to generate", flush=True)
@@ -87,7 +93,7 @@ def main():
             p = prompt_for(s["spec"], doc_type[s["pid"]])
             t0 = time.time()
             img = pipe(prompt=p, width=WIDTH, height=HEIGHT, num_inference_steps=STEPS, true_cfg_scale=1.0,
-                       generator=torch.Generator("cuda").manual_seed(SEED)).images[0]
+                       generator=torch.Generator("cuda").manual_seed(args.seed)).images[0]
             img.save(outd / f"{s['pid']}.png")
             log.write(json.dumps({"pid": s["pid"], "prompt": p, "seconds": round(time.time() - t0, 1)}) + "\n")
             log.flush()

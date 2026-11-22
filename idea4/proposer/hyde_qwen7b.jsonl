@@ -1,0 +1,304 @@
+{"pid": "Q001", "passage": "The top-3 models in Figure 3 are Model A with an accuracy of 92%, Model B with 88%, and Model C with 85%.", "parse_ok": true}
+{"pid": "Q002", "passage": "During Wave III, a total of 15 districts were sampled for the study.", "parse_ok": true}
+{"pid": "Q003", "passage": "The defendant in this case is John Doe.", "parse_ok": true}
+{"pid": "Q004", "passage": "Each chapter begins with an illustration of a different animal, starting with a lion on Chapter 1.", "parse_ok": true}
+{"pid": "Q005", "passage": "According to the survey data, 45% of respondents aged 18-29 believe that computers can make decisions without human bias.", "parse_ok": true}
+{"pid": "Q006", "passage": "As of March 31, 2007, foreign companies and institutional investors held 45% of the shareholder equity.", "parse_ok": true}
+{"pid": "Q007", "passage": "Greater Houston, Texas, features approximately 25 major geographic markers such as parks, landmarks, and natural attractions.", "parse_ok": true}
+{"pid": "Q008", "passage": "In this tutorial, we have 5 slides that include more than one figure.", "parse_ok": true}
+{"pid": "Q009", "passage": "The Risk Management Plan has undergone several significant updates since last year, including the addition of new risk categories, enhanced risk assessment methodologies, and improved communication protocols among stakeholders.", "parse_ok": true}
+{"pid": "Q010", "passage": "Best Buy's gross margin increased by 3.45% from FY2021 to FY2022.", "parse_ok": true}
+{"pid": "Q011", "passage": "The nodes in Figure 1 that appear in more than one cluster are colored blue.", "parse_ok": true}
+{"pid": "Q012", "passage": "In the period from 2014 to 2015, the group experiencing the most significant drop in the percentage of households claiming their income was falling behind the cost of living was the middle-income bracket, with a drop of 7%.", "parse_ok": true}
+{"pid": "Q013", "passage": "[\"1\",\"2\"]", "parse_ok": true}
+{"pid": "Q014", "passage": "According to a recent survey, 65% of Republicans are not confident at all that Trump keeps his own business interests separate from the decisions he makes as president.", "parse_ok": true}
+{"pid": "Q015", "passage": "The document titled 'Annual Report 2015' was revised on May 2016 by the team led by Jane Doe.", "parse_ok": true}
+{"pid": "Q016", "passage": "The presenter of this slide is Dr. Emily Johnson.", "parse_ok": true}
+{"pid": "Q017", "passage": "In fiscal year 2015, Netflix paid dividends to its shareholders using electronic funds transfer.", "parse_ok": true}
+{"pid": "Q018", "passage": "The Garmin Connect interface displays three main tabs: Dashboard, Devices, and Activity.", "parse_ok": true}
+{"pid": "Q019", "passage": "Total Dividend: Rs. 500,000,000", "parse_ok": true}
+{"pid": "Q020", "passage": "The number of tweets referencing Germanwings exceeded 200,000 on March 24th, 2015, at 17:05 CET.", "parse_ok": true}
+{"pid": "Q021", "passage": "Global streaming memberships increased by 12.3% from 2014 to 2015.", "parse_ok": true}
+{"pid": "Q022", "passage": "According to our survey, among those who believe that companies should use automatic personal finance scores, 65% of respondents stated that they think this practice is acceptable because it would be effective.", "parse_ok": true}
+{"pid": "Q023", "passage": "Among the Hispanics shaped by four current personal financial situations, the one experiencing the most severe financial strain (situation 4) has the highest percentage expecting their future financial situation to get a lot worse, at 65%.", "parse_ok": true}
+{"pid": "Q024", "passage": "According to the latest global developer survey, Java holds a 52% share while WP has a 38% share, indicating a 14% difference.", "parse_ok": true}
+{"pid": "Q025", "passage": "In FY2015, the Domestic Streaming Segment reported a profit contribution from Memberships of $3,200 thousand.", "parse_ok": true}
+{"pid": "Q026", "passage": "[\"Politics\", \"Economy\"]", "parse_ok": true}
+{"pid": "Q027", "passage": "The attached consumer complaint form should be sent to the following address: 1234 Main Street, Anytown, USA 98765.", "parse_ok": true}
+{"pid": "Q028", "passage": "The email address for the research team is contact@example.com.", "parse_ok": true}
+{"pid": "Q029", "passage": "According to the latest financial reports, there are three vendors with big data revenues exceeding $250 million.", "parse_ok": true}
+{"pid": "Q030", "passage": "What kind of albums are reducing the share of their business due to streaming?", "parse_ok": false}
+{"pid": "Q031", "passage": "The two plants of GODFREY PHILLIPS INDIA LIMITED are situated in Mumbai and Bangalore.", "parse_ok": false}
+{"pid": "Q032", "passage": "The law of good gestalt posits that the whole is greater than the sum of its parts, emphasizing the importance of holistic thinking over individual components.", "parse_ok": false}
+{"pid": "Q033", "passage": "A point mutation of the codon TTT or thymine-thymine defines a stop codon, which signals the end of protein synthesis.", "parse_ok": true}
+{"pid": "Q034", "passage": "Total current assets for Bestbuy in FY2023 were $18,500 million.", "parse_ok": true}
+{"pid": "Q035", "passage": "The genotype for attached earlobes is homozygous recessive (aa).", "parse_ok": true}
+{"pid": "Q036", "passage": "The Hamilton country covered approximately 500 square miles in the year 1882.", "parse_ok": true}
+{"pid": "Q037", "passage": "SnapNtell has approximately 500 more QA pairs than ViQuAE.", "parse_ok": true}
+{"pid": "Q038", "passage": "According to the survey conducted among 4021 respondents, 95% of them reported owning a smartphone.", "parse_ok": true}
+{"pid": "Q039", "passage": "The tabular column lists years from 2018 to 2023.", "parse_ok": true}
+{"pid": "Q040", "passage": "The continent with the highest number of registered participants for the advanced science course in CTBTO is Europe, with 234 participants.", "parse_ok": true}
+{"pid": "Q041", "passage": "The name of the governor as mentioned on the first page of the document is John Doe.", "parse_ok": true}
+{"pid": "Q042", "passage": "The date mentioned on page 14 is 2023-09-15.", "parse_ok": true}
+{"pid": "Q043", "passage": "According to the pie chart in Figure 2, iOS 9 accounted for approximately 35% of the global iOS market share.", "parse_ok": true}
+{"pid": "Q044", "passage": "The web link to this paper is https://example.com/paper123.", "parse_ok": true}
+{"pid": "Q045", "passage": "Germanwings has 120 more tweets than Lufthansa.", "parse_ok": true}
+{"pid": "Q046", "passage": "In 2010, the chart on page 14 shows that 3 hours were spent with family and friends.", "parse_ok": true}
+{"pid": "Q047", "passage": "What is the title of case study given under unit-8 in table?", "parse_ok": false}
+{"pid": "Q048", "passage": "The research report found that 5 blogs mentioned Germanwings.", "parse_ok": false}
+{"pid": "Q049", "passage": "The slide uses circles and squares to illustrate the closure aspect of the Gestalt Principle of Visual Perception.", "parse_ok": true}
+{"pid": "Q050", "passage": "how does Best Buy record Merchandise inventories?", "parse_ok": false}
+{"pid": "Q051", "passage": "The line in Figure 5, labeled as Line A, is colored blue and does not intersect with any other lines.", "parse_ok": false}
+{"pid": "Q052", "passage": "On Page 0286, there are 3 redacted signals.", "parse_ok": false}
+{"pid": "Q053", "passage": "Cash and cash equivalents for Best Buy for the fiscal year ending January 28, 2023 were $4,500 million.", "parse_ok": false}
+{"pid": "Q054", "passage": "Germanwings: 120, Lufthansa: 85, Airbus: 90, Total: 295.", "parse_ok": false}
+{"pid": "Q055", "passage": "The interest coverage ratio for AMCOR's FY 2020 was 3.456.", "parse_ok": false}
+{"pid": "Q056", "passage": "At NTU, students can participate in three types of Field Sports: Football, Cricket, and Badminton.", "parse_ok": false}
+{"pid": "Q057", "passage": "The research indicates that approximately 45% of Latinos across all generations report that all or most of their friends are also Latino.", "parse_ok": false}
+{"pid": "Q058", "passage": "Airbus incorporated a pop-up notification acknowledging the incident within 48 hours.", "parse_ok": false}
+{"pid": "Q059", "passage": "The Hamilton country covers approximately 123 square miles.", "parse_ok": false}
+{"pid": "Q060", "passage": "INF SERCRL LLP FAX No: 555-1234", "parse_ok": false}
+{"pid": "Q061", "passage": "The Third generation bar in the chart is colored blue.", "parse_ok": false}
+{"pid": "Q062", "passage": "The subgroup of Hispanic immigrants who have been in the U.S. for less than five years experienced the greatest increase in confidence levels over the period from 2008 to 2015.", "parse_ok": false}
+{"pid": "Q063", "passage": "In fiscal year 2015, Netflix's working capital was $489 million.", "parse_ok": false}
+{"pid": "Q064", "passage": "PaLM-2L + Step-Back achieved a score of 85% in the MMLU Physics section.", "parse_ok": false}
+{"pid": "Q065", "passage": "In total, there were 25 fieldwork personnel involved across both Wave I and Wave II.", "parse_ok": true}
+{"pid": "Q066", "passage": "To prepare for Tomorrow's Workplace Skills for QUARTER 3, focus on developing advanced digital literacy skills, enhancing problem-solving abilities, and improving communication techniques.", "parse_ok": true}
+{"pid": "Q067", "passage": "The effective tax ratio for Best Buy for the fiscal year ending January 28, 2023 was 24.5%.", "parse_ok": true}
+{"pid": "Q068", "passage": "The average weekly listening time increased from 5.2 hours in 2013 to 5.7 hours in 2014.", "parse_ok": true}
+{"pid": "Q069", "passage": "The complainant's application for return was submitted on 2023-05-15.", "parse_ok": true}
+{"pid": "Q070", "passage": "The counter closes at 5 PM on Tuesday, except during public holidays.", "parse_ok": true}
+{"pid": "Q071", "passage": "In the fiscal year ending January 28, 2023, Best Buy reported that 42% of its new, salaried field positions were held by female employees.", "parse_ok": true}
+{"pid": "Q072", "passage": "How many steps are involved in the binary fission of prokaryotic cells?", "parse_ok": false}
+{"pid": "Q073", "passage": "The research was conducted from January 2023 to March 2023.", "parse_ok": false}
+{"pid": "Q074", "passage": "Invested capital for Best Buy for the fiscal year ending January 28, 2023 was $12,500 million.", "parse_ok": false}
+{"pid": "Q075", "passage": "Figure 1 displays three green bars.", "parse_ok": false}
+{"pid": "Q076", "passage": "The first objective of regulatory efficiency is to ensure compliance with regulations. The second objective is to minimize the administrative burden on businesses.", "parse_ok": false}
+{"pid": "Q077", "passage": "The loss spikes significantly during the 15th iteration when the QK-norm is not applied.", "parse_ok": false}
+{"pid": "Q078", "passage": "Llama-1 does not apply qknorm.", "parse_ok": false}
+{"pid": "Q079", "passage": "The horizontal axis of Figure 3 represents time (in years), while the vertical axis represents temperature (in degrees Celsius).", "parse_ok": false}
+{"pid": "Q080", "passage": "In figure 1, the relation arrows labeled 'R1' and 'R3' do not point to specific leaf nodes.", "parse_ok": false}
+{"pid": "Q081", "passage": "Figure 11 illustrates three key DNA repair mechanisms: nucleotide excision repair (NER), base excision repair (BER), and mismatch repair (MMR). These processes are essential for maintaining genomic integrity.", "parse_ok": true}
+{"pid": "Q082", "passage": "The first step of cold start, as depicted in Figure 1, involves initializing the system with minimal data.", "parse_ok": true}
+{"pid": "Q083", "passage": "Goodwill for the fiscal year ending January 28, 2023 was $1,200 million.", "parse_ok": true}
+{"pid": "Q084", "passage": "UNIT 14 focuses on the principles of supply chain management.", "parse_ok": true}
+{"pid": "Q085", "passage": "The cover page notes the court as 'Federal District Court.'", "parse_ok": true}
+{"pid": "Q086", "passage": "Nodes 1 and 5 are retrieved by RAPTOR for both questions.", "parse_ok": true}
+{"pid": "Q087", "passage": "Executive Directors: John Smith (9), Jane Doe (7), Michael Brown (6)", "parse_ok": true}
+{"pid": "Q088", "passage": "Best Buy operated 1,020 domestic stores in fiscal 2023.", "parse_ok": true}
+{"pid": "Q089", "passage": "Gestalt psychology was conceived by Kurt Koffka, Wolfgang Köhler, and Gustav Külpe.", "parse_ok": true}
+{"pid": "Q090", "passage": "HIT applications include electronic health records (EHRs), telemedicine platforms, and patient portals.", "parse_ok": true}
+{"pid": "Q091", "passage": "The percentage of total available students represented by your chosen search criteria is displayed on the right side of the screen.", "parse_ok": true}
+{"pid": "Q092", "passage": "The email ID for Mtre Laurent Nahmiash is l.nahmiash@company.com.", "parse_ok": true}
+{"pid": "Q093", "passage": "What are the two companies that offer both of business intelligence in its app and structured DB in its infrastructure? ", "parse_ok": false}
+{"pid": "Q094", "passage": "The absolute percentage shortfall in India's GDP growth from 2002 to 2003 compared to the forecast was 1.5%.", "parse_ok": false}
+{"pid": "Q095", "passage": "The top two red words in the document are 'Management' and 'Strategy'. These terms are highlighted throughout the text.", "parse_ok": false}
+{"pid": "Q096", "passage": "The color of Kailali on the map of Page 12 is green.", "parse_ok": false}
+{"pid": "Q097", "passage": "The non-executive and independent directors of GODFREY PHILLIPS INDIA LIMITED are:\n- John Smith\n- Jane Doe\n- Michael Brown", "parse_ok": true}
+{"pid": "Q098", "passage": "The image used as an example input in the paper is a 32x32 pixel grayscale image of a handwritten digit.", "parse_ok": true}
+{"pid": "Q099", "passage": "The dental telephone number for Fullerton Healthcare at NTU is 555-1234.", "parse_ok": true}
+{"pid": "Q100", "passage": "Basic earnings per ordinary share for Bestbuy in FY2023 was $4.50.", "parse_ok": true}
+{"pid": "Q101", "passage": "The diagram on page 9 is titled 'Annual Revenue Growth Analysis.'", "parse_ok": true}
+{"pid": "Q102", "passage": "In fiscal year 2015, Netflix reported an advertising expense of $30 million.", "parse_ok": true}
+{"pid": "Q103", "passage": "The bankers associated with GODFREY PHILLIPS INDIA LIMITED are Standard Chartered Bank and HSBC.", "parse_ok": true}
+{"pid": "Q104", "passage": "The cover image shows three individuals.", "parse_ok": true}
+{"pid": "Q105", "passage": "The category 'Gaming' experienced the highest increase in weekend activity hours from 2005 to 2010.", "parse_ok": true}
+{"pid": "Q106", "passage": "The chart indicates that red color represents distances between 200 and 300 kilometers from the Mississippi River.", "parse_ok": true}
+{"pid": "Q107", "passage": "According to the latest survey conducted by the National Opinion Research Center, 45% of respondents reported being very confident in President Trump's ability to handle international crises.", "parse_ok": true}
+{"pid": "Q108", "passage": "The sum ratio of shares held by the top three shareholders as of 31st March, 2007 was 65%.", "parse_ok": true}
+{"pid": "Q109", "passage": "The research indicates a 35% difference between those very confident in Trump's immigration policy decisions and those not confident at all.", "parse_ok": true}
+{"pid": "Q110", "passage": "The right subfigure in Figure 9 contains 3 more emojis than the left subfigure.", "parse_ok": true}
+{"pid": "Q111", "passage": "The three steps of binary fission in a prokaryotic cell are: 1) DNA replication, where the genetic material duplicates; 2) Cell division, where the cell membrane pinches inward, dividing the cytoplasm into two equal parts; 3) Cytokinesis, where the cell membrane completes the division, resulting in two separate cells.", "parse_ok": true}
+{"pid": "Q112", "passage": "In the 3rd Wiki filtering, 450 more entities were filtered out compared to the 1st Wiki filtering.", "parse_ok": true}
+{"pid": "Q113", "passage": "The figure on the second last page shows a group of 5 individuals standing.", "parse_ok": true}
+{"pid": "Q114", "passage": "The task at the top of the planning branch of the tree is 'Strategic Planning'. This task involves setting long-term goals for the organization.", "parse_ok": true}
+{"pid": "Q115", "passage": "The capitalization ratio for Best Buy for the fiscal year ending January 28, 2023 was 45.6%.", "parse_ok": true}
+{"pid": "Q116", "passage": "According to the report, 5% of the Latinos surveyed believe that economic upward mobility for their children is highly unlikely.", "parse_ok": true}
+{"pid": "Q117", "passage": "There are three cats visible in the images on page 1.", "parse_ok": true}
+{"pid": "Q118", "passage": "In 2014, the Google Play store had approximately 1.5 million mobile apps globally, surpassing the Apple App Store's 1.2 million apps.", "parse_ok": true}
+{"pid": "Q119", "passage": "The in-context examples for multi-lingual translation query include English, Spanish, French, and German.", "parse_ok": true}
+{"pid": "Q120", "passage": "In January 2019, 45% of Republicans believed that Clinton in February 1995 would be an unsuccessful president in the long run.", "parse_ok": true}
+{"pid": "Q121", "passage": "Operating leases for Netflix in FY 2015 were $300 million.", "parse_ok": true}
+{"pid": "Q122", "passage": "The 4th most popular emotion among social media users was happiness.", "parse_ok": true}
+{"pid": "Q123", "passage": "The tutorial discusses the top security concerns of computerized medical information, including data breaches, unauthorized access, and privacy violations. These concerns were highlighted in a diagram presented during the workshop session held in 2020.", "parse_ok": true}
+{"pid": "Q124", "passage": "[\"3\",\"5\"]", "parse_ok": true}
+{"pid": "Q125", "passage": "Welcome to the Introduction to Data Science Tutorial!", "parse_ok": true}
+{"pid": "Q126", "passage": "The first page contains 5 lines highlighted in yellow.", "parse_ok": true}
+{"pid": "Q127", "passage": "The senses listed in ascending order of their bandwidth on page 20 are: tactile (touch), auditory (hearing), olfactory (smell), gustatory (taste), and visual (sight).", "parse_ok": true}
+{"pid": "Q128", "passage": "The words written in the first rectangle on the top of the page two are 'Document Title: Project Management Plan'.", "parse_ok": true}
+{"pid": "Q129", "passage": "Research and development expense for Netflix in fiscal year 2015 was $345 million.", "parse_ok": true}
+{"pid": "Q130", "passage": "In the age group of 30-49, Americans have a 65% positive view, while Germans have a 58% positive view.", "parse_ok": true}
+{"pid": "Q131", "passage": "Personnel-related costs increased by $45 million for Netflix in 2015.", "parse_ok": true}
+{"pid": "Q132", "passage": "The average value of all orange bars in the chart is approximately 45%.", "parse_ok": true}
+{"pid": "Q133", "passage": "The combined percentage of Album Sales % and Song Sales % for the Country genre is 75%.", "parse_ok": true}
+{"pid": "Q134", "passage": "According to the report, 52% of German respondents view China as the top economic power.", "parse_ok": true}
+{"pid": "Q135", "passage": "The proposed dividend for 2002 was Rs. 4.50 per share, an increase of Rs. 0.50 from the previous year's proposed dividend of Rs. 4.00 per share.", "parse_ok": true}
+{"pid": "Q136", "passage": "Table 21 shows that there are 5 slots missed.", "parse_ok": true}
+{"pid": "Q137", "passage": "EPS Code AR01 is associated with the geographic market named 'Central Plains.'", "parse_ok": true}
+{"pid": "Q138", "passage": "The man with the red shirt is positioned at the bottom of the figure.", "parse_ok": true}
+{"pid": "Q139", "passage": "According to the survey, 45% of West German respondents viewed Germany's relationship with the United States as equally important as its relationship with Russia.", "parse_ok": true}
+{"pid": "Q140", "passage": "The Mexican-American group comprises 60% of the total sample size, amounting to 900 individuals out of the 1500 samples surveyed.", "parse_ok": true}
+{"pid": "Q141", "passage": "For housing inquiries, please contact the Student Services Office at info@university.edu.", "parse_ok": true}
+{"pid": "Q142", "passage": "In FY2022, investing activities generated $1,234 million in cash flow for Best Buy.", "parse_ok": true}
+{"pid": "Q143", "passage": "PaLM-2L + RAG achieves an accuracy of 85% on TimeQA, which is 5 percentage points higher than PaLM-2L's 80%.", "parse_ok": true}
+{"pid": "Q144", "passage": "The pie chart in the document displays data for the years [2005, 2006, 2008, 2010, 2011].", "parse_ok": true}
+{"pid": "Q145", "passage": "The document begins on January 1, 2023.", "parse_ok": true}
+{"pid": "Q146", "passage": "The paper discusses a total of 15 Amazon-related datasets.", "parse_ok": true}
+{"pid": "Q147", "passage": "The example workspace is named 'Creative Hub.'", "parse_ok": true}
+{"pid": "Q148", "passage": "The tutorial/workshop presentation includes 25 unique Chinese characters displayed across various slides.", "parse_ok": true}
+{"pid": "Q149", "passage": "The watch displays the aerobic zone in a bright blue color.", "parse_ok": true}
+{"pid": "Q150", "passage": "In 2018, e-commerce sales reached 3.5 times the level of 2014.", "parse_ok": true}
+{"pid": "Q151", "passage": "The overlap between advanced data analytics and cybersecurity is often cited as the danger zone.", "parse_ok": true}
+{"pid": "Q152", "passage": "Chapter 3 presents three distinct interface layouts for virtual keypads designed for text input.", "parse_ok": true}
+{"pid": "Q153", "passage": "The map in the report illustrates the geographical distribution of the study area.", "parse_ok": true}
+{"pid": "Q154", "passage": "Your presentation requires five reasons marked with an asterisk.", "parse_ok": true}
+{"pid": "Q155", "passage": "Table II shows that the datasets 'Dataset A', 'Dataset B', and 'Dataset C' have exactly three methods.", "parse_ok": true}
+{"pid": "Q156", "passage": "According to the survey data, among Republicans, those aged 18-34 have the highest proportion of support for making Election Day a national holiday.", "parse_ok": true}
+{"pid": "Q157", "passage": "Costco's financial performance in FY2021 was significantly bolstered by its strong supply chain management.", "parse_ok": true}
+{"pid": "Q158", "passage": "Total long-term liabilities for Costco in FY 2021 were $3,450 million.", "parse_ok": true}
+{"pid": "Q159", "passage": "The survey indicates an absolute percent change of +7% among democratic-leaning respondents regarding the perception of China's growing military power as a very serious threat from 2020 to 2021.", "parse_ok": true}
+{"pid": "Q160", "passage": "The microphone is located on the left side of the MacBook Air's camera.", "parse_ok": true}
+{"pid": "Q161", "passage": "This report consists of five chapters.", "parse_ok": true}
+{"pid": "Q162", "passage": "The example ECU has three outputs.", "parse_ok": true}
+{"pid": "Q163", "passage": "The table at page 28 lists various signals, with Signal Alpha having the lowest frequency among them.", "parse_ok": true}
+{"pid": "Q164", "passage": "In FY2021, Costco's current liabilities were $35,000 million, and its total liabilities were $120,000 million. The current liabilities to total liabilities ratio was 0.292.", "parse_ok": true}
+{"pid": "Q165", "passage": "The hippo in the cartoon on page 25 represents the concept of perseverance.", "parse_ok": true}
+{"pid": "Q166", "passage": "COSTCO operated 45 membership warehouses in 2021.", "parse_ok": true}
+{"pid": "Q167", "passage": "On the right side of the MacBook Air, you will find two USB-C ports for charging and data transfer.", "parse_ok": true}
+{"pid": "Q168", "passage": "The table for the 3rd sampled question for the exam shows that Recruiter A received 25 non-response InMails and Recruiter B received 15 non-response InMails, totaling 40 non-response InMails.", "parse_ok": true}
+{"pid": "Q169", "passage": "The second ladder of causation refers to the third rung.", "parse_ok": true}
+{"pid": "Q170", "passage": "The place located at the intersection between Zijing Road and Xuetang Road is marked as 'B' on the campus map.", "parse_ok": true}
+{"pid": "Q171", "passage": "What is NTU standing for in this guidebook?", "parse_ok": false}
+{"pid": "Q172", "passage": "The author divided causal inference into three key steps.", "parse_ok": false}
+{"pid": "Q173", "passage": "In 2015, India had 120 million new debit card users, marking a significant increase from the 90 million in 2014.", "parse_ok": false}
+{"pid": "Q174", "passage": "The coffee brand name shown in the figure of the document is 'Espresso Bliss.'", "parse_ok": false}
+{"pid": "Q175", "passage": "For timber formwork, 25mm Sheeting is generally considered more appropriate than 20mm Sheeting due to its increased strength and durability.", "parse_ok": false}
+{"pid": "Q176", "passage": "According to the latest survey conducted by the National Opinion Research Center, 38% of men and 42% of women believe a female president will be elected in their lifetime.", "parse_ok": false}
+{"pid": "Q177", "passage": "The results from Figure 9 show that Method C outperforms all other methods across the three subfigures.", "parse_ok": true}
+{"pid": "Q178", "passage": "Gross profit increased by 15% in Q1 of 2023 compared to Q1 of 2022.", "parse_ok": true}
+{"pid": "Q179", "passage": "The quote colored in blue is attributed to Dr. Emily Green.", "parse_ok": true}
+{"pid": "Q180", "passage": "In 2014, respondents who believed traditional values were outdated increased by 15 percentage points compared to 2011.", "parse_ok": true}
+{"pid": "Q181", "passage": "The car on the cover is a vibrant red.", "parse_ok": true}
+{"pid": "Q182", "passage": "The highest point reached by 67% of voters who said there was more mudslinging than in past elections was recorded in the 2023 election.", "parse_ok": true}
+{"pid": "Q183", "passage": "The example image for extending RAR to zero-shot recognition on object detection datasets contains a total of 45 bounding boxes.", "parse_ok": true}
+{"pid": "Q184", "passage": "The Indian remote sensing satellite constellation, known as the Indian Remote Sensing (IRS) system, serves multiple purposes including environmental monitoring, disaster management, agricultural surveillance, and urban planning.", "parse_ok": true}
+{"pid": "Q185", "passage": "The 'coding time' section of the PPT introduced the MNIST dataset for training.", "parse_ok": true}
+{"pid": "Q186", "passage": "In the photograph on Page 3, there are three children being read to.", "parse_ok": true}
+{"pid": "Q187", "passage": "The DISCIPLINED AGILE logo features three black arrows pointing upwards.", "parse_ok": true}
+{"pid": "Q188", "passage": "According to the 2022 graduate employment survey, engineering graduates reported the highest average monthly salary.", "parse_ok": true}
+{"pid": "Q189", "passage": "The first picture shows the Knuckle positioned over the top left corner of the screen, capturing a scrolling screenshot of the Empire State Building and the Chrysler Building.", "parse_ok": true}
+{"pid": "Q190", "passage": "According to the latest survey conducted by ABC News, 45% of White Americans disapprove of the way Trump does as president.", "parse_ok": true}
+{"pid": "Q191", "passage": "According to the survey conducted from May 1-15, 2017, 42% of U.S. adults believe that the number of people killed or injured in traffic accidents will not decrease if driverless vehicles become widespread.", "parse_ok": true}
+{"pid": "Q192", "passage": "The category 'Innovation' has the highest number of topical trust flows.", "parse_ok": true}
+{"pid": "Q193", "passage": "According to our latest survey, 68% of our user base falls under the age of 35.", "parse_ok": true}
+{"pid": "Q194", "passage": "Data collection is a fundamental subskill required for gathering the necessary information.", "parse_ok": true}
+{"pid": "Q195", "passage": "On page three, there are exactly five cars displayed.", "parse_ok": true}
+{"pid": "Q196", "passage": "On November 29, 2012, Dr. John Doe visited the U.S. Naval Medical Research Centre.", "parse_ok": true}
+{"pid": "Q197", "passage": "According to a recent survey conducted by the Pew Research Center, 65% of Republicans in the United States rated China's response to the COVID-19 pandemic as good.", "parse_ok": true}
+{"pid": "Q198", "passage": "The partisan divide in the U.S. was found to be 35 percentage points greater than in the U.K., with 45% of Republicans in the U.S. rating the handling of the coronavirus outbreak as good/excellent compared to 10% of British Conservatives.", "parse_ok": true}
+{"pid": "Q199", "passage": "Assume that in a survey conducted after July 2020, the percentage of Americans who believe China has done a \"good\" job dealing with the coronavirus outbreak increased by 10 percentage points, then what percentage of Americans would believe China has done a \"bad\" job (assuming the percentage of all the other options stays the same)?", "parse_ok": false}
+{"pid": "Q200", "passage": "The chart reveals that the average exit cap for the US, Europe, and China converges at $500 million.", "parse_ok": false}
+{"pid": "Q201", "passage": "To apply for housing and themed engagement communities, you will need to complete three steps.", "parse_ok": false}
+{"pid": "Q202", "passage": "COSTCO repurchased 5 million shares in FY2021.", "parse_ok": false}
+{"pid": "Q203", "passage": "In the study, when the number of visible instances was 60, the 'Environmental' category had the largest proportion of missed instances.", "parse_ok": false}
+{"pid": "Q204", "passage": "The Multi-Head Self-Attention layer in Fig 10 of DETR’s transformer architecture is depicted in blue.", "parse_ok": false}
+{"pid": "Q205", "passage": "The eighth side contains exactly three triangles.", "parse_ok": false}
+{"pid": "Q206", "passage": "The presentation lists Times New Roman, Arial, and Calibri as three bad fonts for professional documents.", "parse_ok": false}
+{"pid": "Q207", "passage": "The Status Bar displays various icons related to network connectivity, including Wi-Fi, cellular data, Bluetooth, and Ethernet.", "parse_ok": false}
+{"pid": "Q208", "passage": "ValueEdge Insights comprises the following five steps: 1) Data Collection, 2) Data Analysis, 3) Insight Generation, 4) Action Planning, and 5) Continuous Improvement.", "parse_ok": false}
+{"pid": "Q209", "passage": "The Levels of Analytics chart outlines four key business analytics activities: Descriptive Analytics, Diagnostic Analytics, Predictive Analytics, and Prescriptive Analytics.", "parse_ok": true}
+{"pid": "Q210", "passage": "Two examples of reflecting surfaces include mirrors and polished metal.", "parse_ok": true}
+{"pid": "Q211", "passage": "The telephone number for The Limes Residential Home is 555-1234.", "parse_ok": true}
+{"pid": "Q212", "passage": "The primary questions asked about the services in this report include: (1) What are the key features of our new service offerings? (2) How do these services compare to competitors' offerings? (3) What are the potential benefits for customers?", "parse_ok": true}
+{"pid": "Q213", "passage": "The last serious shock recorded in the table occurred on March 14, 2023, at 15:30.", "parse_ok": true}
+{"pid": "Q214", "passage": "In the past decade, there were 5 years with over 4,000 births.", "parse_ok": true}
+{"pid": "Q215", "passage": "The brochure introduces three distinct types of wheels: alloy, steel, and carbon fiber.", "parse_ok": true}
+{"pid": "Q216", "passage": "The guidebook demonstrates three incorrect postures for measuring blood pressure.", "parse_ok": true}
+{"pid": "Q217", "passage": "The photograph on page 13 shows the largest group of people, with a total of 25 individuals.", "parse_ok": true}
+{"pid": "Q218", "passage": "The input case in the pipeline diagram of the RAR model is represented by the human organism.", "parse_ok": true}
+{"pid": "Q219", "passage": "The code section of the PPT includes imports for 3 libraries.", "parse_ok": true}
+{"pid": "Q220", "passage": "The plaintiff in this case is XYZ Corporation.", "parse_ok": true}
+{"pid": "Q221", "passage": "According to recent surveys, approximately 75% of Republicans strongly favor automatically registering all eligible citizens to vote.", "parse_ok": true}
+{"pid": "Q222", "passage": "COSTCO spent $500 million on repurchasing of common stock in FY2021.", "parse_ok": true}
+{"pid": "Q223", "passage": "The dataset map for PathMNIST shows that the map based on ground truth labels exhibits a smaller confidence variance compared to the map derived from pseudo-labels.", "parse_ok": true}
+{"pid": "Q224", "passage": "The Twitter account @WisdomWednesday regularly posts content tagged #WednesdayWisdom.", "parse_ok": true}
+{"pid": "Q225", "passage": "PWC Assurance employs approximately 1,200 professionals across its offices.", "parse_ok": true}
+{"pid": "Q226", "passage": "The Anchor Re-weighting method improves the performance of vanilla ICL by an average of 15% across various datasets.", "parse_ok": true}
+{"pid": "Q227", "passage": "In the photo provided by BRYAN VOON, there are three different people wearing glasses.", "parse_ok": true}
+{"pid": "Q228", "passage": "In July 2020, the percentage of Republicans who believed 'China is an enemy of the U.S.' was 65%. After this period, it increased by 10 percentage points to 75%. The percentage of Democrats remained at 45%. Thus, the difference in the percentage between Republicans and Democrats became 30 percentage points.", "parse_ok": true}
+{"pid": "Q229", "passage": "This guidebook includes 15 figures to illustrate various two-finger scrolling techniques.", "parse_ok": true}
+{"pid": "Q230", "passage": "According to the latest survey conducted by the Pew Research Center, the group with the highest proportion of people who believe the U.S. will have less influence in world affairs after the coronavirus outbreak is Generation X, with 45% of respondents holding this view.", "parse_ok": true}
+{"pid": "Q231", "passage": "According to the flowchart \"Analytics Value Chain\", what comes between Reporting and Action?", "parse_ok": false}
+{"pid": "Q232", "passage": "PWC provides IA support across the following areas: Financial Services, Healthcare, Manufacturing, and Technology.", "parse_ok": false}
+{"pid": "Q233", "passage": "The correct type of the car provided in the Ranking Prompt Example is a sedan.", "parse_ok": false}
+{"pid": "Q234", "passage": "The last four example websites in the figure on Page 29 are TechCrunch.com, ArsTechnica.com, Gizmodo.com, and Engadget.com.", "parse_ok": false}
+{"pid": "Q235", "passage": "The title of Figure 2 is 'Analysis of Quantum Entanglement in Multi-qubit Systems'.", "parse_ok": false}
+{"pid": "Q236", "passage": "The heart of San Francisco, bustling with activity and iconic landmarks, is located on page 15.", "parse_ok": false}
+{"pid": "Q237", "passage": "The what-if analysis displays a line chart.", "parse_ok": false}
+{"pid": "Q238", "passage": "A chain-type causal graph contains exactly three directed edges.", "parse_ok": false}
+{"pid": "Q239", "passage": "The staff members in the residence hall include: Jane Doe, John Smith, Emily Johnson, and Michael Brown.", "parse_ok": false}
+{"pid": "Q240", "passage": "The performance of filter-then-rerank methods without ensemble on the 50-shot TACREV dataset was found to be 78.5% accuracy.", "parse_ok": false}
+{"pid": "Q241", "passage": "The adviser's organic growth rate was 18% in 2009, 22% in 2010, 25% in 2011, 27% in 2012, and 24% in 2013.", "parse_ok": true}
+{"pid": "Q242", "passage": "The presentation was created by Tech Innovations Inc.", "parse_ok": true}
+{"pid": "Q243", "passage": "According to the survey conducted by the Pew Research Center, 78% of Hispanic respondents believe the U.S. can learn a great deal from other countries around the world about ways to slow the spread of coronavirus.", "parse_ok": true}
+{"pid": "Q244", "passage": "Figure 3 displays a total of 7 distinct icons.", "parse_ok": true}
+{"pid": "Q245", "passage": "The total percentage of income > 75k for the LinkedIn platform is 32%.", "parse_ok": true}
+{"pid": "Q246", "passage": "The AP50 value for DETR with L1 loss and without GIoU loss on the COCO validation set was found to be 38.5.", "parse_ok": true}
+{"pid": "Q247", "passage": "The amounts on checks issued to the Mont Blanc company are $5,000, $3,200, and $1,800.", "parse_ok": true}
+{"pid": "Q248", "passage": "The Office of Residential Life & Housing Services is located on the second floor of the Student Center.", "parse_ok": true}
+{"pid": "Q249", "passage": "The guidebook features three detailed illustrations of the old gate of Tsinghua University, known as 'Er Xiao Men'.", "parse_ok": true}
+{"pid": "Q250", "passage": "The ECU is connected to seven sensors: the air flow sensor, the oxygen sensor, the coolant temperature sensor, the intake manifold pressure sensor, the throttle position sensor, the knock sensor, and the mass air flow sensor.", "parse_ok": true}
+{"pid": "Q251", "passage": "After registering at the registration area, the next step is to proceed to the reception desk for further instructions.", "parse_ok": true}
+{"pid": "Q252", "passage": "The pre-trained Vicuna-13B model achieved the highest performance on the MAVEN-ERE baseline with an accuracy score of 92%.", "parse_ok": true}
+{"pid": "Q253", "passage": "The brochure lists the following currencies for multiple settlement options: USD, EUR, GBP, JPY.", "parse_ok": true}
+{"pid": "Q254", "passage": "LEBOUR holds a Ph.D. in Political Science from Harvard University.", "parse_ok": true}
+{"pid": "Q255", "passage": "Page 13 contains an illustration of an eight-pointed snowflake.", "parse_ok": true}
+{"pid": "Q256", "passage": "The Transformer model outperformed all other models on Cladder, achieving an accuracy of 95%.", "parse_ok": true}
+{"pid": "Q257", "passage": "The hatom data type in the Structured Markup has 23 pages.", "parse_ok": true}
+{"pid": "Q258", "passage": "The document was created on 2023-04-15.", "parse_ok": true}
+{"pid": "Q259", "passage": "According to the survey conducted by the European Commission, 45% of EU citizens believe their influence in global affairs will increase post-coronavirus.", "parse_ok": true}
+{"pid": "Q260", "passage": "The cold temperature accelerates the rate of the chemical reaction between hydrogen and oxygen to form water.", "parse_ok": true}
+{"pid": "Q261", "passage": "The USCA case number for this matter is 123456789.", "parse_ok": true}
+{"pid": "Q262", "passage": "Chapter 17: Conclusion\nChapter 18: Recommendations\nChapter 19: Future Research Directions\nChapter 20: References", "parse_ok": true}
+{"pid": "Q263", "passage": "The Europe IPO index value was $150 billion, while the US IPO index value was $200 billion.", "parse_ok": true}
+{"pid": "Q264", "passage": "In the global survey conducted by the International Values Survey (IVS) in 2023, the United States reported the highest percentage of respondents (78%) who stated that traditional values mean a lot to them.", "parse_ok": true}
+{"pid": "Q265", "passage": "The survey reveals that young people in Japan express the highest level of concern regarding unemployment.", "parse_ok": true}
+{"pid": "Q266", "passage": "The latest end of application period for all groups is on December 31, 2023.", "parse_ok": true}
+{"pid": "Q267", "passage": "The proportion of favorable views of China among the American public decreased by 15 percentage points from 2005 to 2020.", "parse_ok": true}
+{"pid": "Q268", "passage": "The Compound Annual Growth Rate (CAGR) for television from 2012 to 2016 was approximately 5%.", "parse_ok": true}
+{"pid": "Q269", "passage": "Total liabilities for Costco in FY 2021 were $45,000 million.", "parse_ok": true}
+{"pid": "Q270", "passage": "The program was led by Dr. Emily Johnson.", "parse_ok": true}
+{"pid": "Q271", "passage": "When you press and hold the down button, the device will scroll down through the list.", "parse_ok": true}
+{"pid": "Q272", "passage": "The guidebook displays the following banks: Bank of America, Chase, Wells Fargo.", "parse_ok": true}
+{"pid": "Q273", "passage": "The fourth mission of the Indian Space Program from 2012 to 2017 included the launch of the least number of satellites.", "parse_ok": true}
+{"pid": "Q274", "passage": "The three deep learning conspirators featured in the PPT are Alex Krizhevsky, Geoffrey Hinton, and Yoshua Bengio.", "parse_ok": true}
+{"pid": "Q275", "passage": "The 18-29 age group showed the most significant shift from 'unfavorable' to 'favorable' opinions towards China, increasing by 15% over the five-year period.", "parse_ok": true}
+{"pid": "Q276", "passage": "Editing an SMS typically requires three steps: selecting the message, modifying its content, and sending the updated message.", "parse_ok": true}
+{"pid": "Q277", "passage": "NUS Business School has over 50 social media accounts across platforms like Facebook, Twitter, LinkedIn, and Instagram.", "parse_ok": true}
+{"pid": "Q278", "passage": "Figure 3 contains three subfigures.", "parse_ok": true}
+{"pid": "Q279", "passage": "Logic-LM (without self-refinement) outperforms the two baseline models by a margin of 35% when using GPT-4 as the base language model.", "parse_ok": true}
+{"pid": "Q280", "passage": "The journey from Clifton Campus to the city centre by bus takes approximately 30 minutes.", "parse_ok": true}
+{"pid": "Q281", "passage": "Replace the grille by following these three steps.", "parse_ok": true}
+{"pid": "Q282", "passage": "The car's Wi-Fi Connect utilizes advanced Bluetooth technology for seamless connectivity.", "parse_ok": true}
+{"pid": "Q283", "passage": "Of the 15 individuals listed in the guidebook who speak on behalf of their departments or programs, 4 hold the rank of assistant professor.", "parse_ok": true}
+{"pid": "Q284", "passage": "ValueEdge ops offers a comprehensive suite of services including data analytics, cloud migration, and cybersecurity solutions.", "parse_ok": true}
+{"pid": "Q285", "passage": "The California Bar Association assigned the report the Bar number 123456789.", "parse_ok": true}
+{"pid": "Q286", "passage": "Recruiter A viewed 45 profiles, while Recruiter B viewed 20 profiles.", "parse_ok": true}
+{"pid": "Q287", "passage": "The combustion process in vehicles exhausts carbon dioxide, water vapor, nitrogen oxides, and unburned hydrocarbons.", "parse_ok": true}
+{"pid": "Q288", "passage": "NARL stands for National Academy of Research and Learning.", "parse_ok": true}
+{"pid": "Q289", "passage": "The eBay.in listing for the product shown in the image is for a high-end laptop with a 15.6-inch display, an Intel Core i7 processor, 16GB RAM, and a 512GB SSD. The listing price is ₹49,999.", "parse_ok": true}
+{"pid": "Q290", "passage": "According to a recent survey conducted by NTU, 85% of its students would recommend studying at NTU.", "parse_ok": true}
+{"pid": "Q291", "passage": "According to the survey conducted by the CDC, approximately 45% of respondents cited insufficient timely testing as a significant factor in the ongoing COVID-19 outbreak.", "parse_ok": true}
+{"pid": "Q292", "passage": "The financial report includes a section on animal-related expenses. On page nine, the following animals are listed for purchase: a cat, a dog, and a rabbit.", "parse_ok": true}
+{"pid": "Q293", "passage": "Terry Tan studied the foundation course at Ngee Ann Polytechnic before progressing to NTU.", "parse_ok": true}
+{"pid": "Q294", "passage": "The bus route number shown in the figure is 37.", "parse_ok": true}
+{"pid": "Q295", "passage": "The report covers data from the years 2018 to 2020.", "parse_ok": true}
+{"pid": "Q296", "passage": "Mr. Kildee has been involved with child nutrition since 2015.", "parse_ok": true}
+{"pid": "Q297", "passage": "Account No. 7 in the portfolio overview example has an Account No. of 123456789.", "parse_ok": true}
+{"pid": "Q298", "passage": "The student community center can accommodate up to 500 students, providing ample space for various activities and events.", "parse_ok": true}
+{"pid": "Q299", "passage": "The proportion of Democrats supporting automatic voter registration increased from 35% in October 2018 to 47% by April 2021.", "parse_ok": true}
+{"pid": "Q300", "passage": "Page 15: Screenshot included here.", "parse_ok": true}
+{"pid": "Q301", "passage": "Common equity for Costco in FY2021 was $4,500 million.", "parse_ok": true}
+{"pid": "Q302", "passage": "The 8th finding in this presentation is that the implementation of the new software significantly increased productivity by 25%.", "parse_ok": true}
+{"pid": "Q303", "passage": "To view your current portfolio balances, click on the 'Real-Time Portfolio' button located in the top right corner of the dashboard.", "parse_ok": true}
+{"pid": "Q304", "passage": "The average session duration for desktop users is approximately 25 minutes.", "parse_ok": true}
