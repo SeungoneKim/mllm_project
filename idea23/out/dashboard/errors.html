@@ -1,0 +1,1208 @@
+<title>Where the Versions Differ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root {
+  --paper: #F3F5F2;
+  --surface: #FCFCFB;
+  --raised: #FFFFFF;
+  --ink: #1A1D1C;
+  --muted: #5E6665;
+  --faint: #868E8C;
+  --line: #DEE2DD;
+  --line-soft: #E9ECE8;
+  --accent: #3351A8;
+  --hit: #00897B;
+  --miss: #C23B22;
+  --evid: #B5820A;
+  --hit-wash: #00897B1F;
+  --miss-wash: #C23B221F;
+  --evid-wash: #B5820A26;
+  --accent-wash: #3351A814;
+  --shadow: 0 1px 2px #1a1d1c0f, 0 8px 24px -16px #1a1d1c2e;
+  --sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121513;
+    --surface: #181C19;
+    --raised: #1E221F;
+    --ink: #E8EBE6;
+    --muted: #9BA39D;
+    --faint: #7C8580;
+    --line: #2C312D;
+    --line-soft: #242822;
+    --accent: #7D95DE;
+    --hit: #2BAD9C;
+    --miss: #DE6349;
+    --evid: #D4AE42;
+    --hit-wash: #2BAD9C26;
+    --miss-wash: #DE634926;
+    --evid-wash: #D4AE4226;
+    --accent-wash: #7D95DE1A;
+    --shadow: 0 1px 2px #0006, 0 8px 24px -16px #0009;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121513;
+  --surface: #181C19;
+  --raised: #1E221F;
+  --ink: #E8EBE6;
+  --muted: #9BA39D;
+  --faint: #7C8580;
+  --line: #2C312D;
+  --line-soft: #242822;
+  --accent: #7D95DE;
+  --hit: #2BAD9C;
+  --miss: #DE6349;
+  --evid: #D4AE42;
+  --hit-wash: #2BAD9C26;
+  --miss-wash: #DE634926;
+  --evid-wash: #D4AE4226;
+  --accent-wash: #7D95DE1A;
+  --shadow: 0 1px 2px #0006, 0 8px 24px -16px #0009;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.62;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: 20px; padding-block: 0 72px; }
+
+/* ---- type ---- */
+h1, h2, h3, h4 { font-family: var(--sans); font-weight: 600; letter-spacing: -0.012em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2rem, 1.3rem + 2.9vw, 3.1rem); line-height: 1.04; letter-spacing: -0.028em; font-weight: 700; }
+h2 { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem); line-height: 1.15; }
+h3 { font-size: 1.06rem; line-height: 1.3; }
+h4 { font-size: 0.9rem; line-height: 1.3; }
+p { margin: 0; }
+.eyebrow {
+  font-family: var(--mono); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--faint);
+}
+.lede { font-size: 1.1rem; color: var(--muted); max-width: 66ch; }
+.note { font-size: 0.86rem; color: var(--muted); max-width: 72ch; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+b, strong { font-weight: 600; color: var(--ink); }
+a { color: var(--accent); text-underline-offset: 2px; }
+
+/* ---- layout ---- */
+section { padding-block: 44px; border-top: 1px solid var(--line); scroll-margin-top: 54px; }
+section:first-of-type { border-top: 0; }
+.stack { display: flex; flex-direction: column; gap: 18px; }
+.stack-sm { display: flex; flex-direction: column; gap: 10px; }
+.head { display: flex; flex-direction: column; gap: 8px; margin-bottom: 26px; }
+
+/* ---- header ---- */
+header.top { padding-block: 56px 10px; }
+.title-rule { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+.chip-set { display: flex; gap: 6px; flex-wrap: wrap; }
+.vchip {
+  font-family: var(--mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.04em;
+  padding: 3px 8px; border: 1px solid var(--line); border-radius: 3px; color: var(--muted);
+  background: var(--surface);
+}
+.vchip b { color: var(--ink); }
+
+/* sticky nav */
+nav.jump {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 0;
+}
+nav.jump .inner {
+  max-width: 1120px; margin: 0 auto; padding-inline: 20px;
+  display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none;
+}
+nav.jump .inner::-webkit-scrollbar { display: none; }
+nav.jump a {
+  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none; padding-block: 12px; white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+nav.jump a:hover, nav.jump a:focus-visible { color: var(--ink); border-bottom-color: var(--ink); }
+
+/* ---- tables ---- */
+.scroller { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-family: var(--mono); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+th {
+  text-align: right; font-weight: 500; color: var(--faint); font-size: 0.68rem; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap;
+}
+th:first-child, td:first-child { text-align: left; }
+td { padding: 9px 12px; border-bottom: 1px solid var(--line-soft); text-align: right; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover td { background: var(--accent-wash); }
+td.name { font-family: var(--sans); font-weight: 500; font-size: 0.82rem; }
+td.v { color: var(--faint); font-size: 0.72rem; }
+.best { color: var(--hit); font-weight: 600; }
+.dim { color: var(--faint); }
+
+/* win/loss pill */
+.wl { display: inline-flex; align-items: center; gap: 4px; font-size: 0.74rem; }
+.wl .w { color: var(--hit); font-weight: 600; }
+.wl .l { color: var(--miss); font-weight: 600; }
+.wl .s { color: var(--faint); }
+
+/* ---- funnel ---- */
+.funnel { display: grid; gap: 2px; }
+.frow { display: grid; grid-template-columns: 190px 1fr; align-items: center; gap: 14px; }
+.flabel { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); text-align: right; line-height: 1.3; }
+.fbar-track { position: relative; height: 30px; display: flex; align-items: center; }
+.fbar {
+  height: 20px; border-radius: 0 4px 4px 0; background: var(--accent); min-width: 2px;
+  display: flex; align-items: center; justify-content: flex-end; padding-right: 8px;
+}
+.fbar.ghost { background: color-mix(in srgb, var(--accent) 26%, var(--surface)); }
+.fbar.warn { background: var(--miss); }
+.fbar span { font-family: var(--mono); font-size: 0.7rem; font-weight: 500; color: var(--raised); }
+.fbar.ghost span { color: var(--ink); }
+.fnote { font-family: var(--mono); font-size: 0.7rem; color: var(--faint); padding-left: 10px; white-space: nowrap; }
+.fdrop { font-family: var(--mono); font-size: 0.7rem; color: var(--miss); }
+
+/* ---- segmented control ---- */
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--surface); }
+.seg button {
+  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.03em; padding: 6px 12px;
+  border: 0; background: none; color: var(--muted); cursor: pointer; border-right: 1px solid var(--line);
+}
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.seg button:focus-visible, .filters button:focus-visible, .ctl:focus-visible, .caselink:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---- mode cards ---- */
+.modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; }
+.mode {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 18px 18px 16px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.mode.win { border-left: 3px solid var(--hit); }
+.mode.lose { border-left: 3px solid var(--miss); }
+.mode.flat { border-left: 3px solid var(--faint); }
+.mode-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.mode-count { font-family: var(--mono); font-size: 0.72rem; color: var(--faint); white-space: nowrap; }
+.mode p { font-size: 0.92rem; line-height: 1.55; color: var(--muted); }
+.mode p b { color: var(--ink); }
+.anchors { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 4px; }
+.caselink {
+  font-family: var(--mono); font-size: 0.7rem; padding: 3px 8px; border-radius: 3px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--raised); color: var(--muted);
+}
+.caselink:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---- explorer ---- */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+.filters button {
+  font-family: var(--mono); font-size: 0.72rem; padding: 5px 10px; border-radius: 3px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+}
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.ctl {
+  font-family: var(--mono); font-size: 0.72rem; padding: 5px 9px; border-radius: 3px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink); min-width: 0;
+}
+input.ctl { width: 190px; }
+.count { font-family: var(--mono); font-size: 0.72rem; color: var(--faint); margin-left: auto; }
+
+.case {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 16px 18px;
+  display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 80px;
+}
+.case.flash { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-wash); }
+.case-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.qid { font-family: var(--mono); font-size: 0.78rem; font-weight: 600; color: var(--accent); }
+.tags { display: flex; gap: 5px; flex-wrap: wrap; }
+.tag {
+  font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.04em; text-transform: uppercase;
+  padding: 2px 6px; border-radius: 2px; border: 1px solid var(--line); color: var(--faint);
+}
+.tag.win { color: var(--hit); border-color: color-mix(in srgb, var(--hit) 45%, transparent); background: var(--hit-wash); }
+.tag.lose { color: var(--miss); border-color: color-mix(in srgb, var(--miss) 45%, transparent); background: var(--miss-wash); }
+.qtext { font-size: 1rem; line-height: 1.5; }
+.meta { font-family: var(--mono); font-size: 0.72rem; color: var(--faint); display: flex; gap: 14px; flex-wrap: wrap; }
+.needs { font-size: 0.86rem; color: var(--muted); }
+.needs em { font-style: normal; color: var(--faint); font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; margin-right: 6px; }
+
+/* page ruler */
+.ruler { overflow-x: auto; padding-bottom: 2px; }
+.rgrid { display: grid; gap: 2px; width: max-content; min-width: 100%; }
+.rrow { display: grid; grid-template-columns: 112px; grid-auto-flow: column; grid-auto-columns: 26px; gap: 2px; align-items: center; }
+.rrow .rlabel {
+  grid-column: 1; font-family: var(--mono); font-size: 0.7rem; color: var(--muted);
+  text-align: right; padding-right: 8px; white-space: nowrap; position: sticky; left: 0;
+  background: var(--surface); z-index: 1;
+}
+.rhead .rlabel { color: var(--faint); font-size: 0.64rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.cell {
+  height: 20px; border-radius: 2px; border: 1px solid var(--line-soft); background: var(--raised);
+  font-family: var(--mono); font-size: 0.62rem; color: var(--faint);
+  display: flex; align-items: center; justify-content: center;
+}
+.rhead .cell { border-color: transparent; background: none; color: var(--faint); font-size: 0.64rem; }
+.rhead .cell.g { color: var(--evid); font-weight: 600; }
+.cell.gap { border: 0; background: none; color: var(--line); }
+.cell.pick { background: color-mix(in srgb, var(--ink) 16%, var(--raised)); border-color: color-mix(in srgb, var(--ink) 26%, var(--raised)); color: var(--ink); }
+.cell.hit { background: var(--hit); border-color: var(--hit); color: #fff; font-weight: 600; }
+.cell.miss { background: var(--miss-wash); border-color: var(--miss); color: var(--miss); font-weight: 600; }
+.rrow.gold .cell.ev { background: var(--evid-wash); border-color: var(--evid); color: var(--evid); font-weight: 600; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-family: var(--mono); font-size: 0.68rem; color: var(--faint); }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.swatch { width: 11px; height: 11px; border-radius: 2px; border: 1px solid var(--line); display: inline-block; }
+
+/* answers + facts */
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.panel { border: 1px solid var(--line-soft); border-radius: 4px; padding: 11px 12px; background: var(--raised); }
+.panel h4 { color: var(--faint); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 7px; font-weight: 500; }
+.ans { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 0.82rem; align-items: baseline; }
+.ans .m { font-family: var(--mono); font-size: 0.7rem; color: var(--faint); white-space: nowrap; }
+.ans .p { overflow-wrap: anywhere; }
+.ans .p.right { color: var(--hit); }
+.ans .p.wrong { color: var(--miss); }
+.factlist { display: flex; flex-direction: column; gap: 6px; font-size: 0.82rem; }
+.factlist div { display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: baseline; }
+.fp { font-family: var(--mono); font-size: 0.68rem; color: var(--evid); font-weight: 600; white-space: nowrap; }
+.diagbox { font-size: 0.84rem; color: var(--muted); border-left: 2px solid var(--miss); padding-left: 11px; }
+.diagbox b { color: var(--ink); }
+.more { display: flex; justify-content: center; padding-top: 6px; }
+
+.callout {
+  background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+  border-radius: 4px; padding: 15px 17px; font-size: 0.95rem; color: var(--muted); max-width: 76ch;
+}
+.callout b { color: var(--ink); }
+.loading { font-family: var(--mono); font-size: 0.78rem; color: var(--faint); padding: 28px 0; }
+footer { border-top: 1px solid var(--line); padding-block: 26px 0; }
+
+@media (max-width: 640px) {
+  .frow { grid-template-columns: 1fr; gap: 3px; }
+  .flabel { text-align: left; }
+  .rrow { grid-template-columns: 86px; }
+  .rrow .rlabel { font-size: 0.64rem; }
+  input.ctl { width: 100%; }
+  .count { margin-left: 0; }
+}
+
+/* ---- kpi row ---- */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 15px 16px; }
+.kpi .k { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
+.kpi .v { font-family: var(--sans); font-size: 2rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; margin-top: 4px; }
+.kpi .s { font-size: 0.82rem; color: var(--muted); margin-top: 3px; }
+.kpi.alarm { border-left: 3px solid var(--miss); }
+.kpi.alarm .v { color: var(--miss); }
+
+/* ---- slice bars ---- */
+.bars { display: flex; flex-direction: column; gap: 5px; }
+.brow { display: grid; grid-template-columns: 180px 1fr; gap: 12px; align-items: center; }
+.blabel { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); text-align: right; overflow-wrap: anywhere; }
+.btrack { display: flex; flex-direction: column; gap: 3px; }
+.bline { display: flex; align-items: center; gap: 7px; height: 15px; }
+.bfill { height: 12px; border-radius: 0 3px 3px 0; background: var(--accent); min-width: 2px; }
+.bfill.alt { background: color-mix(in srgb, var(--accent) 32%, var(--surface)); }
+.bval { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bval .tiny { color: var(--faint); }
+@media (max-width: 640px) {
+  .brow { grid-template-columns: 1fr; gap: 2px; }
+  .blabel { text-align: left; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<nav class="jump">
+  <div class="inner">
+    <a href="#trades">The trades</a>
+    <a href="#funnel">Where pages are lost</a>
+    <a href="#modes">Failure modes</a>
+    <a href="#budget">The budget</a>
+    <a href="#hard">Where nothing helps</a>
+    <a href="#ceiling">The reader</a>
+    <a href="#cases">Case explorer</a>
+    <a href="#caveats">How to read this</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">MMLongBench-Doc &middot; Ideas 2 + 3 &middot; k = 5 pages &middot; 763 questions</p>
+  <div class="title-rule">
+    <h1>Where the Versions Differ</h1>
+  </div>
+  <p class="lede" id="lede">Averaged over the test set the three versions of the selector look almost
+  interchangeable. They are not. The first half of this page is the ledger of the questions where they pick different
+  pages &mdash; which ones each version wins, which ones it loses, and the mechanism behind each trade. The second
+  half is what bounds all of them: the page budget costs the reader more accuracy than any selector wins back, 119 of
+  the 310 multi-page questions are shaped so that set selection cannot help, and the reader fails two thirds of them
+  even when handed the evidence.</p>
+  <div class="chip-set" style="margin-top:20px" id="vchips"></div>
+</header>
+
+<section id="trades">
+  <div class="head">
+    <p class="eyebrow">01 &mdash; What actually changes</p>
+    <h2>Three versions, two real decisions</h2>
+    <p class="note">Every selector hands the same reader the same number of pages, so a version can only help by
+    swapping pages. The question is how often a swap touches a gold evidence page. Retrieval columns count questions
+    where one method has every gold page and the other does not; answer columns count questions where the reader's
+    verdict flips.</p>
+  </div>
+
+  <div class="stack">
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <div class="seg" id="group-seg" role="group" aria-label="Question set">
+        <button type="button" data-group="multi" aria-pressed="true">multi-page (310)</button>
+        <button type="button" data-group="control" aria-pressed="false">single-page (453)</button>
+      </div>
+      <p class="note" style="margin:0" id="group-note"></p>
+    </div>
+
+    <div class="scroller">
+      <table id="summary-table">
+        <thead><tr>
+          <th>Selector</th><th>version</th><th>all gold pages</th><th>reader correct</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="scroller">
+      <table id="pairs-table">
+        <thead><tr>
+          <th>Pair</th><th>different pages</th><th>retrieval wins</th><th>answer flips</th><th>flips with no retrieval change</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="callout" id="trades-callout"></div>
+  </div>
+</section>
+
+<section id="funnel">
+  <div class="head">
+    <p class="eyebrow">02 &mdash; Where a gold page is lost</p>
+    <h2>v2's chain leaks at the reading step, not the retrieval step</h2>
+    <p class="note">v2 retrieves element crops, puts about 18 of them in front of a VLM, keeps the atomic facts it
+    states, and runs coverage over those facts. Each bar counts gold evidence pages surviving one stage of that chain.
+    The pool is built by retrieval; the drop that follows is the VLM declining to say anything about a page it was
+    shown.</p>
+  </div>
+  <div class="stack">
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <div class="seg" id="funnel-seg" role="group" aria-label="VLM input">
+        <button type="button" data-vlm="v2" aria-pressed="true">VLM reads crops (v2)</button>
+        <button type="button" data-vlm="v2_page" aria-pressed="false">VLM reads whole pages (v2_page)</button>
+      </div>
+    </div>
+    <div class="funnel" id="funnel-chart"></div>
+    <p class="note" id="funnel-note"></p>
+  </div>
+</section>
+
+<section id="modes">
+  <div class="head">
+    <p class="eyebrow">03 &mdash; Failure modes</p>
+    <h2>Seven mechanisms behind the swaps</h2>
+    <p class="note">Each card states a mechanism, the count that supports it, and the questions it was read off.
+    Click a question number to open it in the explorer below.</p>
+  </div>
+  <div class="modes" id="mode-cards"></div>
+</section>
+
+<section id="budget">
+  <div class="head">
+    <p class="eyebrow">04 &mdash; The page budget</p>
+    <h2>The budget costs the reader more than any selector wins back</h2>
+    <p class="note">Every version above competes for a point or two of complete-evidence recall at a fixed five
+    pages. This asks what the five pages themselves cost. The test is paired: single-page questions whose gold page
+    is already ColQwen's rank&nbsp;1, so the evidence is present at every budget and the only thing that changes is
+    how many unrelated pages sit beside it.</p>
+  </div>
+  <div class="stack">
+    <div class="kpis" id="distractor-kpis"></div>
+    <p class="note" id="distractor-note"></p>
+
+    <div class="stack-sm">
+      <h3>Which questions the extra pages break</h3>
+      <div class="bars" id="distractor-slices"></div>
+      <p class="legend"><span><i class="swatch" style="background:var(--accent);border-color:var(--accent)"></i> one page</span>
+      <span><i class="swatch" style="background:color-mix(in srgb, var(--accent) 32%, var(--surface))"></i> five pages</span></p>
+    </div>
+
+    <div class="stack-sm">
+      <h3>Every version at one, three and five pages</h3>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <div class="seg" id="budget-seg" role="group" aria-label="Question set">
+          <button type="button" data-bgroup="multi" aria-pressed="true">multi-page</button>
+          <button type="button" data-bgroup="control" aria-pressed="false">single-page</button>
+        </div>
+        <p class="note" style="margin:0">complete-evidence recall / reader accuracy, in percent</p>
+      </div>
+      <div class="scroller">
+        <table id="budget-table">
+          <thead><tr><th>Selector</th><th>k = 1</th><th>k = 3</th><th>k = 5</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hard">
+  <div class="head">
+    <p class="eyebrow">05 &mdash; The residual</p>
+    <h2>Where no version helps, and why it was never going to</h2>
+    <p class="note">119 of the 310 multi-page questions are missed by top-k, v0, v1, v2 and v2_page alike. They are
+    not a random hard tail: they are the questions whose shape defeats set selection by construction.</p>
+  </div>
+  <div class="stack">
+    <div class="kpis" id="hard-kpis"></div>
+
+    <div class="stack-sm">
+      <h3>Set coverage only exists where the decomposer splits the question</h3>
+      <p class="note">Complete-evidence recall at five pages. With one need, every selector reduces to ranking by the
+      question and the five versions land on the same number; the whole spread of this project lives in the 38% of
+      multi-page questions that decompose into two or more needs. Below that, the budget runs out: a question needing
+      four of five pages leaves the selector no room for an error.</p>
+      <div class="scroller">
+        <table id="hard-recall"><thead><tr><th>Questions</th><th>n</th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="stack-sm">
+      <h3>What the missed questions look like</h3>
+      <p class="note">Share of each group's multi-page questions that every selector misses, worst first.</p>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <div class="seg" id="hard-seg" role="group" aria-label="Dimension"></div>
+      </div>
+      <div class="bars" id="hard-slices"></div>
+    </div>
+  </div>
+</section>
+
+<section id="ceiling">
+  <div class="head">
+    <p class="eyebrow">06 &mdash; The reader</p>
+    <h2>What Qwen2.5-VL-7B cannot do with perfect evidence</h2>
+    <p class="note">Handed exactly the labelled evidence pages and nothing else, the reader answers 32.9% of
+    multi-page and 59.8% of single-page questions. Every number on this page sits under that. The slices say what the
+    missing two thirds are: arithmetic across pages, not page finding.</p>
+  </div>
+  <div class="stack">
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <div class="seg" id="ceiling-seg" role="group" aria-label="Dimension"></div>
+    </div>
+    <div class="bars" id="ceiling-slices"></div>
+    <p class="legend"><span><i class="swatch" style="background:var(--accent);border-color:var(--accent)"></i> multi-page questions</span>
+    <span><i class="swatch" style="background:color-mix(in srgb, var(--accent) 32%, var(--surface))"></i> single-page questions</span></p>
+    <div class="callout" id="ceiling-callout"></div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="head">
+    <p class="eyebrow">07 &mdash; Case explorer</p>
+    <h2>Every question, every version's pages</h2>
+    <p class="note">The ruler shows the stretch of the document each selector reached. Pages far apart are separated
+    by a gap marker; pages drawn next to each other really are adjacent in the PDF, which is what makes the
+    continuation-page failures visible.</p>
+  </div>
+
+  <div class="filters" id="filters">
+    <div class="seg" role="group" aria-label="Question set">
+      <button type="button" data-set="multi" aria-pressed="true">multi-page</button>
+      <button type="button" data-set="control" aria-pressed="false">single-page</button>
+      <button type="button" data-set="all" aria-pressed="false">both</button>
+    </div>
+    <select class="ctl" id="f-tag" aria-label="Disagreement class"></select>
+    <select class="ctl" id="f-qtype" aria-label="Question type"></select>
+    <select class="ctl" id="f-doc" aria-label="Document type"></select>
+    <input class="ctl" id="f-text" type="search" placeholder="search question / qid" aria-label="Search">
+    <span class="count" id="case-count"></span>
+  </div>
+
+  <p class="legend" style="margin-bottom:14px">
+    <span><i class="swatch" style="background:var(--evid-wash);border-color:var(--evid)"></i> gold evidence page</span>
+    <span><i class="swatch" style="background:var(--hit);border-color:var(--hit)"></i> selected, is gold</span>
+    <span><i class="swatch" style="background:var(--miss-wash);border-color:var(--miss)"></i> gold, missed</span>
+    <span><i class="swatch" style="background:color-mix(in srgb, var(--ink) 16%, var(--raised))"></i> selected, not gold</span>
+  </p>
+
+  <div class="stack" id="case-list"><p class="loading">Loading cases&hellip;</p></div>
+  <div class="more"><button type="button" class="ctl" id="more-btn" hidden>Show 25 more</button></div>
+</section>
+
+<section id="caveats">
+  <div class="head">
+    <p class="eyebrow">08 &mdash; How to read this</p>
+    <h2>What these counts can and cannot support</h2>
+  </div>
+  <div class="stack">
+    <p class="note" style="max-width:72ch"><b>The selector differences are small and the comparisons are many.</b> A
+    trade of 16 questions won against 13 lost on 310 multi-page questions is a direction, not a result; the midterm
+    write-up reports the McNemar p-values and the Bonferroni threshold over the 60 headline tests. Read the mechanisms
+    in section 03 as hypotheses with worked examples attached, and the counts as how much of the test set each one
+    covers. The one comparison on this page that clears that threshold is not a selector comparison at all: it is the
+    cost of the fourth and fifth page (section 04, p = 0.0005).</p>
+    <p class="note" style="max-width:72ch"><b>The budget test is paired but it is one reader.</b> It measures
+    Qwen2.5-VL-7B at 1,024 visual tokens a page on this prompt; a reader less distracted by neighbouring pages would
+    shift the trade-off back towards recall. What it does establish is that on this pipeline, at this budget, the
+    reader's tolerance for extra pages is the binding constraint &mdash; which is Idea 1's question, not Idea 2's.</p>
+    <p class="note" style="max-width:72ch"><b>&ldquo;Complete&rdquo; is relative to the benchmark's labels.</b> A
+    selector that finds a page answering the question, but not the page the annotator marked, counts as incomplete
+    here &mdash; q3 is exactly that case, and its answer is right while every complete selector's is wrong. The
+    labelled set is also sometimes larger than what the question needs.</p>
+    <p class="note" style="max-width:72ch"><b>The reader sits under all of it.</b> Qwen2.5-VL-7B answers only 32.9% of
+    multi-page questions correctly from the gold pages alone. Of the wrong answers a selector gives while holding
+    every gold page, 85&ndash;90% are also wrong from the gold pages, so a retrieval win converts to an answer win
+    roughly one time in four.</p>
+  </div>
+</section>
+
+<footer>
+  <p class="note">Built from <span class="mono">idea23/out/dashboard/errors.json</span>
+  (<span class="mono">python error_export.py</span>, after <span class="mono">analyze.py</span> and
+  <span class="mono">export.py</span>). Selections at k = 5; reader Qwen2.5-VL-7B; VLM aggregation Qwen3-VL-8B.</p>
+</footer>
+
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const $ = (s, r) => (r || document).querySelector(s);
+  const el = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; };
+  const pct = (v) => (v == null ? "—" : v.toFixed(1) + "%");
+
+  const SELECTORS = ["topk", "coverage", "coverage_mod", "evidence", "evidence_pagevlm"];
+  const SHORT = { topk: "top-k", coverage: "v0 coverage", coverage_mod: "v1 + forms", evidence: "v2 facts",
+                  evidence_pagevlm: "v2_page facts", gold_method: "gold pages" };
+
+  const MODES = [
+    { id: "m1", kind: "win", title: "Buried evidence", count: "part of v2's 16 multi-page wins",
+      body: "A gold page whose relevant region is small next to everything else on it — one row of a 30-entry appendix table, a page footer, a caption — scores low under page-level MaxSim, which pools the whole page. Scoring the crop puts it back in the pool, and the VLM reading that crop states the fact outright.",
+      cases: [190, 227, 241, 78] },
+    { id: "m2", kind: "win", title: "Scattered enumeration", count: "the rest of them",
+      body: "When a list or a count is spread over pages far apart, one need covers all of them, so page coverage saturates on the first cluster and spends the rest of the budget nearby. One fact per item does not saturate: each item is a separate unit, and coverage buys a page for each. This only works when the VLM enumerates every occurrence instead of summarising one.",
+      cases: [45, 592, 267, 645] },
+    { id: "m3", kind: "lose", title: "The continuation page", count: "9 of v2's 13 multi-page losses",
+      body: "A table, a figure or a slide run continued on the next page. The VLM states one fact off the first page; the second page offers nothing new to the coverage objective, so the budget goes elsewhere. In 9 of 13 losses the dropped gold page is directly adjacent to a gold page that was kept — a shape page coverage never produces, because adjacent pages score alike.",
+      cases: [141, 462, 105, 662] },
+    { id: "m4", kind: "lose", title: "The VLM answers instead of locating", count: "composition collapses into one fact",
+      body: "Asked for evidence, an 8B VLM often returns the answer. When it resolves both needs on one page, coverage is satisfied by that page and never buys the second one — the exact composition Idea 2 exists to select for, undone one layer up. q214 has both age-group figures stated off page 10, so page 8 is dropped; q206 states the percentage from page 8 and never reaches the sample size on page 4.",
+      cases: [214, 206] },
+    { id: "m5", kind: "lose", title: "No fact at all", count: "25.2% of multi-page questions",
+      body: "The VLM returns nothing usable (18 replies did not parse) and v2 falls back to element coverage, which is weaker than page coverage at a small budget. These are the hard questions anyway: complete-evidence recall is 32–33% there under every selector against about 60% where facts exist, and they concentrate in financial reports (49% without a fact).",
+      cases: [462, 340] },
+    { id: "m6", kind: "flat", title: "The form gate never bites", count: "31 page sets move, 2 outcomes change",
+      body: "v1 discounts a page that holds none of the evidence forms a need expects. It is not inert — it moves the page set of 31 multi-page questions — but 25 of those swaps exchange one non-gold page for another. 79% of gold pages already hold an expected form, so the discount has almost nothing to separate, and the predicted forms include a labelled evidence source for only 72% of questions.",
+      cases: [173, 259, 865] },
+    { id: "m7", kind: "flat", title: "The reader eats the gains", count: "85–90% of complete-but-wrong answers",
+      body: "Retrieval wins mostly do not convert. Of v2's 16 recovered multi-page questions the reader answers 4 more correctly. Worse, a complete page set can be a noisier page set: in q592 v2 adds a non-gold page that also mentions the exhibit and the reader counts it, answering five pages where the gold pages give four. On the single-page set, 79% of the answer flips between top-k and v2 happen with no change in retrieval outcome at all.",
+      cases: [592, 103, 241] },
+  ];
+
+  let DATA = null, state = { group: "multi", vlm: "v2", bgroup: "multi", hardDim: "", ceilDim: "", set: "multi", tag: "", qtype: "", doc: "", text: "", shown: 25 };
+  const byId = new Map();
+
+  /* ---------- section 1 ---------- */
+  function drawSummary() {
+    const g = state.group;
+    const rows = DATA.summary.filter((r) => r.group === g);
+    const bestC = Math.max(...rows.filter((r) => r.method !== "gold").map((r) => r.complete));
+    const bestA = Math.max(...rows.filter((r) => r.method !== "gold").map((r) => r.acc));
+    const tb = $("#summary-table tbody");
+    tb.textContent = "";
+    rows.forEach((r) => {
+      const tr = el("tr");
+      tr.append(el("td", "name", r.label), el("td", "v", r.version));
+      const c = el("td", r.method === "gold" ? "dim" : r.complete === bestC ? "best" : "", r.method === "gold" ? "—" : pct(r.complete));
+      const a = el("td", r.method === "gold" ? "dim" : r.acc === bestA ? "best" : "", pct(r.acc));
+      tr.append(c, a);
+      tb.append(tr);
+    });
+
+    const pt = $("#pairs-table tbody");
+    pt.textContent = "";
+    DATA.pairs.filter((r) => r.group === g).forEach((r) => {
+      const tr = el("tr");
+      tr.append(el("td", "name", SHORT[r.a] + "  vs  " + SHORT[r.b]));
+      tr.append(el("td", r.differ > 100 ? "" : "dim", String(r.differ)));
+      const w = el("td"); const wl = el("span", "wl");
+      wl.append(el("span", "w", "+" + r.a_ret), el("span", "s", "/"), el("span", "l", "−" + r.b_ret));
+      w.append(wl); tr.append(w);
+      const f = el("td"); const fl = el("span", "wl");
+      fl.append(el("span", "w", "+" + r.a_acc), el("span", "s", "/"), el("span", "l", "−" + r.b_acc));
+      f.append(fl); tr.append(f);
+      const flips = r.a_acc + r.b_acc;
+      tr.append(el("td", flips && r.flips_same_outcome / flips > 0.6 ? "" : "dim",
+        flips ? r.flips_same_outcome + " of " + flips : "—"));
+      pt.append(tr);
+    });
+
+    const p = (a, b) => DATA.pairs.find((r) => r.group === g && r.a === a && r.b === b);
+    const v01 = p("coverage", "coverage_mod"), v02 = p("coverage", "evidence"), tc = p("topk", "coverage");
+    const n = DATA.summary.find((r) => r.group === g).n;
+    $("#group-note").textContent = g === "multi"
+      ? "answerable questions with 2 to 5 distinct evidence pages"
+      : "answerable questions with exactly one evidence page — the control a multi-page selector must not hurt";
+    $("#trades-callout").innerHTML =
+      "<b>Only two decisions in the pipeline move pages at scale.</b> Set coverage over needs (v0) changes the page set of " +
+      tc.differ + " of " + n + " questions against top-k; the modality gate (v1) changes " + v01.differ +
+      " more. Going to element scores and VLM facts (v2) changes <b>" + v02.differ + "</b> — two thirds of the set — " +
+      "and trades " + v02.b_ret + " questions won for " + v02.a_ret + " lost. " +
+      "Of the " + (v02.a_acc + v02.b_acc) + " answer flips between v0 and v2, " + v02.flips_same_outcome +
+      " happen on questions whose retrieval outcome did not change at all: the reader reacting to different distractor pages, not better evidence.";
+  }
+
+  /* ---------- section 2 ---------- */
+  function drawFunnel() {
+    const host = $("#funnel-chart");
+    host.textContent = "";
+    const rows = DATA.funnel.filter((r) => r.vlm === state.vlm);
+    const max = Math.max(...DATA.funnel.map((r) => r.gold));
+    const stages = [
+      ["gold evidence pages", "gold", "ghost", "the labelled target"],
+      ["…in the candidate crops", "in_candidates", "ghost", "retrieval put them in front of the VLM"],
+      ["…stated in a fact", "stated", "warn", "the VLM said something about the page"],
+      ["…selected for the reader", "selected", "", "facts first, element coverage fills the budget"],
+    ];
+    rows.forEach((r) => {
+      const title = el("div", "frow");
+      title.append(el("div", "flabel"), el("div", "fnote", r.group === "multi" ? "MULTI-PAGE · " + r.gold + " gold pages" : "SINGLE-PAGE · " + r.gold + " gold pages"));
+      host.append(title);
+      stages.forEach(([label, key, cls, note]) => {
+        const row = el("div", "frow");
+        row.append(el("div", "flabel", label));
+        const track = el("div", "fbar-track");
+        const bar = el("div", "fbar " + cls);
+        bar.style.width = Math.max(2, (100 * r[key]) / max) + "%";
+        bar.append(el("span", null, r[key] + "  ·  " + ((100 * r[key]) / r.gold).toFixed(0) + "%"));
+        track.append(bar, el("span", "fnote", note));
+        row.append(track);
+        host.append(row);
+      });
+      const drop = el("div", "frow");
+      drop.append(el("div", "flabel"), el("div", "fdrop",
+        "↓ " + (r.in_candidates - r.stated) + " pages were shown to the VLM and never mentioned (" +
+        (100 - (100 * r.stated) / r.in_candidates).toFixed(0) + "% of the pool)"));
+      host.append(drop);
+      host.append(el("div", "frow"));
+    });
+    const m = DATA.funnel.filter((r) => r.group === "multi");
+    const a = m.find((r) => r.vlm === "v2"), b = m.find((r) => r.vlm === "v2_page");
+    $("#funnel-note").innerHTML =
+      "The candidate pool is not the bottleneck: it holds " + ((100 * a.in_candidates) / a.gold).toFixed(0) +
+      "% of multi-page gold pages, and 11 of v2's 13 losses drop a page that was <b>already in the pool</b>. " +
+      "The VLM states a fact about only " + ((100 * a.stated) / a.in_candidates).toFixed(0) +
+      "% of the gold pages it sees as crops, " + ((100 * b.stated) / b.in_candidates).toFixed(0) +
+      "% when it reads the same candidates as whole pages — which is the whole of the v2_page gain. " +
+      "Selection ends above the fact line because element coverage fills the rest of the budget behind the facts.";
+  }
+
+
+  /* ---------- section 4: the budget ---------- */
+  function bar(valueLabel, pctWidth, alt) {
+    const line = el("div", "bline");
+    const fill = el("div", "bfill" + (alt ? " alt" : ""));
+    fill.style.width = Math.max(1.5, pctWidth) + "%";
+    line.append(fill, el("span", "bval", valueLabel));
+    return line;
+  }
+
+  function drawBudget() {
+    const d = DATA.distractor.filter((r) => r.slice === "all");
+    const c15 = d.find((r) => r.group === "control" && r.lo === 1 && r.hi === 5);
+    const c13 = d.find((r) => r.group === "control" && r.lo === 1 && r.hi === 3);
+    const c35 = d.find((r) => r.group === "control" && r.lo === 3 && r.hi === 5);
+    const m35 = d.find((r) => r.group === "multi" && r.lo === 3 && r.hi === 5);
+
+    const kpis = $("#distractor-kpis");
+    kpis.textContent = "";
+    const tile = (k, v, sub, alarm) => {
+      const n = el("div", "kpi" + (alarm ? " alarm" : ""));
+      n.append(el("div", "k", k), el("div", "v", v), el("div", "s", sub));
+      return n;
+    };
+    kpis.append(
+      tile("one page", c15.acc_lo.toFixed(1) + "%", "the gold page alone, " + c15.n + " questions"),
+      tile("five pages", c15.acc_hi.toFixed(1) + "%", "the same gold page plus four others", true),
+      tile("the swing", "−" + (c15.acc_lo - c15.acc_hi).toFixed(1) + " pts",
+        c15.lo_only + " answers lost, " + c15.hi_only + " gained", true),
+      tile("mcnemar p", c15.p < 0.001 ? c15.p.toExponential(1) : c15.p.toFixed(4),
+        "passes the project's Bonferroni threshold (0.0008)"));
+
+    $("#distractor-note").innerHTML =
+      "Most of the damage is done by the first two extra pages (one → three: " + c13.acc_lo.toFixed(1) + " → " +
+      c13.acc_hi.toFixed(1) + "%, " + c13.lo_only + "/" + c13.hi_only + ", p = " + c13.p.toFixed(4) +
+      "); three → five is flat (" + c35.acc_lo.toFixed(1) + " → " + c35.acc_hi.toFixed(1) + "%, " +
+      c35.lo_only + "/" + c35.hi_only + ", p = " + c35.p.toFixed(2) + "). The same direction holds on multi-page " +
+      "questions complete at both budgets (" + m35.acc_lo.toFixed(1) + " → " + m35.acc_hi.toFixed(1) + "%, " +
+      m35.lo_only + "/" + m35.hi_only + ", p = " + m35.p.toFixed(2) + "), where the comparison is weaker because " +
+      "only " + m35.n + " questions qualify. <b>No selector difference anywhere on this page reaches this effect " +
+      "size or this p-value</b> — at a fixed budget the versions are fighting over a point or two of recall " +
+      "while the budget itself is spending seven points of accuracy.";
+
+    const host = $("#distractor-slices");
+    host.textContent = "";
+    DATA.distractor.filter((r) => r.slice !== "all" && r.group === "control" && r.lo === 1 && r.hi === 5)
+      .sort((a, b) => (b.acc_lo - b.acc_hi) - (a.acc_lo - a.acc_hi))
+      .forEach((r) => {
+        const row = el("div", "brow");
+        row.append(el("div", "blabel", r.value + "  (n=" + r.n + ")"));
+        const track = el("div", "btrack");
+        track.append(bar(r.acc_lo.toFixed(0) + "%", r.acc_lo, false));
+        const l2 = bar(r.acc_hi.toFixed(0) + "%  ·  −" + (r.acc_lo - r.acc_hi).toFixed(1) + " pts, " +
+          r.lo_only + "/" + r.hi_only, r.acc_hi, true);
+        track.append(l2);
+        row.append(track);
+        host.append(row);
+      });
+
+    drawBudgetTable();
+  }
+
+  function drawBudgetTable() {
+    const g = state.bgroup;
+    const tb = $("#budget-table tbody");
+    tb.textContent = "";
+    const rows = DATA.budget.filter((r) => r.group === g);
+    const labels = [];
+    rows.forEach((r) => { if (!labels.includes(r.label)) labels.push(r.label); });
+    labels.forEach((label) => {
+      const tr = el("tr");
+      tr.append(el("td", "name", label));
+      [1, 3, 5].forEach((k) => {
+        const r = rows.find((x) => x.label === label && x.k === k) ||
+          (label === "gold pages only" ? rows.find((x) => x.label === label) : null);
+        if (!r) { tr.append(el("td", "dim", "—")); return; }
+        if (r.k === 0 && k !== 5) { tr.append(el("td", "dim", "")); return; }
+        const td = el("td");
+        td.append(el("span", r.k === 0 ? "dim" : "", r.k === 0 ? "—" : r.complete.toFixed(1)),
+          el("span", "dim", " / "), el("span", null, r.acc == null ? "—" : r.acc.toFixed(1)));
+        tr.append(td);
+      });
+      tb.append(tr);
+    });
+  }
+
+  /* ---------- section 5: the residual ---------- */
+  function drawHard() {
+    const h = DATA.hard, s = h.summary;
+    const kpis = $("#hard-kpis");
+    kpis.textContent = "";
+    const tile = (k, v, sub, alarm) => {
+      const n = el("div", "kpi" + (alarm ? " alarm" : ""));
+      n.append(el("div", "k", k), el("div", "v", v), el("div", "s", sub));
+      return n;
+    };
+    kpis.append(
+      tile("missed by everything", s.n_miss + " / " + s.n_multi,
+        (100 * s.n_miss / s.n_multi).toFixed(0) + "% of multi-page questions", true),
+      tile("best gold recall", s.mean_best_recall.toFixed(0) + "%",
+        "even the best of the five selectors; " + s.zero_overlap + " get no gold page at all"),
+      tile("gold page span", s.median_span + " pages",
+        "median distance first to last, against " + s.median_span_rest + " elsewhere"));
+
+    const rt = $("#hard-recall");
+    const head = rt.querySelector("thead tr");
+    head.textContent = "";
+    head.append(el("th", null, "Questions"), el("th", null, "n"));
+    SELECTORS.forEach((m) => head.append(el("th", null, SHORT[m])));
+    const tb = rt.querySelector("tbody");
+    tb.textContent = "";
+    const title = { n_needs: " need", n_gold: " gold page" };
+    h.recall.forEach((r, i) => {
+      const tr = el("tr");
+      const plural = Number(r.value) === 1 ? "" : "s";
+      tr.append(el("td", "name", r.value + title[r.slice] + plural), el("td", "dim", String(r.n)));
+      const best = Math.max(...SELECTORS.map((m) => r[m]));
+      SELECTORS.forEach((m) => tr.append(el("td", r[m] === best && best > 0 ? "best" : "", r[m].toFixed(1))));
+      if (i && h.recall[i - 1].slice !== r.slice) tr.style.borderTop = "2px solid var(--line)";
+      tb.append(tr);
+    });
+
+    const dims = [...new Set(h.profile.map((r) => r.slice))];
+    const seg = $("#hard-seg");
+    seg.textContent = "";
+    dims.forEach((d, i) => {
+      const b = el("button", null, d.replace("_", " "));
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(i === 0));
+      b.addEventListener("click", () => {
+        [...seg.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        state.hardDim = d;
+        drawHardSlices();
+      });
+      seg.append(b);
+    });
+    state.hardDim = dims[0];
+    drawHardSlices();
+  }
+
+  function drawHardSlices() {
+    const host = $("#hard-slices");
+    host.textContent = "";
+    DATA.hard.profile.filter((r) => r.slice === state.hardDim)
+      .sort((a, b) => b.share_missed - a.share_missed)
+      .forEach((r) => {
+        const row = el("div", "brow");
+        row.append(el("div", "blabel", r.value));
+        const track = el("div", "btrack");
+        const line = el("div", "bline");
+        const fill = el("div", "bfill");
+        fill.style.width = Math.max(1.5, r.share_missed) + "%";
+        fill.style.background = r.share_missed >= 50 ? "var(--miss)" : "var(--accent)";
+        line.append(fill, el("span", "bval", r.share_missed.toFixed(0) + "% missed  " +
+          "(" + r.miss + " of " + (r.miss + r.rest) + ")"));
+        track.append(line);
+        row.append(track);
+        host.append(row);
+      });
+  }
+
+  /* ---------- section 6: the reader ---------- */
+  function drawCeiling() {
+    const dims = [...new Set(DATA.ceiling.filter((r) => r.slice !== "all").map((r) => r.slice))];
+    const seg = $("#ceiling-seg");
+    seg.textContent = "";
+    dims.forEach((d, i) => {
+      const b = el("button", null, d.replace("_", " "));
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(i === 0));
+      b.addEventListener("click", () => {
+        [...seg.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        state.ceilDim = d;
+        drawCeilingSlices();
+      });
+      seg.append(b);
+    });
+    state.ceilDim = dims[0];
+    drawCeilingSlices();
+
+    const f = (g, sl, v) => DATA.ceiling.find((r) => r.group === g && r.slice === sl && r.value === v);
+    const fm = f("multi", "format", "Float"), fc = f("control", "format", "Float");
+    const sm = f("multi", "format", "Str"), fin = f("multi", "doc_type", "Financial report");
+    $("#ceiling-callout").innerHTML =
+      "<b>The gap is arithmetic, not reading.</b> A question whose answer is a float is answered from its gold pages " +
+      fm.acc.toFixed(0) + "% of the time when the evidence spans several pages, against " + fc.acc.toFixed(0) +
+      "% when it is on one — the reader can read the numbers, and cannot combine them across pages. String " +
+      "answers, which need no computation, hold up at " + sm.acc.toFixed(0) + "% on the same multi-page set. " +
+      "Financial reports are the extreme case at " + fin.acc.toFixed(0) + "%: dense numeric tables, computed answers, " +
+      "and the same documents where retrieval is worst. Until the reader improves, a selector win converts to an " +
+      "answer about one time in four.";
+  }
+
+  function drawCeilingSlices() {
+    const host = $("#ceiling-slices");
+    host.textContent = "";
+    const rows = DATA.ceiling.filter((r) => r.slice === state.ceilDim);
+    const values = [...new Set(rows.map((r) => r.value))];
+    values.map((v) => ({ v, m: rows.find((r) => r.group === "multi" && r.value === v),
+                         c: rows.find((r) => r.group === "control" && r.value === v) }))
+      .sort((a, b) => (a.m ? a.m.acc : 999) - (b.m ? b.m.acc : 999))
+      .forEach(({ v, m, c }) => {
+        const row = el("div", "brow");
+        row.append(el("div", "blabel", v));
+        const track = el("div", "btrack");
+        if (m) track.append(bar(m.acc.toFixed(0) + "%  " + "· multi, n=" + m.n, m.acc, false));
+        if (c) track.append(bar(c.acc.toFixed(0) + "%  " + "· single, n=" + c.n, c.acc, true));
+        row.append(track);
+        host.append(row);
+      });
+  }
+
+  /* ---------- section 3 ---------- */
+  function drawModes() {
+    const host = $("#mode-cards");
+    host.textContent = "";
+    MODES.forEach((m) => {
+      const card = el("div", "mode " + m.kind);
+      const top = el("div", "mode-top");
+      top.append(el("h3", null, m.title), el("span", "mode-count", m.count));
+      const p = el("p"); p.textContent = m.body;
+      const anchors = el("div", "anchors");
+      m.cases.forEach((q) => {
+        const b = el("button", "caselink", "q" + q);
+        b.type = "button";
+        b.addEventListener("click", () => openCase(q));
+        anchors.append(b);
+      });
+      card.append(top, p, anchors);
+      host.append(card);
+    });
+  }
+
+  /* ---------- section 4 ---------- */
+  const TAGS = [
+    ["", "all questions"],
+    ["v2_gain", "v2 wins the evidence, v0 misses"],
+    ["v2_loss", "v0 has the evidence, v2 drops it"],
+    ["by_vlm_facts", "…changed by the VLM's facts"],
+    ["by_granularity", "…changed by element scores alone"],
+    ["v1_moves_pages", "v1's form gate moves pages"],
+    ["v1_changes_outcome", "v1's form gate changes the outcome"],
+    ["page_vs_crop", "whole pages vs crops disagree"],
+    ["v0_gain", "coverage wins over top-k"],
+    ["all_miss", "every selector misses evidence"],
+    ["read_fails", "evidence complete, answer wrong"],
+    ["gold_fails", "reader fails on the gold pages too"],
+  ];
+
+  function columns(c, methods) {
+    const pts = new Set(c.gold);
+    methods.forEach((m) => c[m].pages.forEach((p) => pts.add(p)));
+    const sorted = [...pts].sort((a, b) => a - b);
+    const cols = [];
+    let prev = null;
+    sorted.forEach((p) => {
+      if (prev !== null && p - prev > 1) {
+        if (p - prev === 2) cols.push({ page: prev + 1 });
+        else cols.push({ gap: p - prev - 1 });
+      }
+      cols.push({ page: p });
+      prev = p;
+    });
+    return cols;
+  }
+
+  function ruler(c) {
+    const methods = SELECTORS.filter((m) => c[m] && c[m].pages.length);
+    const cols = columns(c, methods);
+    const gold = new Set(c.gold);
+    const box = el("div", "ruler");
+    const grid = el("div", "rgrid");
+
+    const head = el("div", "rrow rhead");
+    head.append(el("div", "rlabel", "page"));
+    cols.forEach((col) => {
+      if (col.gap) head.append(el("div", "cell gap", "⋯"));
+      else head.append(el("div", "cell" + (gold.has(col.page) ? " g" : ""), String(col.page)));
+    });
+    grid.append(head);
+
+    const goldRow = el("div", "rrow gold");
+    goldRow.append(el("div", "rlabel", "gold evidence"));
+    cols.forEach((col) => {
+      if (col.gap) goldRow.append(el("div", "cell gap", ""));
+      else goldRow.append(el("div", "cell" + (gold.has(col.page) ? " ev" : ""), gold.has(col.page) ? "●" : ""));
+    });
+    grid.append(goldRow);
+
+    methods.forEach((m) => {
+      const picked = new Set(c[m].pages);
+      const row = el("div", "rrow");
+      row.append(el("div", "rlabel", SHORT[m]));
+      cols.forEach((col) => {
+        if (col.gap) { row.append(el("div", "cell gap", "")); return; }
+        const p = col.page, isG = gold.has(p), isP = picked.has(p);
+        const cls = isG && isP ? "cell hit" : isG && !isP ? "cell miss" : isP ? "cell pick" : "cell";
+        row.append(el("div", cls, isG && isP ? "✓" : isG ? "✕" : isP ? "■" : ""));
+      });
+      grid.append(row);
+    });
+    box.append(grid);
+    return box;
+  }
+
+  function caseNode(c) {
+    const node = el("div", "case");
+    node.id = "q" + c.qid;
+
+    const head = el("div", "case-head");
+    head.append(el("span", "qid", "q" + c.qid));
+    const tags = el("div", "tags");
+    const show = ["v2_gain", "v2_loss", "by_vlm_facts", "by_granularity", "v1_changes_outcome", "page_vs_crop", "all_miss", "read_fails"];
+    c.tags.filter((t) => show.includes(t)).forEach((t) => {
+      const cls = t === "v2_gain" ? "tag win" : t === "v2_loss" || t === "all_miss" ? "tag lose" : "tag";
+      tags.append(el("span", cls, t.replace(/_/g, " ")));
+    });
+    head.append(tags);
+    node.append(head);
+
+    node.append(el("p", "qtext", c.question));
+
+    const meta = el("div", "meta");
+    [c.set === "multi" ? c.stratum : "single page", c.qtype, c.combo, c.doc_type,
+     "gold " + c.gold.join(", "), c.doc_id].forEach((t) => meta.append(el("span", null, t)));
+    node.append(meta);
+
+    if (c.needs.length) {
+      const n = el("p", "needs");
+      n.append(el("em", null, "needs"));
+      n.append(document.createTextNode(c.needs.join("  ·  ")));
+      node.append(n);
+    }
+
+    node.append(ruler(c));
+
+    const cols2 = el("div", "cols");
+    const ans = el("div", "panel");
+    ans.append(el("h4", null, "reader answers"));
+    const grid = el("div", "ans");
+    grid.append(el("span", "m", "expected"), el("span", "p", c.answer));
+    [...SELECTORS, "gold_method"].forEach((m) => {
+      const r = c[m];
+      if (!r || r.pred === "") return;
+      grid.append(el("span", "m", SHORT[m]), el("span", "p " + (r.correct || ""), r.pred));
+    });
+    ans.append(grid);
+    cols2.append(ans);
+
+    if (c.facts.length) {
+      const f = el("div", "panel");
+      f.append(el("h4", null, "facts the VLM read off the crops"));
+      const list = el("div", "factlist");
+      c.facts.slice(0, 7).forEach((x) => {
+        const d = el("div");
+        d.append(el("span", "fp", "p" + x.pages.join("+")), el("span", null, x.text));
+        list.append(d);
+      });
+      if (c.facts.length > 7) list.append(el("div", "fp", "+" + (c.facts.length - 7) + " more"));
+      f.append(list);
+      cols2.append(f);
+    }
+    node.append(cols2);
+
+    if (c.diag && c.tags.includes("v2_loss")) {
+      const d = c.diag;
+      const why = d.no_fact ? "the VLM returned no usable fact, so v2 fell back to element coverage"
+        : d.stated_by_vlm.length ? "the VLM did state a fact on this page, but coverage preferred other pages"
+        : "the VLM was shown this page's crops and stated no fact about it";
+      const box = el("div", "diagbox");
+      box.innerHTML = "<b>Missed page " + d.missed.join(", ") + ".</b> " +
+        (d.in_candidates ? "It was in the candidate pool — " : "It never entered the candidate pool — ") + why +
+        (d.adjacent_to_kept ? ". It is directly adjacent to a gold page that was kept: a continuation page." : ".");
+      node.append(box);
+    }
+    return node;
+  }
+
+  function filtered() {
+    return DATA.cases.filter((c) => {
+      if (state.set !== "all" && c.set !== state.set) return false;
+      if (state.tag && !c.tags.includes(state.tag)) return false;
+      if (state.qtype && c.qtype !== state.qtype) return false;
+      if (state.doc && c.doc_type !== state.doc) return false;
+      if (state.text) {
+        const t = state.text.toLowerCase();
+        if (!(("q" + c.qid).includes(t) || c.question.toLowerCase().includes(t) || c.doc_id.toLowerCase().includes(t))) return false;
+      }
+      return true;
+    });
+  }
+
+  function drawCases() {
+    const list = filtered();
+    const host = $("#case-list");
+    host.textContent = "";
+    byId.clear();
+    list.slice(0, state.shown).forEach((c) => { const n = caseNode(c); byId.set(c.qid, n); host.append(n); });
+    if (!list.length) host.append(el("p", "loading", "No question matches these filters."));
+    $("#case-count").textContent = Math.min(state.shown, list.length) + " of " + list.length + " questions";
+    const btn = $("#more-btn");
+    btn.hidden = list.length <= state.shown;
+    btn.textContent = "Show " + Math.min(25, list.length - state.shown) + " more";
+  }
+
+  function openCase(qid) {
+    const c = DATA.cases.find((x) => x.qid === qid);
+    if (!c) return;
+    state.set = c.set; state.tag = ""; state.qtype = ""; state.doc = ""; state.text = "q" + qid; state.shown = 25;
+    $("#f-tag").value = ""; $("#f-qtype").value = ""; $("#f-doc").value = ""; $("#f-text").value = "q" + qid;
+    document.querySelectorAll('#filters [data-set]').forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.set === c.set)));
+    drawCases();
+    const node = byId.get(qid);
+    if (node) {
+      node.classList.add("flash");
+      node.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(() => node.classList.remove("flash"), 2400);
+    }
+  }
+
+  function fillSelects() {
+    const tag = $("#f-tag");
+    TAGS.forEach(([v, label]) => { const o = el("option", null, label); o.value = v; tag.append(o); });
+    const qt = $("#f-qtype"), dc = $("#f-doc");
+    const o0 = el("option", null, "all question types"); o0.value = ""; qt.append(o0);
+    [...new Set(DATA.cases.map((c) => c.qtype))].sort().forEach((v) => { const o = el("option", null, v); o.value = v; qt.append(o); });
+    const o1 = el("option", null, "all document types"); o1.value = ""; dc.append(o1);
+    [...new Set(DATA.cases.map((c) => c.doc_type))].sort().forEach((v) => { const o = el("option", null, v); o.value = v; dc.append(o); });
+  }
+
+  function wire() {
+    $("#group-seg").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.group = b.dataset.group;
+      [...e.currentTarget.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      drawSummary();
+    });
+    $("#funnel-seg").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.vlm = b.dataset.vlm;
+      [...e.currentTarget.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      drawFunnel();
+    });
+    $("#filters").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-set]"); if (!b) return;
+      state.set = b.dataset.set; state.shown = 25;
+      document.querySelectorAll('#filters [data-set]').forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      drawCases();
+    });
+    ["f-tag", "f-qtype", "f-doc"].forEach((id) => $("#" + id).addEventListener("change", (e) => {
+      state[{ "f-tag": "tag", "f-qtype": "qtype", "f-doc": "doc" }[id]] = e.target.value;
+      state.shown = 25; drawCases();
+    }));
+    let t = null;
+    $("#f-text").addEventListener("input", (e) => {
+      clearTimeout(t);
+      t = setTimeout(() => { state.text = e.target.value.trim(); state.shown = 25; drawCases(); }, 160);
+    });
+    $("#more-btn").addEventListener("click", () => { state.shown += 25; drawCases(); });
+    $("#budget-seg").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.bgroup = b.dataset.bgroup;
+      [...e.currentTarget.children].forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      drawBudgetTable();
+    });
+  }
+
+  function chips() {
+    const host = $("#vchips");
+    DATA.meta.methods.forEach((m) => {
+      const c = el("span", "vchip");
+      c.append(el("b", null, m.version), document.createTextNode("  " + m.rule));
+      host.append(c);
+    });
+  }
+
+  fetch("errors.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => {
+      DATA = d;
+      chips(); drawSummary(); drawFunnel(); drawModes(); drawBudget(); drawHard(); drawCeiling();
+      fillSelects(); wire(); drawCases();
+      if (location.hash.startsWith("#q")) {
+        const q = parseInt(location.hash.slice(2), 10);
+        if (!Number.isNaN(q)) openCase(q);
+      }
+    })
+    .catch((e) => {
+      $("#case-list").textContent = "";
+      $("#case-list").append(el("p", "loading",
+        "Could not load errors.json (" + e.message + "). Serve this folder over HTTP: python -m http.server from idea23/out/dashboard."));
+    });
+})();
+</script>

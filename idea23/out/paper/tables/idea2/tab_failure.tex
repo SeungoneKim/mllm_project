@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+  & & \multicolumn{3}{c}{Wrong, right with gold pages} & \\
+  \cmidrule(lr){3-5}
+  Selector & Answered right & had the evidence & missed it & total & Wrong even with gold pages \\
+  \midrule
+  Top-$k$ & 75 & 11 & 25 & 36 & 199 \\
+  v0 & 76 & 11 & 23 & 34 & 200 \\
+  v1 & 75 & 11 & 24 & 35 & 200 \\
+  v2 & 83 & 16 & 17 & 33 & 194 \\
+  v2$_\text{page}$ & 85 & 16 & 16 & 32 & 193 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Where the wrong answers come from, on the 310 multi-page questions at $k=5$. Every question falls in exactly one band, and the line between them is what the \emph{same} reader does when it is handed the labelled evidence pages instead of the selected ones. Only the middle band is reachable: it is split by whether the selector already had every evidence page, so that the extra pages are what broke the answer, or missed one. The last band is four to six times larger and no selector moves it.}
+\label{tab:idea2_failure}
+\end{table}

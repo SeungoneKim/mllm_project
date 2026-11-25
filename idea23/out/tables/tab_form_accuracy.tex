@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+  Form & Labelled & Predicted & P & R & F1 & Gold page \\
+  \midrule
+  Text & 115 & 97 & 56.7 & 47.8 & 51.9 & 63.4 \\
+  Layout & 48 & 26 & 38.5 & 20.8 & 27.0 & 38.8 \\
+  Table & 106 & 160 & 51.9 & 78.3 & 62.4 & 80.5 \\
+  Chart & 66 & 80 & 47.5 & 57.6 & 52.1 & 73.8 \\
+  Figure & 101 & 63 & 87.3 & 54.5 & 67.1 & 57.7 \\
+  \midrule
+  \textit{micro} & -- & -- & 56.6 & 55.3 & 55.9 & 66.1 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{The expected-evidence-form predictor, per form, on the multi-page questions. P/R/F1 are against the benchmark's question-level evidence-source labels, which the predictor never sees. \emph{Gold page} is the share of gold pages whose actual form (from the reader's page tagging) the prediction contains.}
+\label{tab:idea2_form_accuracy}
+\end{table}

@@ -1,0 +1,617 @@
+{"qid": 10, "pages": [3, 16, 19, 21, 22], "pred": "No leans who are male", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 14, "pages": [1, 2, 8, 12, 14], "pred": "21%", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 14, "pages": [1, 8, 11, 12, 14], "pred": "21%", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 15, "pages": [2, 3, 5, 9, 10], "pred": "0 - 375 miles", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 17, "pages": [2, 7, 8, 12, 14], "pred": "With family and friends", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 17, "pages": [2, 7, 12, 14, 15], "pred": "With family and friends", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 18, "pages": [2, 3, 4, 11, 13], "pred": "Asia", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 20, "pages": [13, 15, 17, 18, 19], "pred": "The Centres of Indian Space Programme", "input_tokens": 5038, "image_tokens": 4940}
+{"qid": 21, "pages": [6, 7, 8, 9, 19], "pred": "2015-2016", "input_tokens": 5032, "image_tokens": 4940}
+{"qid": 22, "pages": [2, 4, 6, 12, 15], "pred": "['Agricultural Crops Inventory', 'Agricultural Drought', 'Forest Fire', 'Landslides and Earthquakes monitoring', 'Groundwater Prospects Mapping', 'Inventory', 'Monitoring of Glacial Lakes/Water Bodies', 'Sericulture Development', 'Satellite Aided Search and Rescue']", "input_tokens": 5048, "image_tokens": 4940}
+{"qid": 22, "pages": [2, 6, 12, 15, 18], "pred": "['Agricultural Crops Inventory', 'Agricultural Drought', 'Forest Fire', 'Landslides and Earthquakes monitoring', 'Groundwater Prospects Mapping', 'Inventory', 'Monitoring of Glacial Lakes/Water Bodies', 'Sericulture Development', 'Satellite Aided Search and Rescue']", "input_tokens": 5049, "image_tokens": 4940}
+{"qid": 27, "pages": [4, 5, 6, 7, 11], "pred": "Basic flat & layered maps", "input_tokens": 4954, "image_tokens": 4860}
+{"qid": 28, "pages": [4, 25, 26, 27, 33], "pred": "https://github.com/ookgezellig/WikidataMapMakingWorkshop/blob/master/OutlineAndNotes.md", "input_tokens": 4970, "image_tokens": 4860}
+{"qid": 28, "pages": [19, 25, 26, 27, 33], "pred": "https://w.wiki/6dx", "input_tokens": 4971, "image_tokens": 4860}
+{"qid": 28, "pages": [23, 26, 33, 41, 92], "pred": "https://w.wiki/6eq", "input_tokens": 4971, "image_tokens": 4860}
+{"qid": 30, "pages": [8, 63, 81, 82, 84], "pred": "#6A5ACD", "input_tokens": 4972, "image_tokens": 4860}
+{"qid": 31, "pages": [3, 8, 102, 107, 108], "pred": "WikidataMapMakingWorkshop.ipynb", "input_tokens": 4967, "image_tokens": 4860}
+{"qid": 32, "pages": [1, 10, 11, 48, 89], "pred": "3", "input_tokens": 4960, "image_tokens": 4860}
+{"qid": 34, "pages": [5, 11, 18, 31, 35], "pred": "US IPO index value", "input_tokens": 4968, "image_tokens": 4860}
+{"qid": 41, "pages": [6, 18, 26, 27, 28], "pred": "300", "input_tokens": 4988, "image_tokens": 4860}
+{"qid": 42, "pages": [11, 12, 13, 37, 46], "pred": "['Standard Reports', 'Ad-Hoc Reports', 'Query Drilldown (OLAP)', 'Alerts']", "input_tokens": 4978, "image_tokens": 4860}
+{"qid": 42, "pages": [11, 12, 14, 36, 46], "pred": "['Standard Reports', 'Ad-Hoc Reports', 'Query Drilldown (OLAP)', 'Alerts']", "input_tokens": 4978, "image_tokens": 4860}
+{"qid": 46, "pages": [9, 11, 25, 49, 50], "pred": "Girls Crash into Lake following Bad GPS directions", "input_tokens": 4964, "image_tokens": 4860}
+{"qid": 46, "pages": [11, 25, 41, 49, 50], "pred": "Girls Crash into Lake following Bad GPS directions", "input_tokens": 4965, "image_tokens": 4860}
+{"qid": 54, "pages": [10, 11, 31, 32, 33], "pred": "['Apple App Store', '1.3']", "input_tokens": 5172, "image_tokens": 5040}
+{"qid": 55, "pages": [29, 30, 31, 32, 33], "pred": "UC Browser Tiếng Việt", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 63, "pages": [6, 8, 22, 23, 24], "pred": "red", "input_tokens": 5048, "image_tokens": 4940}
+{"qid": 69, "pages": [6, 7, 8, 18, 22], "pred": "['16', '17']", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 69, "pages": [6, 7, 9, 18, 22], "pred": "['16', '17']", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 72, "pages": [2, 3, 4, 5, 16], "pred": "['1', '2']", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 76, "pages": [1, 2, 5, 8, 17], "pred": "Pre-training", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 77, "pages": [2, 3, 4, 14, 16], "pred": "3", "input_tokens": 5137, "image_tokens": 5040}
+{"qid": 78, "pages": [1, 6, 7, 8, 10], "pred": "CoG", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 80, "pages": [1, 6, 12, 13, 14], "pred": "['HellaSwag', 'CoT Reasoning']", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 81, "pages": [2, 3, 5, 6, 10], "pred": "['Iterative Retrieval']", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 82, "pages": [2, 5, 7, 9, 10], "pred": "SLMs", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 82, "pages": [5, 7, 9, 10, 16], "pred": "SLM", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 84, "pages": [6, 12, 18, 23, 25], "pred": "Yellow", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 84, "pages": [6, 18, 19, 23, 25], "pred": "Yellow", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 85, "pages": [11, 13, 15, 16, 34], "pred": "['gray', 'red']", "input_tokens": 5062, "image_tokens": 4940}
+{"qid": 87, "pages": [12, 13, 18, 19, 21], "pred": "6", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 90, "pages": [9, 26, 28, 29, 30], "pred": "Usage scenarios", "input_tokens": 5055, "image_tokens": 4940}
+{"qid": 90, "pages": [26, 27, 28, 29, 30], "pred": "AF-C (continuous)", "input_tokens": 5056, "image_tokens": 4940}
+{"qid": 94, "pages": [12, 13, 14, 15, 16], "pred": "7", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 95, "pages": [6, 7, 8, 12, 14], "pred": "2.5-3 cm", "input_tokens": 5081, "image_tokens": 4940}
+{"qid": 95, "pages": [6, 7, 14, 17, 18], "pred": "2.5-3 cm", "input_tokens": 5082, "image_tokens": 4940}
+{"qid": 97, "pages": [2, 3, 9, 10, 11], "pred": "Wake up the voice assistant.", "input_tokens": 5038, "image_tokens": 4940}
+{"qid": 97, "pages": [3, 9, 10, 11, 14], "pred": "Wake up the voice assistant", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 100, "pages": [2, 3, 5, 21, 22], "pred": "Global Exposure", "input_tokens": 5057, "image_tokens": 4940}
+{"qid": 100, "pages": [2, 3, 6, 21, 22], "pred": "Global Exposure", "input_tokens": 5057, "image_tokens": 4940}
+{"qid": 101, "pages": [3, 9, 12, 18, 22], "pred": "Sport Science & Management", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 101, "pages": [3, 9, 14, 18, 22], "pred": "Medicine", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 106, "pages": [9, 10, 21, 23, 25], "pred": "4", "input_tokens": 4913, "image_tokens": 4810}
+{"qid": 106, "pages": [9, 10, 23, 25, 29], "pred": "6", "input_tokens": 4913, "image_tokens": 4810}
+{"qid": 111, "pages": [5, 9, 16, 25, 27], "pred": "200", "input_tokens": 5184, "image_tokens": 5040}
+{"qid": 116, "pages": [5, 15, 17, 21, 22], "pred": "4", "input_tokens": 5169, "image_tokens": 5040}
+{"qid": 118, "pages": [4, 13, 14, 15, 17], "pred": "29", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 120, "pages": [4, 5, 10, 15, 17], "pred": "26", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 122, "pages": [4, 12, 14, 17, 18], "pred": "['Democrats and Republicans are about as likely to name Germany as a top foreign policy partner, but Republicans are keener on Israel', 'Supporters of different parties take alternate stances on U.S.-German cooperation']", "input_tokens": 5172, "image_tokens": 5040}
+{"qid": 127, "pages": [2, 3, 7, 8, 14], "pred": "Diagram of Breccia Gashes with top denuded off but bottom shown in cliff", "input_tokens": 5097, "image_tokens": 5000}
+{"qid": 127, "pages": [3, 5, 7, 8, 17], "pred": "Diagram of Breccia Gashes with top denuded off but bottom shown in cliff", "input_tokens": 5097, "image_tokens": 5000}
+{"qid": 129, "pages": [1, 2, 3, 10, 14], "pred": "1", "input_tokens": 5105, "image_tokens": 5000}
+{"qid": 130, "pages": [1, 7, 8, 11, 15], "pred": "1884 Apr. 7, 7 19 p.m.", "input_tokens": 5135, "image_tokens": 5000}
+{"qid": 130, "pages": [7, 8, 10, 11, 15], "pred": "1884 Apr. 7, 7 19 p.m.", "input_tokens": 5136, "image_tokens": 5000}
+{"qid": 134, "pages": [1, 3, 6, 8, 13], "pred": "['Is the service safe?', 'Is the service effective?', 'Is the service caring?', 'Is the service responsive?', 'Is the service well-led?']", "input_tokens": 5048, "image_tokens": 4940}
+{"qid": 134, "pages": [3, 6, 8, 13, 14], "pred": "['Is the service safe?', 'Is the service effective?', 'Is the service caring?', 'Is the service responsive?', 'Is the service well-led?']", "input_tokens": 5049, "image_tokens": 4940}
+{"qid": 135, "pages": [1, 2, 5, 13, 16], "pred": "['Page 1', 'Page 5', 'Page 13']", "input_tokens": 5070, "image_tokens": 4940}
+{"qid": 135, "pages": [1, 2, 9, 13, 16], "pred": "['Page 1']", "input_tokens": 5070, "image_tokens": 4940}
+{"qid": 137, "pages": [3, 14, 15, 16, 19], "pred": "Allison Crimmins", "input_tokens": 5134, "image_tokens": 5040}
+{"qid": 139, "pages": [5, 7, 8, 9, 11], "pred": "9", "input_tokens": 5132, "image_tokens": 5040}
+{"qid": 140, "pages": [7, 8, 9, 11, 13], "pred": "['Vector-Borne Diseases', 'Climate Impacts on Water-Related Illness', 'Food Safety, Nutrition, and Distribution', 'Mental Health and Well-Being']", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 141, "pages": [5, 8, 11, 14, 17], "pred": "2", "input_tokens": 5138, "image_tokens": 5040}
+{"qid": 146, "pages": [1, 2, 6, 9, 15], "pred": "2014-10-06", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 146, "pages": [1, 4, 6, 9, 15], "pred": "2014-10-06", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 147, "pages": [1, 5, 6, 10, 14], "pred": "3", "input_tokens": 5042, "image_tokens": 4940}
+{"qid": 147, "pages": [1, 6, 10, 16, 20], "pred": "7", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 148, "pages": [1, 5, 6, 11, 13], "pred": "89706", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 151, "pages": [9, 12, 17, 27, 32], "pred": "48", "input_tokens": 4978, "image_tokens": 4860}
+{"qid": 152, "pages": [3, 8, 12, 24, 27], "pred": "0", "input_tokens": 4955, "image_tokens": 4860}
+{"qid": 153, "pages": [3, 8, 12, 24, 29], "pred": "I don't know.", "input_tokens": 4957, "image_tokens": 4860}
+{"qid": 157, "pages": [3, 8, 11, 16, 25], "pred": "2", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 159, "pages": [1, 4, 6, 21, 27], "pred": "['Times New Roman', 'Arial', 'Comic Sans']", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 160, "pages": [1, 2, 25, 26, 27], "pred": "4", "input_tokens": 5137, "image_tokens": 5040}
+{"qid": 163, "pages": [3, 4, 9, 10, 11], "pred": "102", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 163, "pages": [4, 9, 10, 11, 12], "pred": "102", "input_tokens": 5040, "image_tokens": 4940}
+{"qid": 164, "pages": [4, 9, 10, 11, 12], "pred": "Yellow", "input_tokens": 5044, "image_tokens": 4940}
+{"qid": 169, "pages": [1, 3, 9, 13, 31], "pred": "['News', 'Newspaper', 'Television', 'Radio']", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 169, "pages": [1, 3, 9, 25, 31], "pred": "['newspaper', 'television', 'radio']", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 171, "pages": [6, 10, 11, 15, 17], "pred": "30", "input_tokens": 4975, "image_tokens": 4860}
+{"qid": 174, "pages": [5, 10, 11, 37, 38], "pred": "Bahrain", "input_tokens": 4964, "image_tokens": 4860}
+{"qid": 177, "pages": [5, 6, 8, 43, 44], "pred": "0", "input_tokens": 4967, "image_tokens": 4860}
+{"qid": 177, "pages": [6, 8, 32, 43, 44], "pred": "0", "input_tokens": 4968, "image_tokens": 4860}
+{"qid": 181, "pages": [37, 38, 42, 44, 62], "pred": "2", "input_tokens": 5145, "image_tokens": 5040}
+{"qid": 183, "pages": [1, 2, 5, 14, 16], "pred": "10.7", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 192, "pages": [7, 8, 9, 18, 19], "pred": "2.4", "input_tokens": 5055, "image_tokens": 4940}
+{"qid": 193, "pages": [11, 12, 14, 27, 33], "pred": "Go to the medical department you registered at", "input_tokens": 5109, "image_tokens": 4995}
+{"qid": 194, "pages": [16, 19, 23, 24, 36], "pred": "0", "input_tokens": 5105, "image_tokens": 4995}
+{"qid": 194, "pages": [18, 19, 23, 24, 36], "pred": "0", "input_tokens": 5105, "image_tokens": 4995}
+{"qid": 196, "pages": [16, 17, 18, 19, 34], "pred": "B", "input_tokens": 5122, "image_tokens": 4995}
+{"qid": 196, "pages": [16, 17, 19, 21, 34], "pred": "B", "input_tokens": 5122, "image_tokens": 4995}
+{"qid": 196, "pages": [16, 17, 19, 34, 35], "pred": "B", "input_tokens": 5122, "image_tokens": 4995}
+{"qid": 199, "pages": [5, 6, 45, 47, 49], "pred": "['Page 45', 'Page 47', 'Page 49']", "input_tokens": 3265, "image_tokens": 3125}
+{"qid": 200, "pages": [25, 32, 33, 34, 72], "pred": "1", "input_tokens": 3233, "image_tokens": 3125}
+{"qid": 201, "pages": [5, 10, 26, 30, 31], "pred": "['USB (Universal Serial Bus) 2.0 port', 'Micro-DVI (video out) port']", "input_tokens": 3244, "image_tokens": 3125}
+{"qid": 203, "pages": [25, 36, 43, 54, 55], "pred": "(52) 5550 2212", "input_tokens": 3244, "image_tokens": 3125}
+{"qid": 203, "pages": [36, 41, 43, 54, 55], "pred": "(52) 5550 2277", "input_tokens": 3244, "image_tokens": 3125}
+{"qid": 204, "pages": [2, 10, 12, 26, 27], "pred": "Ambient light sensor", "input_tokens": 3231, "image_tokens": 3125}
+{"qid": 206, "pages": [3, 8, 9, 11, 12], "pred": "36", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 212, "pages": [4, 8, 11, 12, 14], "pred": "48", "input_tokens": 5188, "image_tokens": 5040}
+{"qid": 223, "pages": [2, 5, 7, 8, 9], "pred": "['90%', '42%', '28%']", "input_tokens": 5208, "image_tokens": 5040}
+{"qid": 225, "pages": [2, 3, 4, 8, 16], "pred": "19", "input_tokens": 5171, "image_tokens": 5040}
+{"qid": 227, "pages": [5, 8, 10, 18, 20], "pred": "24", "input_tokens": 5174, "image_tokens": 5040}
+{"qid": 235, "pages": [2, 4, 12, 13, 15], "pred": "2", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 238, "pages": [1, 2, 3, 6, 7], "pred": "combshj@unk.edu", "input_tokens": 5138, "image_tokens": 5040}
+{"qid": 238, "pages": [1, 3, 5, 6, 7], "pred": "combshj@unk.edu", "input_tokens": 5138, "image_tokens": 5040}
+{"qid": 239, "pages": [1, 9, 10, 11, 12], "pred": "538", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 240, "pages": [9, 12, 15, 17, 18], "pred": "430", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 242, "pages": [3, 5, 8, 9, 12], "pred": "18.4%", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 242, "pages": [3, 5, 8, 12, 13], "pred": "18.4", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 243, "pages": [3, 8, 9, 12, 14], "pred": "5980000", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 243, "pages": [5, 8, 9, 13, 14], "pred": "5980000", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 251, "pages": [3, 4, 12, 18, 30], "pred": "248", "input_tokens": 5022, "image_tokens": 4860}
+{"qid": 253, "pages": [3, 9, 10, 12, 18], "pred": "25%", "input_tokens": 4978, "image_tokens": 4860}
+{"qid": 255, "pages": [3, 4, 32, 34, 36], "pred": "Christians", "input_tokens": 4971, "image_tokens": 4860}
+{"qid": 260, "pages": [18, 31, 32, 34, 37], "pred": "5", "input_tokens": 4974, "image_tokens": 4860}
+{"qid": 262, "pages": [3, 4, 9, 11, 31], "pred": "BlackBerry", "input_tokens": 4975, "image_tokens": 4860}
+{"qid": 265, "pages": [7, 11, 15, 16, 25], "pred": "4", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 270, "pages": [5, 8, 9, 11, 30], "pred": "2", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 272, "pages": [12, 47, 56, 59, 60], "pred": "Increased or sustained value", "input_tokens": 4973, "image_tokens": 4860}
+{"qid": 272, "pages": [12, 59, 60, 66, 140], "pred": "Increased or sustained value", "input_tokens": 4974, "image_tokens": 4860}
+{"qid": 274, "pages": [16, 17, 18, 74, 94], "pred": "Customer Focused", "input_tokens": 4965, "image_tokens": 4860}
+{"qid": 274, "pages": [16, 17, 18, 94, 157], "pred": "Customer Focused", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 277, "pages": [11, 36, 83, 126, 195], "pred": "3", "input_tokens": 4976, "image_tokens": 4860}
+{"qid": 277, "pages": [31, 36, 38, 47, 195], "pred": "20", "input_tokens": 4975, "image_tokens": 4860}
+{"qid": 278, "pages": [108, 131, 132, 160, 167], "pred": "14", "input_tokens": 4994, "image_tokens": 4860}
+{"qid": 280, "pages": [3, 133, 134, 135, 167], "pred": "['black', 'white']", "input_tokens": 5011, "image_tokens": 4860}
+{"qid": 287, "pages": [2, 3, 6, 7, 10], "pred": "2", "input_tokens": 5049, "image_tokens": 4940}
+{"qid": 294, "pages": [2, 4, 5, 6, 8], "pred": "['30', '70', '50', '30', '20']", "input_tokens": 5183, "image_tokens": 5040}
+{"qid": 300, "pages": [1, 2, 3, 4, 5], "pred": "109,879", "input_tokens": 5048, "image_tokens": 4940}
+{"qid": 300, "pages": [1, 2, 4, 5, 9], "pred": "106333", "input_tokens": 5048, "image_tokens": 4940}
+{"qid": 309, "pages": [2, 3, 5, 24, 27], "pred": "None", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 311, "pages": [2, 29, 34, 35, 36], "pred": "3840 x 2160", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 311, "pages": [3, 29, 33, 35, 36], "pred": "30", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 311, "pages": [22, 29, 34, 35, 36], "pred": "30 Hz", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 311, "pages": [29, 33, 34, 35, 36], "pred": "3840 x 2160", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 312, "pages": [3, 15, 29, 31, 32], "pred": "6", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 312, "pages": [15, 29, 35, 36, 37], "pred": "4", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 313, "pages": [10, 11, 30, 39, 49], "pred": "2", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 315, "pages": [11, 30, 33, 34, 48], "pred": "0.00", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 315, "pages": [12, 15, 33, 34, 39], "pred": "0.00", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 317, "pages": [12, 14, 15, 38, 40], "pred": "2.0", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 317, "pages": [14, 15, 33, 38, 40], "pred": "0.0", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 318, "pages": [22, 23, 24, 25, 52], "pred": "100", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 318, "pages": [23, 24, 25, 51, 52], "pred": "80", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 320, "pages": [4, 5, 13, 24, 55], "pred": "0", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 324, "pages": [12, 13, 32, 36, 37], "pred": "Highly concurrent access for hundreds of billions of objects", "input_tokens": 5050, "image_tokens": 4940}
+{"qid": 328, "pages": [1, 4, 9, 13, 17], "pred": "0", "input_tokens": 4960, "image_tokens": 4862}
+{"qid": 328, "pages": [4, 9, 10, 12, 13], "pred": "0", "input_tokens": 4909, "image_tokens": 4810}
+{"qid": 331, "pages": [2, 7, 10, 13, 14], "pred": "['0']", "input_tokens": 4937, "image_tokens": 4810}
+{"qid": 331, "pages": [2, 9, 13, 14, 17], "pred": "['0']", "input_tokens": 4963, "image_tokens": 4836}
+{"qid": 332, "pages": [5, 11, 12, 13, 16], "pred": "1", "input_tokens": 4920, "image_tokens": 4810}
+{"qid": 335, "pages": [5, 6, 7, 10, 11], "pred": "['Master of Arts (Humanities Education)']", "input_tokens": 4935, "image_tokens": 4810}
+{"qid": 338, "pages": [7, 10, 11, 14, 15], "pred": "['15', '9']", "input_tokens": 5023, "image_tokens": 4900}
+{"qid": 341, "pages": [4, 16, 17, 18, 20], "pred": "['7', '5', '2']", "input_tokens": 5039, "image_tokens": 4900}
+{"qid": 341, "pages": [4, 16, 17, 20, 23], "pred": "['7', '1', '2']", "input_tokens": 5039, "image_tokens": 4900}
+{"qid": 342, "pages": [4, 7, 12, 19, 20], "pred": "['COMPUTING COMMONS', 'MULTIMEDIA HUB']", "input_tokens": 5021, "image_tokens": 4900}
+{"qid": 343, "pages": [6, 7, 8, 9, 16], "pred": "44", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 347, "pages": [6, 7, 8, 9, 16], "pred": "36", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 351, "pages": [6, 8, 9, 16, 17], "pred": "3", "input_tokens": 5177, "image_tokens": 5040}
+{"qid": 359, "pages": [7, 8, 11, 14, 15], "pred": "20", "input_tokens": 5170, "image_tokens": 5040}
+{"qid": 360, "pages": [5, 7, 12, 14, 16], "pred": "35", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 362, "pages": [5, 7, 8, 14, 16], "pred": "23", "input_tokens": 5179, "image_tokens": 5040}
+{"qid": 364, "pages": [8, 9, 10, 12, 18], "pred": "['State Bank of India', 'Bank of Baroda', 'Bank of India', 'Citibank N.A.', 'State Bank of Hyderabad', 'State Bank of Travancore', 'The Hongkong and Shanghai Banking Corporation', 'Union Bank of India']", "input_tokens": 5057, "image_tokens": 4940}
+{"qid": 364, "pages": [8, 10, 15, 16, 17], "pred": "['State Bank of India', 'Bank of Baroda', 'Bank of India', 'Citibank N.A.', 'State Bank of Hyderabad', 'State Bank of Travancore', 'The Hongkong and Shanghai Banking Corporation', 'Union Bank of India']", "input_tokens": 5058, "image_tokens": 4940}
+{"qid": 366, "pages": [1, 2, 4, 13, 19], "pred": "2.4", "input_tokens": 5055, "image_tokens": 4940}
+{"qid": 368, "pages": [8, 13, 15, 16, 17], "pred": "['Andheri (Mumbai)', 'Guldhara (Ghaziabad)']", "input_tokens": 5057, "image_tokens": 4940}
+{"qid": 370, "pages": [9, 10, 11, 12, 20], "pred": "Mr. R.A. Shah, Mr. S.V. Shanbhag", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 371, "pages": [8, 9, 10, 12, 20], "pred": "34", "input_tokens": 5062, "image_tokens": 4940}
+{"qid": 372, "pages": [9, 10, 11, 12, 18], "pred": "['Mr. R.A. Shah', 'Mr. S.V. Shanbhag', 'Mr. C.M. Maniar']", "input_tokens": 5069, "image_tokens": 4940}
+{"qid": 377, "pages": [2, 4, 13, 19, 20], "pred": "['1981-82', '2001-02']", "input_tokens": 5078, "image_tokens": 4940}
+{"qid": 377, "pages": [4, 6, 13, 19, 20], "pred": "['Apr-02', 'May-02', 'Jun-02', 'Jul-02', 'Aug-02', 'Sep-02', 'Oct-02', 'Nov-02', 'Dec-02', 'Jan-03', 'Feb-03', 'Mar-03']", "input_tokens": 5078, "image_tokens": 4940}
+{"qid": 378, "pages": [5, 14, 16, 18, 20], "pred": "5", "input_tokens": 5038, "image_tokens": 4940}
+{"qid": 387, "pages": [1, 3, 7, 8, 9], "pred": "Rick Scott", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 387, "pages": [1, 3, 9, 10, 17], "pred": "Rick Scott", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 389, "pages": [1, 3, 7, 9, 17], "pred": "6", "input_tokens": 5136, "image_tokens": 5040}
+{"qid": 389, "pages": [1, 3, 9, 10, 17], "pred": "6", "input_tokens": 5137, "image_tokens": 5040}
+{"qid": 391, "pages": [1, 3, 10, 11, 17], "pred": "Strategy Map", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 401, "pages": [4, 5, 71, 72, 73], "pred": "3", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 402, "pages": [4, 5, 71, 72, 73], "pred": "['Duplication of chromosome and separation of copies', 'Continued elongation of the cell and movement of copies', 'Division into two daughter cells']", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 410, "pages": [32, 38, 39, 40, 75], "pred": "ff", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 412, "pages": [4, 6, 11, 18, 21], "pred": "Buffalo", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 413, "pages": [8, 9, 10, 11, 15], "pred": "45%", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 414, "pages": [8, 9, 10, 11, 15], "pred": "91.77", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 418, "pages": [1, 8, 12, 15, 22], "pred": "399 million", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 420, "pages": [8, 11, 14, 17, 21], "pred": "14.7%", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 423, "pages": [1, 21, 22, 25, 26], "pred": "7", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 425, "pages": [10, 11, 14, 19, 31], "pred": "['Hacking Skills', 'Math & Statistics Knowledge']", "input_tokens": 4972, "image_tokens": 4860}
+{"qid": 429, "pages": [2, 9, 17, 28, 35], "pred": "2", "input_tokens": 4961, "image_tokens": 4860}
+{"qid": 434, "pages": [33, 34, 35, 49, 53], "pred": "Kaggle's Cat vs Dog dataset", "input_tokens": 4967, "image_tokens": 4860}
+{"qid": 436, "pages": [1, 3, 5, 8, 16], "pred": "42,600", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 436, "pages": [1, 3, 5, 8, 19], "pred": "42,600", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 438, "pages": [1, 6, 15, 17, 19], "pred": "The Eiffel Tower", "input_tokens": 5048, "image_tokens": 4940}
+{"qid": 439, "pages": [3, 11, 12, 13, 18], "pred": "407", "input_tokens": 5051, "image_tokens": 4940}
+{"qid": 442, "pages": [1, 13, 17, 19, 20], "pred": "2", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 444, "pages": [2, 13, 21, 22, 23], "pred": "Flower", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 453, "pages": [1, 3, 5, 6, 31], "pred": "4", "input_tokens": 5134, "image_tokens": 5040}
+{"qid": 454, "pages": [1, 2, 3, 5, 6], "pred": "73.2%", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 457, "pages": [1, 4, 5, 6, 13], "pred": "20.7", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 460, "pages": [3, 6, 7, 12, 19], "pred": "75.4", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 460, "pages": [5, 6, 12, 25, 34], "pred": "79.8", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 463, "pages": [20, 26, 27, 51, 52], "pred": "Left", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 465, "pages": [29, 56, 79, 80, 159], "pred": "SC", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 467, "pages": [30, 73, 112, 160, 161], "pred": "None", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 469, "pages": [4, 22, 28, 47, 150], "pred": "4", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 469, "pages": [21, 22, 23, 63, 150], "pred": "4", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 472, "pages": [3, 15, 24, 25, 105], "pred": "16", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 474, "pages": [1, 4, 14, 50, 70], "pred": "21:00", "input_tokens": 5044, "image_tokens": 4940}
+{"qid": 474, "pages": [29, 31, 50, 68, 74], "pred": "13:30", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 477, "pages": [1, 14, 28, 30, 39], "pred": "7", "input_tokens": 5040, "image_tokens": 4940}
+{"qid": 477, "pages": [1, 14, 30, 39, 98], "pred": "7", "input_tokens": 5040, "image_tokens": 4940}
+{"qid": 478, "pages": [87, 88, 89, 90, 91], "pred": "['Boiler: over-temperature', 'Heater error']", "input_tokens": 5058, "image_tokens": 4940}
+{"qid": 493, "pages": [3, 9, 13, 16, 27], "pred": "['cat']", "input_tokens": 4942, "image_tokens": 4830}
+{"qid": 493, "pages": [3, 9, 14, 16, 20], "pred": "['cat']", "input_tokens": 4942, "image_tokens": 4830}
+{"qid": 494, "pages": [4, 10, 11, 13, 19], "pred": "6%", "input_tokens": 4953, "image_tokens": 4830}
+{"qid": 494, "pages": [4, 10, 11, 19, 23], "pred": "6%", "input_tokens": 4953, "image_tokens": 4830}
+{"qid": 496, "pages": [5, 6, 12, 16, 19], "pred": "3", "input_tokens": 5160, "image_tokens": 5040}
+{"qid": 496, "pages": [5, 9, 12, 16, 19], "pred": "3", "input_tokens": 5160, "image_tokens": 5040}
+{"qid": 497, "pages": [5, 9, 12, 19, 22], "pred": "13", "input_tokens": 5161, "image_tokens": 5040}
+{"qid": 499, "pages": [8, 9, 10, 17, 22], "pred": "65", "input_tokens": 5163, "image_tokens": 5040}
+{"qid": 500, "pages": [5, 7, 9, 10, 16], "pred": "gray", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 500, "pages": [5, 7, 9, 15, 16], "pred": "gray", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 501, "pages": [10, 15, 17, 21, 22], "pred": "54", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 502, "pages": [23, 73, 93, 95, 98], "pred": "Cubans", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 503, "pages": [14, 15, 56, 57, 66], "pred": "Cuban", "input_tokens": 5171, "image_tokens": 5040}
+{"qid": 504, "pages": [22, 36, 96, 97, 98], "pred": "48", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 507, "pages": [5, 6, 7, 8, 10], "pred": "Little Rock", "input_tokens": 5138, "image_tokens": 5040}
+{"qid": 509, "pages": [4, 5, 7, 8, 9], "pred": "6", "input_tokens": 5133, "image_tokens": 5040}
+{"qid": 513, "pages": [4, 5, 6, 9, 10], "pred": "13", "input_tokens": 5136, "image_tokens": 5040}
+{"qid": 515, "pages": [1, 2, 11, 16, 18], "pred": "5", "input_tokens": 5137, "image_tokens": 5040}
+{"qid": 516, "pages": [5, 6, 8, 9, 10], "pred": "no", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 517, "pages": [4, 6, 8, 9, 10], "pred": "CA19", "input_tokens": 5162, "image_tokens": 5040}
+{"qid": 518, "pages": [1, 13, 15, 17, 18], "pred": "right", "input_tokens": 5166, "image_tokens": 5040}
+{"qid": 519, "pages": [10, 13, 15, 18, 23], "pred": "BrianHonigman", "input_tokens": 5008, "image_tokens": 4860}
+{"qid": 519, "pages": [11, 13, 15, 18, 23], "pred": "Pew Research Center", "input_tokens": 5008, "image_tokens": 4860}
+{"qid": 522, "pages": [10, 11, 13, 15, 23], "pred": "4257", "input_tokens": 4976, "image_tokens": 4860}
+{"qid": 524, "pages": [15, 19, 20, 23, 24], "pred": "2013", "input_tokens": 4997, "image_tokens": 4860}
+{"qid": 526, "pages": [1, 8, 15, 16, 18], "pred": "Target", "input_tokens": 4957, "image_tokens": 4860}
+{"qid": 526, "pages": [3, 13, 15, 16, 25], "pred": "Target", "input_tokens": 4958, "image_tokens": 4860}
+{"qid": 531, "pages": [12, 14, 18, 19, 20], "pred": "00:04:14", "input_tokens": 4958, "image_tokens": 4860}
+{"qid": 533, "pages": [12, 14, 15, 16, 20], "pred": "Direct", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 533, "pages": [12, 14, 16, 18, 20], "pred": "Direct", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 534, "pages": [2, 8, 21, 25, 30], "pred": "AWS", "input_tokens": 4969, "image_tokens": 4860}
+{"qid": 534, "pages": [2, 8, 25, 29, 30], "pred": "AWS", "input_tokens": 4969, "image_tokens": 4860}
+{"qid": 535, "pages": [19, 21, 23, 29, 31], "pred": "0", "input_tokens": 4958, "image_tokens": 4860}
+{"qid": 535, "pages": [19, 21, 23, 29, 32], "pred": "0", "input_tokens": 4958, "image_tokens": 4860}
+{"qid": 536, "pages": [18, 19, 25, 28, 31], "pred": "Recreation / Travel", "input_tokens": 4958, "image_tokens": 4860}
+{"qid": 536, "pages": [18, 19, 25, 28, 32], "pred": "Recreation / Travel", "input_tokens": 4958, "image_tokens": 4860}
+{"qid": 537, "pages": [21, 23, 24, 25, 31], "pred": "137", "input_tokens": 4963, "image_tokens": 4860}
+{"qid": 537, "pages": [21, 24, 25, 29, 31], "pred": "137", "input_tokens": 4963, "image_tokens": 4860}
+{"qid": 538, "pages": [12, 18, 19, 20, 31], "pred": "/category3/subcat2/", "input_tokens": 4967, "image_tokens": 4860}
+{"qid": 539, "pages": [17, 65, 70, 117, 153], "pred": "Red", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 541, "pages": [136, 138, 139, 140, 141], "pred": "$49.99", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 543, "pages": [28, 128, 129, 130, 131], "pred": "Ukraine", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 543, "pages": [60, 128, 129, 130, 131], "pred": "Ukraine", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 547, "pages": [9, 10, 12, 13, 16], "pred": "39.9", "input_tokens": 5184, "image_tokens": 5070}
+{"qid": 549, "pages": [2, 6, 7, 11, 22], "pred": "Red", "input_tokens": 5183, "image_tokens": 5070}
+{"qid": 555, "pages": [8, 10, 29, 32, 34], "pred": "Starbucks", "input_tokens": 5001, "image_tokens": 4900}
+{"qid": 555, "pages": [10, 29, 32, 34, 37], "pred": "Starbucks", "input_tokens": 5002, "image_tokens": 4900}
+{"qid": 556, "pages": [10, 13, 34, 35, 38], "pred": "['Development Bank of Singapore (DBS)', 'Overseas-Chinese Banking Corporation (OCBC)', 'POSBank', 'United Overseas Bank Ltd (UOB)']", "input_tokens": 5013, "image_tokens": 4900}
+{"qid": 556, "pages": [13, 31, 34, 35, 38], "pred": "['Development Bank of Singapore (DBS)', 'Overseas-Chinese Banking Corporation (OCBC)', 'POSBank', 'United Overseas Bank Ltd (UOB)']", "input_tokens": 5013, "image_tokens": 4900}
+{"qid": 557, "pages": [46, 97, 117, 118, 388], "pred": "blue", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 557, "pages": [46, 117, 118, 311, 388], "pred": "blue", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 558, "pages": [148, 336, 337, 368, 466], "pred": "DecoupledSOLOHead", "input_tokens": 5170, "image_tokens": 5040}
+{"qid": 560, "pages": [34, 58, 75, 76, 78], "pred": "7", "input_tokens": 5138, "image_tokens": 5040}
+{"qid": 560, "pages": [75, 76, 78, 247, 251], "pred": "7", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 561, "pages": [54, 55, 107, 229, 367], "pred": "YOLACT", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 561, "pages": [55, 107, 229, 231, 367], "pred": "YOLACT", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 562, "pages": [2, 10, 11, 14, 21], "pred": "['46', '27']", "input_tokens": 5192, "image_tokens": 5040}
+{"qid": 568, "pages": [6, 18, 27, 44, 68], "pred": "-39", "input_tokens": 5174, "image_tokens": 5040}
+{"qid": 568, "pages": [9, 31, 44, 49, 61], "pred": "-12", "input_tokens": 5174, "image_tokens": 5040}
+{"qid": 570, "pages": [8, 14, 15, 71, 82], "pred": "25", "input_tokens": 5180, "image_tokens": 5040}
+{"qid": 570, "pages": [8, 14, 15, 78, 82], "pred": "14", "input_tokens": 5180, "image_tokens": 5040}
+{"qid": 571, "pages": [6, 9, 13, 59, 68], "pred": "Earning less than a woman/man doing the same job, being treated as if they were not competent", "input_tokens": 5170, "image_tokens": 5040}
+{"qid": 575, "pages": [6, 7, 10, 29, 57], "pred": "0.82", "input_tokens": 5163, "image_tokens": 5040}
+{"qid": 575, "pages": [6, 10, 29, 31, 61], "pred": "0.82", "input_tokens": 5164, "image_tokens": 5040}
+{"qid": 575, "pages": [10, 29, 31, 32, 84], "pred": "66", "input_tokens": 5165, "image_tokens": 5040}
+{"qid": 575, "pages": [10, 29, 31, 68, 84], "pred": "0.66", "input_tokens": 5165, "image_tokens": 5040}
+{"qid": 576, "pages": [5, 7, 8, 9, 10], "pred": "1954", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 578, "pages": [1, 2, 3, 5, 7], "pred": "2003-10-07", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 578, "pages": [3, 5, 7, 12, 15], "pred": "2003-10-07", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 579, "pages": [1, 3, 4, 13, 17], "pred": "no", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 579, "pages": [3, 4, 10, 15, 17], "pred": "no", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 581, "pages": [1, 8, 10, 12, 17], "pred": "6", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 581, "pages": [1, 9, 10, 12, 14], "pred": "6", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 583, "pages": [2, 3, 11, 13, 14], "pred": "2021-02-08", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 585, "pages": [1, 2, 3, 14, 15], "pred": "514-312-0292", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 585, "pages": [2, 3, 13, 14, 15], "pred": "514-312-0292", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 587, "pages": [1, 3, 5, 13, 15], "pred": "Superior Court", "input_tokens": 5137, "image_tokens": 5040}
+{"qid": 588, "pages": [1, 3, 8, 14, 15], "pred": "lnahmiash@infavocats.com", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 588, "pages": [1, 5, 13, 14, 15], "pred": "lnahmiash@infavocats.com", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 592, "pages": [2, 3, 4, 5, 12], "pred": "['2', '3']", "input_tokens": 5167, "image_tokens": 5040}
+{"qid": 601, "pages": [11, 14, 37, 38, 39], "pred": "82", "input_tokens": 4974, "image_tokens": 4860}
+{"qid": 601, "pages": [14, 37, 38, 39, 40], "pred": "65", "input_tokens": 4974, "image_tokens": 4860}
+{"qid": 605, "pages": [3, 33, 41, 42, 43], "pred": "+1-615-591-2955", "input_tokens": 4974, "image_tokens": 4860}
+{"qid": 607, "pages": [14, 37, 38, 39, 40], "pred": "122", "input_tokens": 4974, "image_tokens": 4860}
+{"qid": 611, "pages": [9, 14, 37, 38, 39], "pred": "89", "input_tokens": 4973, "image_tokens": 4860}
+{"qid": 611, "pages": [14, 37, 38, 39, 40], "pred": "69", "input_tokens": 4974, "image_tokens": 4860}
+{"qid": 613, "pages": [19, 55, 65, 72, 73], "pred": "C-0 J.", "input_tokens": 4971, "image_tokens": 4860}
+{"qid": 613, "pages": [19, 65, 67, 71, 73], "pred": "Lower thoracic esophagus", "input_tokens": 4971, "image_tokens": 4860}
+{"qid": 616, "pages": [53, 63, 65, 67, 77], "pred": "bottom", "input_tokens": 4979, "image_tokens": 4860}
+{"qid": 616, "pages": [65, 67, 75, 76, 77], "pred": "bottom", "input_tokens": 4979, "image_tokens": 4860}
+{"qid": 618, "pages": [13, 14, 42, 53, 76], "pred": "0", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 618, "pages": [14, 32, 36, 75, 76], "pred": "2", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 620, "pages": [36, 41, 48, 53, 56], "pred": "2", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 622, "pages": [4, 5, 42, 43, 48], "pred": "2", "input_tokens": 4956, "image_tokens": 4860}
+{"qid": 628, "pages": [7, 8, 9, 15, 17], "pred": "2", "input_tokens": 5051, "image_tokens": 4940}
+{"qid": 628, "pages": [7, 9, 15, 17, 19], "pred": "4", "input_tokens": 5052, "image_tokens": 4940}
+{"qid": 634, "pages": [1, 2, 4, 5, 8], "pred": "['Fact', 'QA']", "input_tokens": 5080, "image_tokens": 4940}
+{"qid": 634, "pages": [1, 2, 4, 5, 18], "pred": "['FactChecker', 'LogicalReasoner']", "input_tokens": 5081, "image_tokens": 4940}
+{"qid": 636, "pages": [5, 6, 8, 14, 15], "pred": "2", "input_tokens": 5038, "image_tokens": 4940}
+{"qid": 636, "pages": [5, 6, 14, 15, 20], "pred": "2", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 642, "pages": [2, 5, 6, 7, 8], "pred": "['91.7', '74.1', '65.7', '66.1']", "input_tokens": 5082, "image_tokens": 4940}
+{"qid": 643, "pages": [2, 4, 5, 6, 7], "pred": "Training-time correction", "input_tokens": 5055, "image_tokens": 4940}
+{"qid": 649, "pages": [5, 6, 15, 16, 18], "pred": "4", "input_tokens": 5055, "image_tokens": 4940}
+{"qid": 651, "pages": [2, 3, 4, 6, 11], "pred": "['Fudan University', 'National Chengchi University']", "input_tokens": 4928, "image_tokens": 4810}
+{"qid": 653, "pages": [4, 9, 17, 18, 20], "pred": "Department of Economics", "input_tokens": 4925, "image_tokens": 4810}
+{"qid": 655, "pages": [2, 4, 9, 25, 28], "pred": "Department of Psychology", "input_tokens": 4917, "image_tokens": 4810}
+{"qid": 668, "pages": [10, 12, 13, 15, 17], "pred": "3.0", "input_tokens": 5055, "image_tokens": 4950}
+{"qid": 669, "pages": [2, 8, 14, 20, 24], "pred": "Elastic Compute Service", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 676, "pages": [5, 6, 8, 9, 14], "pred": "['Dubai', 'Frankfurt', 'Hong Kong', 'London', 'New York', 'Paris', 'San Mateo', 'Seoul', 'Singapore', 'Sydney', 'Tokyo']", "input_tokens": 5059, "image_tokens": 4940}
+{"qid": 677, "pages": [2, 3, 9, 21, 22], "pred": "['GS6001 (Research Ethics and Scientific Integrity)', 'GS5002 (Academic Professional Skills and Techniques)', 'GS6883A (Interface Sciences and Engineering)']", "input_tokens": 5058, "image_tokens": 4940}
+{"qid": 677, "pages": [3, 4, 9, 10, 22], "pred": "['GS6001 (Research Ethics and Scientific Integrity)', 'GS5002 (Academic Professional Skills and Techniques)', 'GS6883A (Interface Sciences and Engineering)']", "input_tokens": 5058, "image_tokens": 4940}
+{"qid": 680, "pages": [2, 3, 4, 5, 14], "pred": "3", "input_tokens": 5034, "image_tokens": 4940}
+{"qid": 680, "pages": [2, 3, 4, 5, 22], "pred": "3", "input_tokens": 5034, "image_tokens": 4940}
+{"qid": 681, "pages": [3, 9, 10, 11, 21], "pred": "10", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 684, "pages": [4, 10, 14, 16, 22], "pred": "men", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 700, "pages": [1, 2, 3, 11, 15], "pred": "['48897809', '515,2012']", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 702, "pages": [5, 6, 10, 13, 14], "pred": "Saucier v. Katz", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 708, "pages": [4, 6, 7, 8, 14], "pred": "Phenylalanine", "input_tokens": 4965, "image_tokens": 4860}
+{"qid": 708, "pages": [6, 7, 8, 14, 16], "pred": "phenylalanine", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 712, "pages": [1, 2, 8, 15, 20], "pred": "http://www.sciencedirect.com", "input_tokens": 4955, "image_tokens": 4860}
+{"qid": 714, "pages": [3, 4, 5, 7, 10], "pred": "2008", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 718, "pages": [5, 9, 11, 12, 13], "pred": "['Database Connectivity', 'Reporting and Analysis', 'XML for Analysis']", "input_tokens": 5052, "image_tokens": 4940}
+{"qid": 719, "pages": [1, 2, 5, 14, 15], "pred": "N/A", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 719, "pages": [1, 4, 5, 13, 14], "pred": "N/A", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 721, "pages": [6, 14, 17, 18, 49], "pred": "3", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 724, "pages": [6, 50, 51, 53, 54], "pred": "['stairs']", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 724, "pages": [50, 51, 52, 53, 54], "pred": "['stairs']", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 725, "pages": [6, 16, 34, 42, 55], "pred": "2", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 725, "pages": [6, 16, 34, 54, 55], "pred": "2", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 731, "pages": [7, 8, 11, 13, 16], "pred": "['black', 'white']", "input_tokens": 5163, "image_tokens": 5040}
+{"qid": 735, "pages": [6, 8, 9, 10, 16], "pred": "No", "input_tokens": 5145, "image_tokens": 5040}
+{"qid": 737, "pages": [6, 9, 10, 16, 18], "pred": "18", "input_tokens": 5134, "image_tokens": 5040}
+{"qid": 737, "pages": [6, 9, 16, 18, 19], "pred": "18", "input_tokens": 5134, "image_tokens": 5040}
+{"qid": 753, "pages": [2, 4, 6, 7, 20], "pred": "Indoor Event Planning (IEP)", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 753, "pages": [2, 6, 7, 9, 20], "pred": "Ego-centric Video Reasoning", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 755, "pages": [1, 7, 8, 10, 22], "pred": "6", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 755, "pages": [7, 8, 10, 11, 22], "pred": "6", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 756, "pages": [4, 5, 6, 7, 11], "pred": "System Message + visual annotation", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 756, "pages": [4, 5, 6, 11, 20], "pred": "System Message + visual annotation", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 757, "pages": [1, 2, 4, 8, 9], "pred": "Baseball", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 766, "pages": [8, 16, 20, 22, 24], "pred": "10", "input_tokens": 5136, "image_tokens": 5040}
+{"qid": 767, "pages": [1, 6, 12, 14, 15], "pred": "SGD", "input_tokens": 5137, "image_tokens": 5040}
+{"qid": 772, "pages": [1, 2, 3, 6, 10], "pred": "Text tokens", "input_tokens": 5136, "image_tokens": 5040}
+{"qid": 772, "pages": [1, 2, 3, 8, 10], "pred": "Text tokens", "input_tokens": 5136, "image_tokens": 5040}
+{"qid": 786, "pages": [2, 4, 5, 6, 23], "pred": "4", "input_tokens": 4973, "image_tokens": 4875}
+{"qid": 786, "pages": [2, 4, 5, 6, 39], "pred": "4", "input_tokens": 4973, "image_tokens": 4875}
+{"qid": 788, "pages": [2, 3, 6, 7, 14], "pred": "14", "input_tokens": 4980, "image_tokens": 4875}
+{"qid": 795, "pages": [6, 7, 8, 9, 15], "pred": "ILF000808", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 798, "pages": [3, 6, 7, 8, 13], "pred": "2", "input_tokens": 5036, "image_tokens": 4940}
+{"qid": 801, "pages": [1, 6, 7, 11, 17], "pred": "['Traceability', 'Data Lake', 'Integration', 'Security', 'Orchestration']", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 801, "pages": [6, 7, 11, 12, 17], "pred": "['Traceability', 'Data Lake', 'Integration', 'Security', 'Orchestration']", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 805, "pages": [1, 6, 10, 15, 20], "pred": "Advantage Online", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 806, "pages": [1, 6, 7, 10, 17], "pred": "['Plan', 'Build', 'Test', 'Deliver', 'Run']", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 810, "pages": [7, 11, 32, 34, 38], "pred": "23", "input_tokens": 5156, "image_tokens": 5040}
+{"qid": 810, "pages": [11, 30, 32, 34, 38], "pred": "37", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 811, "pages": [10, 12, 13, 14, 15], "pred": "60", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 813, "pages": [40, 42, 43, 45, 48], "pred": "41%", "input_tokens": 5145, "image_tokens": 5040}
+{"qid": 819, "pages": [4, 6, 9, 17, 27], "pred": "50", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 819, "pages": [4, 9, 10, 17, 20], "pred": "50", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 819, "pages": [6, 9, 11, 17, 27], "pred": "50", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 820, "pages": [4, 5, 10, 11, 15], "pred": "42%", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 821, "pages": [7, 21, 23, 24, 27], "pred": "4594", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 823, "pages": [1, 9, 10, 11, 14], "pred": "538", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 824, "pages": [3, 5, 7, 8, 17], "pred": "1", "input_tokens": 5133, "image_tokens": 5040}
+{"qid": 825, "pages": [12, 14, 15, 16, 17], "pred": "282", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 826, "pages": [4, 6, 7, 13, 15], "pred": "['SOAPware']", "input_tokens": 4967, "image_tokens": 4860}
+{"qid": 827, "pages": [4, 6, 7, 11, 13], "pred": "Electronic Medical Records", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 828, "pages": [2, 6, 8, 13, 20], "pred": "1", "input_tokens": 4961, "image_tokens": 4860}
+{"qid": 829, "pages": [1, 6, 11, 13, 14], "pred": "2", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 834, "pages": [3, 4, 7, 15, 17], "pred": "2", "input_tokens": 5138, "image_tokens": 5040}
+{"qid": 835, "pages": [4, 5, 6, 7, 10], "pred": "7", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 837, "pages": [4, 6, 14, 15, 16], "pred": "6", "input_tokens": 4971, "image_tokens": 4860}
+{"qid": 837, "pages": [4, 14, 15, 16, 22], "pred": "6", "input_tokens": 4972, "image_tokens": 4860}
+{"qid": 838, "pages": [4, 6, 10, 14, 15], "pred": "6", "input_tokens": 4980, "image_tokens": 4860}
+{"qid": 839, "pages": [9, 11, 12, 14, 15], "pred": "23%", "input_tokens": 4966, "image_tokens": 4860}
+{"qid": 840, "pages": [5, 6, 9, 14, 23], "pred": "['Physical Albums']", "input_tokens": 4972, "image_tokens": 4860}
+{"qid": 840, "pages": [6, 9, 10, 14, 15], "pred": "['Physical Albums']", "input_tokens": 4973, "image_tokens": 4860}
+{"qid": 856, "pages": [4, 5, 8, 17, 28], "pred": "['Home', 'Features', 'Get Started']", "input_tokens": 4972, "image_tokens": 4860}
+{"qid": 857, "pages": [8, 10, 26, 28, 51], "pred": "['Oracle']", "input_tokens": 4980, "image_tokens": 4860}
+{"qid": 857, "pages": [8, 17, 28, 45, 51], "pred": "['Oracle']", "input_tokens": 4980, "image_tokens": 4860}
+{"qid": 859, "pages": [10, 11, 12, 17, 28], "pred": "4", "input_tokens": 4963, "image_tokens": 4860}
+{"qid": 861, "pages": [17, 20, 28, 42, 52], "pred": "['Taste', 'Smell', 'Hearing', 'Touch', 'Sight']", "input_tokens": 4978, "image_tokens": 4860}
+{"qid": 867, "pages": [1, 13, 20, 21, 112], "pred": "4", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 871, "pages": [3, 8, 42, 92, 93], "pred": "['Perceptual Error', 'Lack of Knowledge', 'Reasoning Error']", "input_tokens": 5162, "image_tokens": 5040}
+{"qid": 871, "pages": [8, 42, 75, 92, 93], "pred": "['Perceptual Error', 'Lack of Knowledge', 'Reasoning Error']", "input_tokens": 5163, "image_tokens": 5040}
+{"qid": 872, "pages": [8, 20, 21, 32, 82], "pred": "['Correct Case', 'Perceptual Error', 'Lack of Knowledge', 'Reasoning Error']", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 873, "pages": [13, 20, 21, 79, 84], "pred": "5", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 874, "pages": [2, 9, 37, 50, 56], "pred": "1", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 874, "pages": [2, 49, 50, 52, 69], "pred": "5", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 876, "pages": [4, 6, 8, 13, 58], "pred": "['Vicuna 330v1.3', 'PaLM 40B-instruct', 'Falcon']", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 876, "pages": [4, 8, 13, 49, 57], "pred": "['Llama 2-Chat', 'Vicuna', 'PaLM']", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 879, "pages": [48, 49, 50, 51, 52], "pred": "1", "input_tokens": 5139, "image_tokens": 5040}
+{"qid": 880, "pages": [2, 11, 39, 69, 76], "pred": "3", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 884, "pages": [19, 30, 31, 34, 43], "pred": "7", "input_tokens": 5145, "image_tokens": 5040}
+{"qid": 884, "pages": [22, 23, 27, 30, 43], "pred": "6", "input_tokens": 5145, "image_tokens": 5040}
+{"qid": 901, "pages": [1, 10, 11, 12, 17], "pred": "20", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 902, "pages": [12, 19, 130, 131, 133], "pred": "The charging time will increase", "input_tokens": 5052, "image_tokens": 4940}
+{"qid": 902, "pages": [19, 20, 130, 131, 133], "pred": "The charging time will increase", "input_tokens": 5052, "image_tokens": 4940}
+{"qid": 903, "pages": [2, 47, 51, 52, 61], "pred": "4", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 903, "pages": [43, 47, 51, 52, 61], "pred": "4", "input_tokens": 5044, "image_tokens": 4940}
+{"qid": 905, "pages": [11, 18, 31, 50, 117], "pred": "0", "input_tokens": 5043, "image_tokens": 4940}
+{"qid": 907, "pages": [4, 5, 8, 9, 27], "pred": "3", "input_tokens": 5038, "image_tokens": 4940}
+{"qid": 908, "pages": [1, 20, 22, 23, 30], "pred": "726 Broadway, 7th Floor New York, NY 10003", "input_tokens": 5038, "image_tokens": 4940}
+{"qid": 908, "pages": [20, 22, 23, 24, 30], "pred": "726 Broadway, 7th Floor New York, NY 10003", "input_tokens": 5039, "image_tokens": 4940}
+{"qid": 910, "pages": [1, 8, 27, 29, 30], "pred": "4", "input_tokens": 5040, "image_tokens": 4940}
+{"qid": 910, "pages": [1, 22, 25, 28, 29], "pred": "12", "input_tokens": 5041, "image_tokens": 4940}
+{"qid": 913, "pages": [1, 25, 27, 28, 29], "pred": "10", "input_tokens": 5045, "image_tokens": 4940}
+{"qid": 914, "pages": [6, 8, 16, 18, 20], "pred": "8300", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 916, "pages": [7, 8, 9, 15, 17], "pred": "1914", "input_tokens": 5034, "image_tokens": 4940}
+{"qid": 918, "pages": [6, 7, 11, 13, 14], "pred": "4290", "input_tokens": 5045, "image_tokens": 4940}
+{"qid": 918, "pages": [6, 7, 12, 13, 17], "pred": "4014", "input_tokens": 5045, "image_tokens": 4940}
+{"qid": 918, "pages": [7, 11, 12, 13, 14], "pred": "3190", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 919, "pages": [2, 8, 16, 17, 18], "pred": "Core Assurance", "input_tokens": 5031, "image_tokens": 4940}
+{"qid": 919, "pages": [8, 9, 16, 17, 18], "pred": "Core Assurance", "input_tokens": 5031, "image_tokens": 4940}
+{"qid": 921, "pages": [1, 3, 15, 16, 17], "pred": "5", "input_tokens": 5036, "image_tokens": 4940}
+{"qid": 925, "pages": [8, 10, 11, 12, 13], "pred": "65+", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 933, "pages": [1, 2, 3, 6, 7], "pred": "David Lubliner", "input_tokens": 4952, "image_tokens": 4860}
+{"qid": 946, "pages": [3, 7, 8, 9, 16], "pred": "44,43,44,00,00", "input_tokens": 5053, "image_tokens": 4940}
+{"qid": 948, "pages": [1, 2, 3, 4, 16], "pred": "Libertarian Party of Georgia, Inc.", "input_tokens": 5131, "image_tokens": 5040}
+{"qid": 948, "pages": [1, 2, 3, 6, 7], "pred": "Libertarian Party of Georgia, Inc.", "input_tokens": 5130, "image_tokens": 5040}
+{"qid": 949, "pages": [1, 2, 3, 6, 9], "pred": "USCA11 Case: 21-13199", "input_tokens": 5131, "image_tokens": 5040}
+{"qid": 950, "pages": [2, 6, 8, 11, 13], "pred": "2022-01-05", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 950, "pages": [2, 6, 8, 13, 17], "pred": "2022-01-05", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 951, "pages": [6, 9, 26, 28, 65], "pred": "2", "input_tokens": 5161, "image_tokens": 5040}
+{"qid": 958, "pages": [8, 9, 12, 13, 16], "pred": "['shiny object or mirror']", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 960, "pages": [13, 14, 16, 20, 21], "pred": "no", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 961, "pages": [3, 5, 7, 20, 21], "pred": "Ozone thinning", "input_tokens": 5134, "image_tokens": 5040}
+{"qid": 961, "pages": [3, 5, 16, 20, 21], "pred": "Ozone thinning", "input_tokens": 5135, "image_tokens": 5040}
+{"qid": 962, "pages": [1, 8, 9, 10, 21], "pred": "2", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 964, "pages": [2, 3, 8, 28, 38], "pred": "2", "input_tokens": 5135, "image_tokens": 5040}
+{"qid": 965, "pages": [5, 8, 10, 28, 39], "pred": "3", "input_tokens": 5136, "image_tokens": 5040}
+{"qid": 967, "pages": [1, 3, 4, 10, 31], "pred": "2", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 970, "pages": [11, 12, 14, 15, 16], "pred": "39", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 974, "pages": [2, 3, 7, 9, 23], "pred": "6", "input_tokens": 5136, "image_tokens": 5040}
+{"qid": 980, "pages": [1, 3, 8, 24, 25], "pred": "66", "input_tokens": 5134, "image_tokens": 5040}
+{"qid": 984, "pages": [2, 5, 6, 7, 8], "pred": "17.54%", "input_tokens": 5042, "image_tokens": 4940}
+{"qid": 986, "pages": [3, 8, 11, 15, 16], "pred": "Entity", "input_tokens": 5038, "image_tokens": 4940}
+{"qid": 988, "pages": [3, 11, 13, 14, 36], "pred": "has-exch@ntu.edu.sg", "input_tokens": 4999, "image_tokens": 4900}
+{"qid": 988, "pages": [9, 11, 13, 14, 36], "pred": "has-exch@ntu.edu.sg", "input_tokens": 4999, "image_tokens": 4900}
+{"qid": 990, "pages": [7, 21, 24, 25, 29], "pred": "Campus Security", "input_tokens": 5000, "image_tokens": 4900}
+{"qid": 991, "pages": [3, 5, 14, 32, 33], "pred": "4", "input_tokens": 5002, "image_tokens": 4900}
+{"qid": 992, "pages": [1, 3, 5, 41, 51], "pred": "Nottingham Trent University", "input_tokens": 4057, "image_tokens": 3960}
+{"qid": 993, "pages": [3, 7, 51, 63, 75], "pred": "5", "input_tokens": 4056, "image_tokens": 3960}
+{"qid": 993, "pages": [3, 33, 51, 63, 75], "pred": "5", "input_tokens": 4057, "image_tokens": 3960}
+{"qid": 995, "pages": [3, 7, 9, 41, 60], "pred": "88%", "input_tokens": 4058, "image_tokens": 3960}
+{"qid": 995, "pages": [6, 7, 9, 14, 41], "pred": "88%", "input_tokens": 4058, "image_tokens": 3960}
+{"qid": 996, "pages": [3, 15, 32, 33, 40], "pred": "NTIC", "input_tokens": 4063, "image_tokens": 3960}
+{"qid": 996, "pages": [3, 32, 33, 41, 45], "pred": "NTIC", "input_tokens": 4063, "image_tokens": 3960}
+{"qid": 997, "pages": [37, 58, 59, 61, 70], "pred": "15 mins", "input_tokens": 4076, "image_tokens": 3960}
+{"qid": 1001, "pages": [1, 2, 16, 23, 24], "pred": "4", "input_tokens": 5093, "image_tokens": 4995}
+{"qid": 1001, "pages": [1, 13, 16, 23, 24], "pred": "4", "input_tokens": 5094, "image_tokens": 4995}
+{"qid": 1008, "pages": [66, 69, 70, 71, 174], "pred": "0.83", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 1008, "pages": [69, 70, 71, 114, 174], "pred": "0.83", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 1008, "pages": [69, 75, 90, 96, 114], "pred": "0.38", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 1011, "pages": [9, 31, 75, 124, 174], "pred": "N/A", "input_tokens": 5046, "image_tokens": 4940}
+{"qid": 1011, "pages": [28, 66, 71, 124, 174], "pred": "N/A", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 1011, "pages": [31, 74, 75, 124, 174], "pred": "N/A", "input_tokens": 5047, "image_tokens": 4940}
+{"qid": 1011, "pages": [70, 71, 124, 125, 174], "pred": "6.13", "input_tokens": 5048, "image_tokens": 4940}
+{"qid": 1012, "pages": [28, 29, 69, 75, 120], "pred": "1.5", "input_tokens": 5051, "image_tokens": 4940}
+{"qid": 1012, "pages": [29, 69, 72, 120, 124], "pred": "1.5", "input_tokens": 5052, "image_tokens": 4940}
+{"qid": 1013, "pages": [36, 38, 39, 41, 60], "pred": "17564", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 1013, "pages": [37, 38, 39, 41, 60], "pred": "17564", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 1014, "pages": [2, 37, 38, 41, 60], "pred": "9,358", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1014, "pages": [36, 37, 38, 41, 60], "pred": "11,390", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 1015, "pages": [21, 36, 37, 41, 60], "pred": "6708", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 1016, "pages": [38, 40, 41, 51, 52], "pred": "7,531", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1017, "pages": [36, 37, 38, 41, 60], "pred": "6,692", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 1017, "pages": [36, 38, 39, 41, 60], "pred": "6,692", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 1018, "pages": [21, 36, 37, 41, 60], "pred": "0.893", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1020, "pages": [21, 38, 39, 41, 60], "pred": "0.17", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1020, "pages": [36, 37, 38, 41, 60], "pred": "0.17", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1020, "pages": [36, 38, 39, 52, 60], "pred": "0.47", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1021, "pages": [21, 37, 38, 39, 41], "pred": "0.726", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 1021, "pages": [36, 37, 38, 39, 60], "pred": "0.714", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 1021, "pages": [36, 37, 38, 41, 60], "pred": "0.719", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 1022, "pages": [36, 37, 38, 41, 60], "pred": "41,190", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 1023, "pages": [21, 37, 38, 41, 60], "pred": "0.70", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 1023, "pages": [21, 38, 39, 41, 60], "pred": "0.70", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 1023, "pages": [36, 37, 38, 39, 60], "pred": "0.70", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 1024, "pages": [23, 36, 38, 40, 41], "pred": "0.367", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1024, "pages": [23, 38, 39, 40, 41], "pred": "0.367", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1024, "pages": [23, 38, 40, 41, 60], "pred": "0.367", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1025, "pages": [20, 39, 41, 49, 55], "pred": "1,358", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 1025, "pages": [21, 29, 39, 55, 60], "pred": "1,358", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 1027, "pages": [21, 23, 36, 41, 60], "pred": "Controlling costs", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 1027, "pages": [21, 23, 37, 41, 60], "pred": "Controlling costs", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 1027, "pages": [23, 36, 37, 41, 60], "pred": "Controlling costs", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 1028, "pages": [3, 5, 6, 19, 41], "pred": "815", "input_tokens": 5140, "image_tokens": 5040}
+{"qid": 1028, "pages": [3, 6, 19, 41, 71], "pred": "815", "input_tokens": 5141, "image_tokens": 5040}
+{"qid": 1029, "pages": [34, 39, 40, 41, 43], "pred": "46.7", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 1029, "pages": [39, 40, 41, 43, 45], "pred": "46.7", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 1030, "pages": [17, 39, 40, 41, 43], "pred": "1,902,216", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 1030, "pages": [39, 40, 41, 43, 45], "pred": "1,809,330", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 1031, "pages": [16, 17, 40, 41, 43], "pred": "4.58", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1031, "pages": [16, 40, 41, 43, 45], "pred": "1.37", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1031, "pages": [39, 40, 41, 43, 45], "pred": "1.76", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1033, "pages": [40, 41, 43, 45, 47], "pred": "714.3", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1034, "pages": [20, 40, 43, 45, 47], "pred": "0.120", "input_tokens": 5156, "image_tokens": 5040}
+{"qid": 1034, "pages": [40, 41, 42, 43, 47], "pred": "0.120", "input_tokens": 5156, "image_tokens": 5040}
+{"qid": 1035, "pages": [16, 39, 40, 41, 43], "pred": "650788", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1036, "pages": [16, 34, 39, 43, 44], "pred": "0.784", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 1037, "pages": [15, 16, 39, 44, 45], "pred": "stock split", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1037, "pages": [16, 39, 41, 44, 48], "pred": "Stock Split", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1038, "pages": [19, 40, 41, 42, 45], "pred": "545", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1038, "pages": [39, 40, 41, 42, 54], "pred": "34.7", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1038, "pages": [40, 41, 42, 43, 54], "pred": "34.7", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1041, "pages": [31, 36, 38, 61, 88], "pred": "4.79", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1041, "pages": [36, 38, 61, 88, 92], "pred": "4.72", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1042, "pages": [30, 31, 35, 38, 43], "pred": "44.50", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1042, "pages": [31, 35, 36, 38, 88], "pred": "44.53", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1042, "pages": [31, 36, 38, 40, 88], "pred": "44.50", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1043, "pages": [36, 38, 39, 42, 61], "pred": "1.70", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1043, "pages": [38, 39, 45, 61, 62], "pred": "1.70", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1044, "pages": [30, 31, 38, 61, 62], "pred": "0.25", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1044, "pages": [31, 36, 38, 62, 92], "pred": "0.74", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1045, "pages": [30, 38, 60, 61, 62], "pred": "47.93", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1045, "pages": [37, 38, 60, 61, 62], "pred": "49.00", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1046, "pages": [30, 31, 38, 60, 61], "pred": "1.47", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1046, "pages": [31, 36, 38, 61, 92], "pred": "1.14", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1047, "pages": [30, 31, 36, 38, 62], "pred": "0.17", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1047, "pages": [30, 31, 60, 61, 62], "pred": "0.25", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1047, "pages": [30, 38, 60, 61, 62], "pred": "0.25", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1047, "pages": [36, 38, 62, 88, 92], "pred": "0.47", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1048, "pages": [19, 30, 31, 61, 62], "pred": "1.47", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1048, "pages": [19, 31, 36, 38, 62], "pred": "1.47", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1049, "pages": [38, 61, 72, 73, 83], "pred": "6,063", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 1049, "pages": [61, 62, 72, 89, 94], "pred": "6,063", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 1050, "pages": [2, 3, 4, 5, 17], "pred": "['Running', 'NIKE Basketball', 'Jordan Brand', 'Football (Soccer)', 'Training and Sportswear']", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 1050, "pages": [3, 4, 5, 34, 88], "pred": "['Running', 'NIKE Basketball', 'The Jordan Brand', 'Football (Soccer)', 'Training and Sportswear']", "input_tokens": 5153, "image_tokens": 5040}
+{"qid": 1051, "pages": [5, 20, 36, 37, 46], "pred": "39.83", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1052, "pages": [26, 32, 38, 42, 68], "pred": "0.219", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 1052, "pages": [26, 32, 38, 68, 69], "pred": "0.244", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 1052, "pages": [32, 38, 42, 54, 68], "pred": "23.9%", "input_tokens": 5152, "image_tokens": 5040}
+{"qid": 1053, "pages": [28, 36, 40, 43, 49], "pred": "0.174", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1053, "pages": [36, 40, 43, 49, 68], "pred": "0.178", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1054, "pages": [18, 38, 40, 74, 77], "pred": "0.024", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1054, "pages": [36, 38, 40, 43, 49], "pred": "0.224", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1055, "pages": [12, 21, 29, 38, 67], "pred": "24.4%", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1055, "pages": [12, 29, 32, 38, 67], "pred": "24.4%", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1055, "pages": [29, 32, 37, 38, 67], "pred": "24.1%", "input_tokens": 5148, "image_tokens": 5040}
+{"qid": 1056, "pages": [29, 37, 38, 40, 57], "pred": "0.036", "input_tokens": 5155, "image_tokens": 5040}
+{"qid": 1057, "pages": [2, 40, 42, 50, 57], "pred": "0.368", "input_tokens": 5150, "image_tokens": 5040}
+{"qid": 1057, "pages": [40, 42, 50, 57, 74], "pred": "0.346", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1058, "pages": [34, 36, 40, 57, 74], "pred": "2.894", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1058, "pages": [34, 40, 57, 74, 79], "pred": "0.681", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1059, "pages": [25, 39, 43, 66, 67], "pred": "-38.1", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 1059, "pages": [39, 43, 46, 67, 70], "pred": "-48.2", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 1060, "pages": [27, 38, 44, 49, 63], "pred": "['Cost of sales', 'Fulfillment', 'Marketing', 'Technology and content']", "input_tokens": 5158, "image_tokens": 5040}
+{"qid": 1061, "pages": [3, 40, 42, 74, 80], "pred": "through low everyday product pricing and shipping offers", "input_tokens": 5135, "image_tokens": 5040}
+{"qid": 1062, "pages": [14, 37, 40, 48, 49], "pred": "3.0", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1062, "pages": [37, 39, 40, 48, 49], "pred": "3.0", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1064, "pages": [37, 52, 53, 54, 55], "pred": "3362", "input_tokens": 5164, "image_tokens": 5040}
+{"qid": 1066, "pages": [4, 13, 64, 96, 97], "pred": "['not', 'available']", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 1066, "pages": [16, 30, 63, 64, 104], "pred": "['1.47']", "input_tokens": 5156, "image_tokens": 5040}
+{"qid": 1066, "pages": [16, 63, 64, 104, 116], "pred": "['1.47']", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 1067, "pages": [4, 33, 40, 64, 97], "pred": "13%", "input_tokens": 5142, "image_tokens": 5040}
+{"qid": 1067, "pages": [16, 33, 95, 98, 116], "pred": "1.24", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 1067, "pages": [33, 40, 95, 98, 116], "pred": "13%", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 1068, "pages": [33, 40, 77, 78, 99], "pred": "1.47", "input_tokens": 5147, "image_tokens": 5040}
+{"qid": 1069, "pages": [4, 13, 33, 64, 102], "pred": "software subscription model", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1069, "pages": [13, 30, 33, 40, 64], "pred": "software subscription model", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1069, "pages": [13, 33, 40, 42, 64], "pred": "software subscription model", "input_tokens": 5149, "image_tokens": 5040}
+{"qid": 1070, "pages": [22, 23, 26, 27, 51], "pred": "-4.89", "input_tokens": 5165, "image_tokens": 5040}
+{"qid": 1070, "pages": [22, 25, 26, 27, 51], "pred": "-0.94", "input_tokens": 5165, "image_tokens": 5040}
+{"qid": 1071, "pages": [3, 22, 29, 42, 44], "pred": "Operating Activities", "input_tokens": 5160, "image_tokens": 5040}
+{"qid": 1071, "pages": [4, 22, 29, 42, 44], "pred": "Operating Activities", "input_tokens": 5160, "image_tokens": 5040}
+{"qid": 1071, "pages": [5, 22, 29, 42, 44], "pred": "Operating activities", "input_tokens": 5160, "image_tokens": 5040}
+{"qid": 1071, "pages": [22, 29, 42, 66, 69], "pred": "Operating Activities", "input_tokens": 5161, "image_tokens": 5040}
+{"qid": 1072, "pages": [22, 29, 40, 41, 44], "pred": "N/A", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 1072, "pages": [29, 40, 44, 52, 75], "pred": "0.164", "input_tokens": 5159, "image_tokens": 5040}
+{"qid": 1073, "pages": [22, 40, 41, 44, 59], "pred": "0.167", "input_tokens": 5161, "image_tokens": 5040}
+{"qid": 1073, "pages": [22, 40, 41, 59, 61], "pred": "0.174", "input_tokens": 5161, "image_tokens": 5040}
+{"qid": 1074, "pages": [31, 40, 54, 55, 56], "pred": "0.079", "input_tokens": 5162, "image_tokens": 5040}
+{"qid": 1075, "pages": [22, 31, 32, 36, 75], "pred": "0.5", "input_tokens": 5163, "image_tokens": 5040}
+{"qid": 1075, "pages": [22, 32, 44, 56, 69], "pred": "17.0", "input_tokens": 5163, "image_tokens": 5040}
+{"qid": 1076, "pages": [22, 29, 36, 39, 44], "pred": "1874", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 1077, "pages": [5, 32, 39, 45, 50], "pred": "at the lower of cost or net realizable value", "input_tokens": 5138, "image_tokens": 5040}
+{"qid": 1078, "pages": [22, 32, 37, 44, 46], "pred": "1383", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1078, "pages": [22, 32, 37, 44, 69], "pred": "1383", "input_tokens": 5151, "image_tokens": 5040}
+{"qid": 1079, "pages": [22, 32, 39, 44, 69], "pred": "0.171", "input_tokens": 5163, "image_tokens": 5040}
+{"qid": 1080, "pages": [7, 20, 22, 32, 44], "pred": "25%", "input_tokens": 5160, "image_tokens": 5040}
+{"qid": 1081, "pages": [5, 19, 26, 27, 44], "pred": "978", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 1081, "pages": [19, 26, 27, 44, 69], "pred": "978", "input_tokens": 5144, "image_tokens": 5040}
+{"qid": 1082, "pages": [3, 22, 27, 39, 44], "pred": "8802", "input_tokens": 5146, "image_tokens": 5040}
+{"qid": 1083, "pages": [3, 6, 22, 27, 44], "pred": "1.89", "input_tokens": 5143, "image_tokens": 5040}
+{"qid": 1085, "pages": [22, 32, 44, 64, 69], "pred": "21.7", "input_tokens": 5164, "image_tokens": 5040}
+{"qid": 1086, "pages": [22, 32, 36, 44, 69], "pred": "1,874", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 1087, "pages": [7, 39, 49, 57, 126], "pred": "1,577", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 1087, "pages": [7, 39, 57, 60, 126], "pred": "1,577", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 1087, "pages": [7, 49, 57, 59, 126], "pred": "1,577", "input_tokens": 5154, "image_tokens": 5040}
+{"qid": 1088, "pages": [4, 5, 15, 32, 125], "pred": "['Industrial', 'Safety and Graphics', 'Health Care', 'Electronics and Energy', 'Consumer']", "input_tokens": 5157, "image_tokens": 5040}
+{"qid": 1089, "pages": [52, 100, 105, 106, 107], "pred": "15", "input_tokens": 5156, "image_tokens": 5040}
+{"qid": 1089, "pages": [52, 104, 105, 106, 107], "pred": "108", "input_tokens": 5156, "image_tokens": 5040}
+{"qid": 1090, "pages": [5, 14, 41, 58, 64], "pred": "-7.94", "input_tokens": 5161, "image_tokens": 5040}
+{"qid": 1090, "pages": [5, 15, 52, 58, 64], "pred": "-1.79", "input_tokens": 5161, "image_tokens": 5040}
+{"qid": 1090, "pages": [5, 33, 41, 58, 64], "pred": "-7.94", "input_tokens": 5161, "image_tokens": 5040}

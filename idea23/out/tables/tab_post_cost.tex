@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lllrrl}
+\toprule
+  Step & Model & Per & GPU s & Input tokens & Note \\
+  \midrule
+  Read the candidate pages for facts & Qwen3-VL-8B & question & 6.2 & 10,334 & 10.5 pages \\
+  Answer from 5 pages & Qwen3-VL-32B (FP8) & question & 3.3 & 3,221 & -- \\
+  Answer from 5 pages, reasoning first & Qwen3-VL-8B & question & -- & 3,379 & -- \\
+  Answer from 5 pages, reasoning first & Qwen3-VL-32B (FP8) & question & 19.3 & 3,379 & -- \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Per-question cost of the VLM steps on one NVIDIA L40S, from the job logs. Input tokens are the VLM's prompt, almost all of it page images.}
+\label{tab:post_cost}
+\end{table}

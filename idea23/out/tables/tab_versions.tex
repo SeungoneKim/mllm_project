@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+  \textbf{} & \textbf{v0} & \textbf{v1} & \textbf{v2} \\
+  \midrule
+  Multimodal-aware & No & Yes & Yes \\
+  \midrule
+  Retrieval granularity & Page-level & Page-level & Element-level \\
+  Set coverage over needs & over pages & over pages & over the VLM's facts \\
+  Expected evidence form & Not considered & Considered & Considered \\
+  Evidence form detection & No & Yes & Yes \\
+  VLM reads the candidates & No & No & Yes \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Comparison of retrieval pipeline versions. The lower block lists the four parts the v2 ablation takes apart in Table~\ref{tab:idea2_ladder}, in the same order. Set coverage is what separates v0 from top-$k$ and is shared by all three versions; the VLM that reads the retrieved candidates is v2 alone.}
+\label{tab:idea2_pipeline_versions}
+\end{table}

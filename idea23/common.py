@@ -22,8 +22,20 @@ QA_FILE = MMLB / "data" / "train-00000-of-00001.parquet"
 DOC_DIR = MMLB / "documents"
 IDEA1_SCORES = IDEA23.parent / "idea1" / "scores.pkl"  # BM25 page scores (and the original ColQwen2.5 run)
 ANNOTATIONS = IDEA23 / "idea2_data_analysis" / "artifacts" / "annotations.csv"  # partition / composition labels
-OUT = Path(os.environ.get("IDEA23_OUT", IDEA23 / "out"))  # inputs shared by all versions, and the reader's answers
+# The benchmark: mmlb (MMLongBench-Doc, the default) or longdocurl (LongDocURL, Deng et al., ACL 2025: 2,325 questions
+# over 396 PDFs, dengchao/LongDocURL on Hugging Face, apache-2.0). LongDocURL gets its own out/ and cache/ folders, so
+# that nothing of MMLongBench-Doc is overwritten; its BM25 page scores come from bm25_pages.py, not idea1.
+BENCH = os.environ.get("IDEA23_BENCH", "mmlb")
+LDU = Path(os.environ.get("LDU_DIR", "/data/user_data/" + os.environ.get("USER", "") + "/longdocurl"))
+if BENCH == "longdocurl":
+    QA_FILE = LDU / "LongDocURL_public.jsonl"
+    DOC_DIR = LDU / "pdfs"
+OUT = Path(os.environ.get("IDEA23_OUT", IDEA23 / ("out" if BENCH == "mmlb" else f"out_{BENCH}")))  # inputs shared
+#   by all versions, and the reader's answers
 CACHE = Path(os.environ.get("IDEA23_CACHE", IDEA23 / "cache"))  # page and element embeddings, element index
+if BENCH != "mmlb":
+    CACHE = CACHE / BENCH
+    IDEA1_SCORES = OUT / "bm25_pages.pkl"
 VERSION = os.environ.get("IDEA23_VERSION", "v0")  # which pipeline version (versions.py); pipeline.py sets it
 VOUT = OUT / VERSION  # the selections, metrics and analysis of that version
 
@@ -36,7 +48,9 @@ MODALITY = {
     "Table": "Table",
     "Chart": "Chart",
     "Figure": "Figure",
+    "Text": "Text", "Layout": "Layout",  # LongDocURL's labels: Text, Layout, Table, Figure (charts included) and Others (no form)
 }
+LDU_FORMAT = {"String": "Str", "Integer": "Int", "Float": "Float", "List": "List", "None": "None"}
 
 FORMS = ["Text", "Layout", "Table", "Chart", "Figure"]  # evidence forms, in the order of MODALITY
 ELEMENTS = CACHE / "elements"  # segment.py: the evidence elements of each document
@@ -59,14 +73,46 @@ def parse_list(s):
 def page_counts(doc_ids):
     counts = {}
     for d in doc_ids:
+        if not (DOC_DIR / d).exists():  # a BAD_DOCS file left out of the download: 0 pages, so no valid labels
+            counts[d] = 0
+            continue
         with pymupdf.open(DOC_DIR / d) as doc:
             counts[d] = doc.page_count
     return counts
 
 
+def answer_scorer():
+    """An object with score(answer, pred, answer_format): idea5's MMLongBench-Doc scorer, or on LongDocURL its official
+    scorer made binary at 0.5 (score_ldu.Binary)."""
+    if BENCH == "longdocurl":
+        from score_ldu import Binary
+        return Binary
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("idea5_score", IDEA23.parent / "idea5" / "analysis" / "score.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def load_ldu():
+    """LongDocURL in MMLongBench-Doc's columns. qid is the row index of the jsonl; the answer keeps its JSON type in
+    answer_raw (scored by score_ldu.py) and is a string in answer; there are no document types."""
+    rows = [json.loads(l) for l in open(QA_FILE) if l.strip()]
+    df = pd.DataFrame({"doc_id": [r["doc_no"] + ".pdf" for r in rows], "question": [r["question"] for r in rows],
+                       "answer_raw": [r["answer"] for r in rows],
+                       "answer": [r["answer"] if isinstance(r["answer"], str) else repr(r["answer"]) for r in rows],
+                       "answer_format": [LDU_FORMAT.get(r["answer_format"], "Str") for r in rows],
+                       "evidence_pages": [r["evidence_pages"] for r in rows],
+                       "evidence_sources": [[x for x in r["evidence_sources"] if x in MODALITY] for r in rows],
+                       "doc_type": [r["task_tag"] for r in rows], "question_id": [r["question_id"] for r in rows]})
+    df = df.reset_index(names="qid")
+    df.loc[df.answer.isin(["Not answerable", "Fail to answer"]), "answer"] = "Not answerable"
+    return df
+
+
 def load_qa():
-    """All QA rows with parsed labels; qid is the row index of the parquet."""
-    df = pd.read_parquet(QA_FILE).reset_index(names="qid")
+    """All QA rows with parsed labels; qid is the row index of the parquet (of the jsonl for LongDocURL)."""
+    df = load_ldu() if BENCH == "longdocurl" else pd.read_parquet(QA_FILE).reset_index(names="qid")
     df["pages"] = df["evidence_pages"].map(parse_list)
     df["sources"] = df["evidence_sources"].map(parse_list)
     df["mods"] = df["sources"].map(lambda l: tuple(sorted({MODALITY[s] for s in l})))
@@ -106,8 +152,23 @@ def test_questions(df):
 
 
 def read_jsonl(path):
+    """Rows of a JSONL file. NUL bytes are stripped (two processes appending to one file over NFS can leave them
+    before a record) and a line that still does not parse is skipped with a warning."""
     path = Path(path)
-    return [json.loads(l) for l in path.open()] if path.exists() else []
+    if not path.exists():
+        return []
+    rows, bad = [], 0
+    for line in path.open():
+        line = line.replace("\x00", "").strip()
+        if not line:
+            continue
+        try:
+            rows.append(json.loads(line))
+        except ValueError:
+            bad += 1
+    if bad:
+        print(f"warning: {bad} unreadable lines skipped in {path}", flush=True)
+    return rows
 
 
 def zoom(pdf_page):

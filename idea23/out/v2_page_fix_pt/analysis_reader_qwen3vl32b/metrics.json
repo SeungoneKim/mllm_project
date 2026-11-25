@@ -1,0 +1,2370 @@
+{
+ "main": [
+  {
+   "group": "control",
+   "method": "coverage",
+   "k": 3,
+   "n": 453,
+   "answered": 0,
+   "complete": 83.2,
+   "recall": 83.2,
+   "acc": NaN,
+   "score": NaN
+  },
+  {
+   "group": "control",
+   "method": "coverage",
+   "k": 5,
+   "n": 453,
+   "answered": 453,
+   "complete": 87.9,
+   "recall": 87.9,
+   "acc": 60.0,
+   "score": 59.3
+  },
+  {
+   "group": "control",
+   "method": "evidence",
+   "k": 3,
+   "n": 453,
+   "answered": 0,
+   "complete": 87.2,
+   "recall": 87.2,
+   "acc": NaN,
+   "score": NaN
+  },
+  {
+   "group": "control",
+   "method": "evidence",
+   "k": 5,
+   "n": 453,
+   "answered": 453,
+   "complete": 89.4,
+   "recall": 89.4,
+   "acc": 60.5,
+   "score": 59.8
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont",
+   "k": 3,
+   "n": 453,
+   "answered": 0,
+   "complete": 87.2,
+   "recall": 87.2,
+   "acc": NaN,
+   "score": NaN
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont",
+   "k": 5,
+   "n": 453,
+   "answered": 453,
+   "complete": 89.4,
+   "recall": 89.4,
+   "acc": 60.7,
+   "score": 60.0
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "n": 453,
+   "answered": 0,
+   "complete": 87.0,
+   "recall": 87.0,
+   "acc": NaN,
+   "score": NaN
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "n": 453,
+   "answered": 453,
+   "complete": 89.2,
+   "recall": 89.2,
+   "acc": 60.5,
+   "score": 59.8
+  },
+  {
+   "group": "control",
+   "method": "gold",
+   "k": 0,
+   "n": 453,
+   "answered": 453,
+   "complete": 100.0,
+   "recall": 100.0,
+   "acc": 64.0,
+   "score": 63.3
+  },
+  {
+   "group": "control",
+   "method": "topk",
+   "k": 3,
+   "n": 453,
+   "answered": 0,
+   "complete": 82.3,
+   "recall": 82.3,
+   "acc": NaN,
+   "score": NaN
+  },
+  {
+   "group": "control",
+   "method": "topk",
+   "k": 5,
+   "n": 453,
+   "answered": 453,
+   "complete": 87.4,
+   "recall": 87.4,
+   "acc": 60.0,
+   "score": 59.3
+  },
+  {
+   "group": "cross_multi",
+   "method": "coverage",
+   "k": 3,
+   "n": 109,
+   "answered": 2,
+   "complete": 46.8,
+   "recall": 67.5,
+   "acc": 50.0,
+   "score": 50.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "coverage",
+   "k": 5,
+   "n": 109,
+   "answered": 109,
+   "complete": 64.2,
+   "recall": 79.4,
+   "acc": 34.9,
+   "score": 34.8
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence",
+   "k": 3,
+   "n": 109,
+   "answered": 3,
+   "complete": 54.1,
+   "recall": 74.1,
+   "acc": 100.0,
+   "score": 100.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence",
+   "k": 5,
+   "n": 109,
+   "answered": 109,
+   "complete": 69.7,
+   "recall": 83.4,
+   "acc": 37.6,
+   "score": 37.6
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont",
+   "k": 3,
+   "n": 109,
+   "answered": 3,
+   "complete": 56.0,
+   "recall": 75.2,
+   "acc": 100.0,
+   "score": 100.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont",
+   "k": 5,
+   "n": 109,
+   "answered": 109,
+   "complete": 70.6,
+   "recall": 83.9,
+   "acc": 38.5,
+   "score": 38.5
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "n": 109,
+   "answered": 3,
+   "complete": 56.0,
+   "recall": 75.7,
+   "acc": 100.0,
+   "score": 100.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "n": 109,
+   "answered": 109,
+   "complete": 70.6,
+   "recall": 84.4,
+   "acc": 38.5,
+   "score": 38.5
+  },
+  {
+   "group": "cross_multi",
+   "method": "gold",
+   "k": 0,
+   "n": 109,
+   "answered": 109,
+   "complete": 100.0,
+   "recall": 100.0,
+   "acc": 45.9,
+   "score": 45.8
+  },
+  {
+   "group": "cross_multi",
+   "method": "topk",
+   "k": 3,
+   "n": 109,
+   "answered": 2,
+   "complete": 46.8,
+   "recall": 67.5,
+   "acc": 50.0,
+   "score": 50.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "topk",
+   "k": 5,
+   "n": 109,
+   "answered": 109,
+   "complete": 62.4,
+   "recall": 78.0,
+   "acc": 33.0,
+   "score": 33.0
+  },
+  {
+   "group": "multi",
+   "method": "coverage",
+   "k": 3,
+   "n": 310,
+   "answered": 7,
+   "complete": 41.3,
+   "recall": 60.9,
+   "acc": 57.1,
+   "score": 57.1
+  },
+  {
+   "group": "multi",
+   "method": "coverage",
+   "k": 5,
+   "n": 310,
+   "answered": 310,
+   "complete": 55.5,
+   "recall": 73.0,
+   "acc": 33.2,
+   "score": 32.9
+  },
+  {
+   "group": "multi",
+   "method": "evidence",
+   "k": 3,
+   "n": 310,
+   "answered": 10,
+   "complete": 46.1,
+   "recall": 66.8,
+   "acc": 50.0,
+   "score": 46.5
+  },
+  {
+   "group": "multi",
+   "method": "evidence",
+   "k": 5,
+   "n": 310,
+   "answered": 310,
+   "complete": 60.3,
+   "recall": 75.7,
+   "acc": 37.1,
+   "score": 36.7
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont",
+   "k": 3,
+   "n": 310,
+   "answered": 10,
+   "complete": 47.7,
+   "recall": 67.8,
+   "acc": 50.0,
+   "score": 46.5
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont",
+   "k": 5,
+   "n": 310,
+   "answered": 310,
+   "complete": 61.6,
+   "recall": 76.3,
+   "acc": 37.4,
+   "score": 37.0
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "n": 310,
+   "answered": 10,
+   "complete": 48.7,
+   "recall": 68.6,
+   "acc": 50.0,
+   "score": 46.5
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "n": 310,
+   "answered": 310,
+   "complete": 62.6,
+   "recall": 77.1,
+   "acc": 37.7,
+   "score": 37.4
+  },
+  {
+   "group": "multi",
+   "method": "gold",
+   "k": 0,
+   "n": 310,
+   "answered": 310,
+   "complete": 100.0,
+   "recall": 100.0,
+   "acc": 41.6,
+   "score": 41.0
+  },
+  {
+   "group": "multi",
+   "method": "topk",
+   "k": 3,
+   "n": 310,
+   "answered": 7,
+   "complete": 39.7,
+   "recall": 60.0,
+   "acc": 57.1,
+   "score": 57.1
+  },
+  {
+   "group": "multi",
+   "method": "topk",
+   "k": 5,
+   "n": 310,
+   "answered": 310,
+   "complete": 53.5,
+   "recall": 71.9,
+   "acc": 31.9,
+   "score": 31.6
+  },
+  {
+   "group": "same_mod",
+   "method": "coverage",
+   "k": 3,
+   "n": 201,
+   "answered": 5,
+   "complete": 38.3,
+   "recall": 57.3,
+   "acc": 60.0,
+   "score": 60.0
+  },
+  {
+   "group": "same_mod",
+   "method": "coverage",
+   "k": 5,
+   "n": 201,
+   "answered": 201,
+   "complete": 50.7,
+   "recall": 69.5,
+   "acc": 32.3,
+   "score": 31.9
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence",
+   "k": 3,
+   "n": 201,
+   "answered": 7,
+   "complete": 41.8,
+   "recall": 62.9,
+   "acc": 28.6,
+   "score": 23.6
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence",
+   "k": 5,
+   "n": 201,
+   "answered": 201,
+   "complete": 55.2,
+   "recall": 71.5,
+   "acc": 36.8,
+   "score": 36.2
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont",
+   "k": 3,
+   "n": 201,
+   "answered": 7,
+   "complete": 43.3,
+   "recall": 63.8,
+   "acc": 28.6,
+   "score": 23.6
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont",
+   "k": 5,
+   "n": 201,
+   "answered": 201,
+   "complete": 56.7,
+   "recall": 72.2,
+   "acc": 36.8,
+   "score": 36.2
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "n": 201,
+   "answered": 7,
+   "complete": 44.8,
+   "recall": 64.8,
+   "acc": 28.6,
+   "score": 23.6
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "n": 201,
+   "answered": 201,
+   "complete": 58.2,
+   "recall": 73.2,
+   "acc": 37.3,
+   "score": 36.7
+  },
+  {
+   "group": "same_mod",
+   "method": "gold",
+   "k": 0,
+   "n": 201,
+   "answered": 201,
+   "complete": 100.0,
+   "recall": 100.0,
+   "acc": 39.3,
+   "score": 38.5
+  },
+  {
+   "group": "same_mod",
+   "method": "topk",
+   "k": 3,
+   "n": 201,
+   "answered": 5,
+   "complete": 35.8,
+   "recall": 55.9,
+   "acc": 60.0,
+   "score": 60.0
+  },
+  {
+   "group": "same_mod",
+   "method": "topk",
+   "k": 5,
+   "n": 201,
+   "answered": 201,
+   "complete": 48.8,
+   "recall": 68.6,
+   "acc": 31.3,
+   "score": 30.9
+  }
+ ],
+ "paired": [
+  {
+   "group": "multi",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 0,
+   "answer_p": 0.125,
+   "complete_wins": 6,
+   "complete_losses": 0,
+   "complete_p": 0.0312
+  },
+  {
+   "group": "multi",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 24,
+   "answer_losses": 8,
+   "answer_p": 0.007,
+   "complete_wins": 29,
+   "complete_losses": 8,
+   "complete_p": 0.0008
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 25,
+   "answer_losses": 8,
+   "answer_p": 0.0046,
+   "complete_wins": 34,
+   "complete_losses": 9,
+   "complete_p": 0.0002
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 25,
+   "answer_losses": 7,
+   "answer_p": 0.0021,
+   "complete_wins": 36,
+   "complete_losses": 8,
+   "complete_p": 0.0
+  },
+  {
+   "group": "multi",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 46,
+   "answer_losses": 16,
+   "answer_p": 0.0002,
+   "complete_wins": 144,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "same_mod",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 2,
+   "answer_losses": 0,
+   "answer_p": 0.5,
+   "complete_wins": 4,
+   "complete_losses": 0,
+   "complete_p": 0.125
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 15,
+   "answer_losses": 4,
+   "answer_p": 0.0192,
+   "complete_wins": 19,
+   "complete_losses": 6,
+   "complete_p": 0.0146
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 15,
+   "answer_losses": 4,
+   "answer_p": 0.0192,
+   "complete_wins": 23,
+   "complete_losses": 7,
+   "complete_p": 0.0052
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 16,
+   "answer_losses": 4,
+   "answer_p": 0.0118,
+   "complete_wins": 25,
+   "complete_losses": 6,
+   "complete_p": 0.0009
+  },
+  {
+   "group": "same_mod",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 27,
+   "answer_losses": 11,
+   "answer_p": 0.0139,
+   "complete_wins": 103,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 2,
+   "answer_losses": 0,
+   "answer_p": 0.5,
+   "complete_wins": 2,
+   "complete_losses": 0,
+   "complete_p": 0.5
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 9,
+   "answer_losses": 4,
+   "answer_p": 0.2668,
+   "complete_wins": 10,
+   "complete_losses": 2,
+   "complete_p": 0.0386
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 10,
+   "answer_losses": 4,
+   "answer_p": 0.1796,
+   "complete_wins": 11,
+   "complete_losses": 2,
+   "complete_p": 0.0225
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 9,
+   "answer_losses": 3,
+   "answer_p": 0.146,
+   "complete_wins": 11,
+   "complete_losses": 2,
+   "complete_p": 0.0225
+  },
+  {
+   "group": "cross_multi",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 19,
+   "answer_losses": 5,
+   "answer_p": 0.0066,
+   "complete_wins": 41,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "control",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 2,
+   "complete_losses": 0,
+   "complete_p": 0.5
+  },
+  {
+   "group": "control",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 10,
+   "answer_losses": 8,
+   "answer_p": 0.8145,
+   "complete_wins": 18,
+   "complete_losses": 9,
+   "complete_p": 0.1221
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 11,
+   "answer_losses": 8,
+   "answer_p": 0.6476,
+   "complete_wins": 18,
+   "complete_losses": 9,
+   "complete_p": 0.1221
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 11,
+   "answer_losses": 9,
+   "answer_p": 0.8238,
+   "complete_wins": 18,
+   "complete_losses": 10,
+   "complete_p": 0.1849
+  },
+  {
+   "group": "control",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 40,
+   "answer_losses": 22,
+   "answer_p": 0.03,
+   "complete_wins": 57,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  }
+ ],
+ "paired_evidence": [
+  {
+   "group": "multi",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 24,
+   "answer_p": 0.007,
+   "complete_wins": 8,
+   "complete_losses": 29,
+   "complete_p": 0.0008
+  },
+  {
+   "group": "multi",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 20,
+   "answer_p": 0.0357,
+   "complete_wins": 8,
+   "complete_losses": 23,
+   "complete_p": 0.0107
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 1,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 5,
+   "complete_losses": 1,
+   "complete_p": 0.2188
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 2,
+   "answer_p": 0.6875,
+   "complete_wins": 8,
+   "complete_losses": 1,
+   "complete_p": 0.0391
+  },
+  {
+   "group": "multi",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 32,
+   "answer_losses": 18,
+   "answer_p": 0.0649,
+   "complete_wins": 123,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "same_mod",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 15,
+   "answer_p": 0.0192,
+   "complete_wins": 6,
+   "complete_losses": 19,
+   "complete_p": 0.0146
+  },
+  {
+   "group": "same_mod",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 13,
+   "answer_p": 0.049,
+   "complete_wins": 6,
+   "complete_losses": 15,
+   "complete_p": 0.0784
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 4,
+   "complete_losses": 1,
+   "complete_p": 0.375
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 3,
+   "answer_losses": 2,
+   "answer_p": 1.0,
+   "complete_wins": 7,
+   "complete_losses": 1,
+   "complete_p": 0.0703
+  },
+  {
+   "group": "same_mod",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 17,
+   "answer_losses": 12,
+   "answer_p": 0.4583,
+   "complete_wins": 90,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 9,
+   "answer_p": 0.2668,
+   "complete_wins": 2,
+   "complete_losses": 10,
+   "complete_p": 0.0386
+  },
+  {
+   "group": "cross_multi",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 7,
+   "answer_p": 0.5488,
+   "complete_wins": 2,
+   "complete_losses": 8,
+   "complete_p": 0.1094
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 1,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 1,
+   "complete_losses": 0,
+   "complete_p": 1.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 1,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 1,
+   "complete_losses": 0,
+   "complete_p": 1.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 15,
+   "answer_losses": 6,
+   "answer_p": 0.0784,
+   "complete_wins": 33,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "control",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 10,
+   "answer_p": 0.8145,
+   "complete_wins": 9,
+   "complete_losses": 18,
+   "complete_p": 0.1221
+  },
+  {
+   "group": "control",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 10,
+   "answer_p": 0.8145,
+   "complete_wins": 10,
+   "complete_losses": 17,
+   "complete_p": 0.2478
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont",
+   "k": 5,
+   "answer_wins": 1,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 0,
+   "complete_losses": 0,
+   "complete_p": 1.0
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 2,
+   "answer_losses": 2,
+   "answer_p": 1.0,
+   "complete_wins": 0,
+   "complete_losses": 1,
+   "complete_p": 1.0
+  },
+  {
+   "group": "control",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 41,
+   "answer_losses": 25,
+   "answer_p": 0.064,
+   "complete_wins": 48,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  }
+ ],
+ "paired_evidence_cont": [
+  {
+   "group": "multi",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 25,
+   "answer_p": 0.0046,
+   "complete_wins": 9,
+   "complete_losses": 34,
+   "complete_p": 0.0002
+  },
+  {
+   "group": "multi",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 21,
+   "answer_p": 0.0241,
+   "complete_wins": 9,
+   "complete_losses": 28,
+   "complete_p": 0.0026
+  },
+  {
+   "group": "multi",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 0,
+   "answer_losses": 1,
+   "answer_p": 1.0,
+   "complete_wins": 1,
+   "complete_losses": 5,
+   "complete_p": 0.2188
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 3,
+   "answer_p": 1.0,
+   "complete_wins": 4,
+   "complete_losses": 1,
+   "complete_p": 0.375
+  },
+  {
+   "group": "multi",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 31,
+   "answer_losses": 18,
+   "answer_p": 0.0854,
+   "complete_wins": 119,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "same_mod",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 15,
+   "answer_p": 0.0192,
+   "complete_wins": 7,
+   "complete_losses": 23,
+   "complete_p": 0.0052
+  },
+  {
+   "group": "same_mod",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 13,
+   "answer_p": 0.049,
+   "complete_wins": 7,
+   "complete_losses": 19,
+   "complete_p": 0.029
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 1,
+   "complete_losses": 4,
+   "complete_p": 0.375
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 3,
+   "answer_losses": 2,
+   "answer_p": 1.0,
+   "complete_wins": 4,
+   "complete_losses": 1,
+   "complete_p": 0.375
+  },
+  {
+   "group": "same_mod",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 17,
+   "answer_losses": 12,
+   "answer_p": 0.4583,
+   "complete_wins": 87,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 10,
+   "answer_p": 0.1796,
+   "complete_wins": 2,
+   "complete_losses": 11,
+   "complete_p": 0.0225
+  },
+  {
+   "group": "cross_multi",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 8,
+   "answer_p": 0.3877,
+   "complete_wins": 2,
+   "complete_losses": 9,
+   "complete_p": 0.0654
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 0,
+   "answer_losses": 1,
+   "answer_p": 1.0,
+   "complete_wins": 0,
+   "complete_losses": 1,
+   "complete_p": 1.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 1,
+   "answer_losses": 1,
+   "answer_p": 1.0,
+   "complete_wins": 0,
+   "complete_losses": 0,
+   "complete_p": 1.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 14,
+   "answer_losses": 6,
+   "answer_p": 0.1153,
+   "complete_wins": 32,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "control",
+   "method": "topk",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 11,
+   "answer_p": 0.6476,
+   "complete_wins": 9,
+   "complete_losses": 18,
+   "complete_p": 0.1221
+  },
+  {
+   "group": "control",
+   "method": "coverage",
+   "k": 5,
+   "answer_wins": 8,
+   "answer_losses": 11,
+   "answer_p": 0.6476,
+   "complete_wins": 10,
+   "complete_losses": 17,
+   "complete_p": 0.2478
+  },
+  {
+   "group": "control",
+   "method": "evidence",
+   "k": 5,
+   "answer_wins": 0,
+   "answer_losses": 1,
+   "answer_p": 1.0,
+   "complete_wins": 0,
+   "complete_losses": 0,
+   "complete_p": 1.0
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont_tab0.25",
+   "k": 5,
+   "answer_wins": 1,
+   "answer_losses": 2,
+   "answer_p": 1.0,
+   "complete_wins": 0,
+   "complete_losses": 1,
+   "complete_p": 1.0
+  },
+  {
+   "group": "control",
+   "method": "gold",
+   "k": 5,
+   "answer_wins": 40,
+   "answer_losses": 25,
+   "answer_p": 0.0817,
+   "complete_wins": 48,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  }
+ ],
+ "paired_vs_v2_evidence": [
+  {
+   "group": "control",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 12,
+   "complete_losses": 6,
+   "complete_p": 0.2379
+  },
+  {
+   "group": "cross_multi",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 9,
+   "complete_losses": 6,
+   "complete_p": 0.6072
+  },
+  {
+   "group": "multi",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 25,
+   "complete_losses": 13,
+   "complete_p": 0.073
+  },
+  {
+   "group": "same_mod",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 16,
+   "complete_losses": 7,
+   "complete_p": 0.0931
+  },
+  {
+   "group": "control",
+   "k": 5,
+   "answer_wins": 1,
+   "answer_losses": 7,
+   "answer_p": 0.0703,
+   "complete_wins": 9,
+   "complete_losses": 4,
+   "complete_p": 0.2668
+  },
+  {
+   "group": "cross_multi",
+   "k": 5,
+   "answer_wins": 2,
+   "answer_losses": 1,
+   "answer_p": 1.0,
+   "complete_wins": 6,
+   "complete_losses": 1,
+   "complete_p": 0.125
+  },
+  {
+   "group": "multi",
+   "k": 5,
+   "answer_wins": 4,
+   "answer_losses": 2,
+   "answer_p": 0.6875,
+   "complete_wins": 24,
+   "complete_losses": 4,
+   "complete_p": 0.0002
+  },
+  {
+   "group": "same_mod",
+   "k": 5,
+   "answer_wins": 2,
+   "answer_losses": 1,
+   "answer_p": 1.0,
+   "complete_wins": 18,
+   "complete_losses": 3,
+   "complete_p": 0.0015
+  }
+ ],
+ "paired_k3": [
+  {
+   "group": "multi",
+   "method": "coverage",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 10,
+   "complete_losses": 5,
+   "complete_p": 0.3018
+  },
+  {
+   "group": "multi",
+   "method": "evidence",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 38,
+   "complete_losses": 18,
+   "complete_p": 0.0105
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 42,
+   "complete_losses": 17,
+   "complete_p": 0.0015
+  },
+  {
+   "group": "multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 46,
+   "complete_losses": 18,
+   "complete_p": 0.0006
+  },
+  {
+   "group": "multi",
+   "method": "gold",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 187,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "same_mod",
+   "method": "coverage",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 7,
+   "complete_losses": 2,
+   "complete_p": 0.1797
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 20,
+   "complete_losses": 8,
+   "complete_p": 0.0357
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 23,
+   "complete_losses": 8,
+   "complete_p": 0.0107
+  },
+  {
+   "group": "same_mod",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 26,
+   "complete_losses": 8,
+   "complete_p": 0.0029
+  },
+  {
+   "group": "same_mod",
+   "method": "gold",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 129,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "coverage",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 3,
+   "complete_losses": 3,
+   "complete_p": 1.0
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 18,
+   "complete_losses": 10,
+   "complete_p": 0.1849
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 19,
+   "complete_losses": 9,
+   "complete_p": 0.0872
+  },
+  {
+   "group": "cross_multi",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 20,
+   "complete_losses": 10,
+   "complete_p": 0.0987
+  },
+  {
+   "group": "cross_multi",
+   "method": "gold",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 58,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  },
+  {
+   "group": "control",
+   "method": "coverage",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 4,
+   "complete_losses": 0,
+   "complete_p": 0.125
+  },
+  {
+   "group": "control",
+   "method": "evidence",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 33,
+   "complete_losses": 11,
+   "complete_p": 0.0013
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 33,
+   "complete_losses": 11,
+   "complete_p": 0.0013
+  },
+  {
+   "group": "control",
+   "method": "evidence_cont_tab0.25",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 33,
+   "complete_losses": 12,
+   "complete_p": 0.0025
+  },
+  {
+   "group": "control",
+   "method": "gold",
+   "k": 3,
+   "answer_wins": 0,
+   "answer_losses": 0,
+   "answer_p": 1.0,
+   "complete_wins": 80,
+   "complete_losses": 0,
+   "complete_p": 0.0
+  }
+ ],
+ "failure_topk": [
+  {
+   "outcome": "complete",
+   "n": 166,
+   "correct": 79,
+   "wrong": 87,
+   "wrong_fixed_by_gold": 14
+  },
+  {
+   "outcome": "partial",
+   "n": 111,
+   "correct": 16,
+   "wrong": 95,
+   "wrong_fixed_by_gold": 25
+  },
+  {
+   "outcome": "none",
+   "n": 33,
+   "correct": 4,
+   "wrong": 29,
+   "wrong_fixed_by_gold": 7
+  }
+ ],
+ "failure_evidence_cont_tab0.25": [
+  {
+   "outcome": "complete",
+   "n": 194,
+   "correct": 94,
+   "wrong": 100,
+   "wrong_fixed_by_gold": 15
+  },
+  {
+   "outcome": "partial",
+   "n": 87,
+   "correct": 19,
+   "wrong": 68,
+   "wrong_fixed_by_gold": 11
+  },
+  {
+   "outcome": "none",
+   "n": 29,
+   "correct": 4,
+   "wrong": 25,
+   "wrong_fixed_by_gold": 4
+  }
+ ],
+ "by_stratum": {
+  "n": {
+   "same_mod": 201,
+   "cross_multi": 109
+  },
+  "topk complete": {
+   "same_mod": 48.8,
+   "cross_multi": 62.4
+  },
+  "topk acc": {
+   "same_mod": 31.3,
+   "cross_multi": 33.0
+  },
+  "coverage complete": {
+   "same_mod": 50.7,
+   "cross_multi": 64.2
+  },
+  "coverage acc": {
+   "same_mod": 32.3,
+   "cross_multi": 34.9
+  },
+  "evidence_cont_tab0.25 complete": {
+   "same_mod": 58.2,
+   "cross_multi": 70.6
+  },
+  "evidence_cont_tab0.25 acc": {
+   "same_mod": 37.3,
+   "cross_multi": 38.5
+  },
+  "gold acc": {
+   "same_mod": 39.3,
+   "cross_multi": 45.9
+  }
+ },
+ "by_needs": {
+  "n": {
+   "1": 173,
+   "2": 117,
+   "3": 20
+  },
+  "topk complete": {
+   "1": 43.9,
+   "2": 67.5,
+   "3": 55.0
+  },
+  "topk acc": {
+   "1": 27.7,
+   "2": 35.9,
+   "3": 45.0
+  },
+  "coverage complete": {
+   "1": 43.9,
+   "2": 71.8,
+   "3": 60.0
+  },
+  "coverage acc": {
+   "1": 27.7,
+   "2": 38.5,
+   "3": 50.0
+  },
+  "evidence_cont_tab0.25 complete": {
+   "1": 50.9,
+   "2": 78.6,
+   "3": 70.0
+  },
+  "evidence_cont_tab0.25 acc": {
+   "1": 34.1,
+   "2": 39.3,
+   "3": 60.0
+  },
+  "gold acc": {
+   "1": 34.7,
+   "2": 51.3,
+   "3": 45.0
+  }
+ },
+ "by_qtype": {
+  "n": {
+   "count": 125,
+   "lookup": 86,
+   "list": 53,
+   "compare/compute": 46
+  },
+  "topk complete": {
+   "count": 48.8,
+   "lookup": 55.8,
+   "list": 58.5,
+   "compare/compute": 56.5
+  },
+  "topk acc": {
+   "count": 26.4,
+   "lookup": 41.9,
+   "list": 37.7,
+   "compare/compute": 21.7
+  },
+  "coverage complete": {
+   "count": 51.2,
+   "lookup": 57.0,
+   "list": 60.4,
+   "compare/compute": 58.7
+  },
+  "coverage acc": {
+   "count": 27.2,
+   "lookup": 43.0,
+   "list": 39.6,
+   "compare/compute": 23.9
+  },
+  "evidence_cont_tab0.25 complete": {
+   "count": 59.2,
+   "lookup": 65.1,
+   "list": 66.0,
+   "compare/compute": 63.0
+  },
+  "evidence_cont_tab0.25 acc": {
+   "count": 29.6,
+   "lookup": 48.8,
+   "list": 50.9,
+   "compare/compute": 23.9
+  },
+  "gold acc": {
+   "count": 33.6,
+   "lookup": 50.0,
+   "list": 56.6,
+   "compare/compute": 30.4
+  }
+ },
+ "by_gap": {
+  "n": {
+   "adjacent": 143,
+   "gap >=5": 88,
+   "gap 2-4": 79
+  },
+  "topk complete": {
+   "adjacent": 64.3,
+   "gap >=5": 38.6,
+   "gap 2-4": 50.6
+  },
+  "topk acc": {
+   "adjacent": 37.8,
+   "gap >=5": 25.0,
+   "gap 2-4": 29.1
+  },
+  "coverage complete": {
+   "adjacent": 67.1,
+   "gap >=5": 39.8,
+   "gap 2-4": 51.9
+  },
+  "coverage acc": {
+   "adjacent": 39.9,
+   "gap >=5": 25.0,
+   "gap 2-4": 30.4
+  },
+  "evidence_cont_tab0.25 complete": {
+   "adjacent": 72.7,
+   "gap >=5": 47.7,
+   "gap 2-4": 60.8
+  },
+  "evidence_cont_tab0.25 acc": {
+   "adjacent": 46.9,
+   "gap >=5": 29.5,
+   "gap 2-4": 30.4
+  },
+  "gold acc": {
+   "adjacent": 45.5,
+   "gap >=5": 35.2,
+   "gap 2-4": 41.8
+  }
+ },
+ "by_n_gold": {
+  "n": {
+   "2": 235,
+   "3": 40,
+   "4": 21,
+   "5": 14
+  },
+  "topk complete": {
+   "2": 63.8,
+   "3": 35.0,
+   "4": 9.5,
+   "5": 0.0
+  },
+  "topk acc": {
+   "2": 34.0,
+   "3": 37.5,
+   "4": 9.5,
+   "5": 14.3
+  },
+  "coverage complete": {
+   "2": 66.4,
+   "3": 35.0,
+   "4": 9.5,
+   "5": 0.0
+  },
+  "coverage acc": {
+   "2": 35.7,
+   "3": 37.5,
+   "4": 9.5,
+   "5": 14.3
+  },
+  "evidence_cont_tab0.25 complete": {
+   "2": 72.3,
+   "3": 52.5,
+   "4": 14.3,
+   "5": 0.0
+  },
+  "evidence_cont_tab0.25 acc": {
+   "2": 38.3,
+   "3": 52.5,
+   "4": 19.0,
+   "5": 14.3
+  },
+  "gold acc": {
+   "2": 41.7,
+   "3": 47.5,
+   "4": 38.1,
+   "5": 28.6
+  }
+ },
+ "by_combo": {
+  "n": {
+   "Table": 64,
+   "Figure": 59,
+   "Text": 41,
+   "Chart": 27,
+   "other": 25,
+   "Chart + Text": 21,
+   "Table + Text": 17,
+   "Figure + Layout": 15,
+   "Figure + Text": 11,
+   "Layout": 10,
+   "Layout + Text": 9,
+   "Chart + Table + Text": 6,
+   "Figure + Table": 5
+  },
+  "topk complete": {
+   "Table": 35.9,
+   "Figure": 49.2,
+   "Text": 56.1,
+   "Chart": 63.0,
+   "other": 48.0,
+   "Chart + Text": 52.4,
+   "Table + Text": 70.6,
+   "Figure + Layout": 73.3,
+   "Figure + Text": 90.9,
+   "Layout": 60.0,
+   "Layout + Text": 55.6,
+   "Chart + Table + Text": 33.3,
+   "Figure + Table": 100.0
+  },
+  "topk acc": {
+   "Table": 18.8,
+   "Figure": 37.3,
+   "Text": 39.0,
+   "Chart": 29.6,
+   "other": 28.0,
+   "Chart + Text": 19.0,
+   "Table + Text": 29.4,
+   "Figure + Layout": 40.0,
+   "Figure + Text": 72.7,
+   "Layout": 50.0,
+   "Layout + Text": 44.4,
+   "Chart + Table + Text": 16.7,
+   "Figure + Table": 20.0
+  },
+  "coverage complete": {
+   "Table": 37.5,
+   "Figure": 50.8,
+   "Text": 58.5,
+   "Chart": 66.7,
+   "other": 48.0,
+   "Chart + Text": 52.4,
+   "Table + Text": 70.6,
+   "Figure + Layout": 73.3,
+   "Figure + Text": 90.9,
+   "Layout": 60.0,
+   "Layout + Text": 66.7,
+   "Chart + Table + Text": 50.0,
+   "Figure + Table": 100.0
+  },
+  "coverage acc": {
+   "Table": 20.3,
+   "Figure": 37.3,
+   "Text": 41.5,
+   "Chart": 29.6,
+   "other": 28.0,
+   "Chart + Text": 19.0,
+   "Table + Text": 29.4,
+   "Figure + Layout": 40.0,
+   "Figure + Text": 72.7,
+   "Layout": 50.0,
+   "Layout + Text": 55.6,
+   "Chart + Table + Text": 33.3,
+   "Figure + Table": 20.0
+  },
+  "evidence_cont_tab0.25 complete": {
+   "Table": 51.6,
+   "Figure": 54.2,
+   "Text": 61.0,
+   "Chart": 77.8,
+   "other": 64.0,
+   "Chart + Text": 52.4,
+   "Table + Text": 76.5,
+   "Figure + Layout": 73.3,
+   "Figure + Text": 90.9,
+   "Layout": 60.0,
+   "Layout + Text": 77.8,
+   "Chart + Table + Text": 66.7,
+   "Figure + Table": 100.0
+  },
+  "evidence_cont_tab0.25 acc": {
+   "Table": 23.4,
+   "Figure": 39.0,
+   "Text": 51.2,
+   "Chart": 37.0,
+   "other": 28.0,
+   "Chart + Text": 28.6,
+   "Table + Text": 35.3,
+   "Figure + Layout": 46.7,
+   "Figure + Text": 81.8,
+   "Layout": 60.0,
+   "Layout + Text": 44.4,
+   "Chart + Table + Text": 33.3,
+   "Figure + Table": 20.0
+  },
+  "gold acc": {
+   "Table": 20.3,
+   "Figure": 40.7,
+   "Text": 53.7,
+   "Chart": 44.4,
+   "other": 40.0,
+   "Chart + Text": 33.3,
+   "Table + Text": 41.2,
+   "Figure + Layout": 60.0,
+   "Figure + Text": 72.7,
+   "Layout": 80.0,
+   "Layout + Text": 55.6,
+   "Chart + Table + Text": 33.3,
+   "Figure + Table": 40.0
+  }
+ },
+ "by_answer_format": {
+  "n": {
+   "Int": 128,
+   "Float": 63,
+   "List": 62,
+   "Str": 57
+  },
+  "topk complete": {
+   "Int": 53.1,
+   "Float": 38.1,
+   "List": 54.8,
+   "Str": 70.2
+  },
+  "topk acc": {
+   "Int": 25.8,
+   "Float": 14.3,
+   "List": 37.1,
+   "Str": 59.6
+  },
+  "coverage complete": {
+   "Int": 53.9,
+   "Float": 42.9,
+   "List": 58.1,
+   "Str": 70.2
+  },
+  "coverage acc": {
+   "Int": 25.8,
+   "Float": 17.5,
+   "List": 40.3,
+   "Str": 59.6
+  },
+  "evidence_cont_tab0.25 complete": {
+   "Int": 59.4,
+   "Float": 52.4,
+   "List": 67.7,
+   "Str": 75.4
+  },
+  "evidence_cont_tab0.25 acc": {
+   "Int": 27.3,
+   "Float": 23.8,
+   "List": 50.0,
+   "Str": 63.2
+  },
+  "gold acc": {
+   "Int": 32.0,
+   "Float": 22.2,
+   "List": 56.5,
+   "Str": 68.4
+  }
+ },
+ "by_doc_type": {
+  "n": {
+   "Research report / Introduction": 85,
+   "Academic paper": 62,
+   "Financial report": 43,
+   "Tutorial/Workshop": 40,
+   "Guidebook": 38,
+   "Brochure": 26,
+   "Administration/Industry file": 16
+  },
+  "topk complete": {
+   "Research report / Introduction": 55.3,
+   "Academic paper": 56.5,
+   "Financial report": 32.6,
+   "Tutorial/Workshop": 60.0,
+   "Guidebook": 65.8,
+   "Brochure": 50.0,
+   "Administration/Industry file": 50.0
+  },
+  "topk acc": {
+   "Research report / Introduction": 29.4,
+   "Academic paper": 27.4,
+   "Financial report": 11.6,
+   "Tutorial/Workshop": 60.0,
+   "Guidebook": 52.6,
+   "Brochure": 15.4,
+   "Administration/Industry file": 25.0
+  },
+  "coverage complete": {
+   "Research report / Introduction": 58.8,
+   "Academic paper": 59.7,
+   "Financial report": 32.6,
+   "Tutorial/Workshop": 60.0,
+   "Guidebook": 65.8,
+   "Brochure": 53.8,
+   "Administration/Industry file": 50.0
+  },
+  "coverage acc": {
+   "Research report / Introduction": 31.8,
+   "Academic paper": 29.0,
+   "Financial report": 11.6,
+   "Tutorial/Workshop": 60.0,
+   "Guidebook": 52.6,
+   "Brochure": 19.2,
+   "Administration/Industry file": 25.0
+  },
+  "evidence_cont_tab0.25 complete": {
+   "Research report / Introduction": 67.1,
+   "Academic paper": 69.4,
+   "Financial report": 39.5,
+   "Tutorial/Workshop": 65.0,
+   "Guidebook": 71.1,
+   "Brochure": 53.8,
+   "Administration/Industry file": 62.5
+  },
+  "evidence_cont_tab0.25 acc": {
+   "Research report / Introduction": 38.8,
+   "Academic paper": 32.3,
+   "Financial report": 14.0,
+   "Tutorial/Workshop": 62.5,
+   "Guidebook": 50.0,
+   "Brochure": 26.9,
+   "Administration/Industry file": 43.8
+  },
+  "gold acc": {
+   "Research report / Introduction": 41.2,
+   "Academic paper": 37.1,
+   "Financial report": 11.6,
+   "Tutorial/Workshop": 75.0,
+   "Guidebook": 50.0,
+   "Brochure": 38.5,
+   "Administration/Industry file": 43.8
+  }
+ },
+ "reasoning": [
+  {
+   "method": "topk",
+   "n": 310.0,
+   "short answer acc": 31.9,
+   "reasoning acc": 44.2,
+   "reasoning wins": 56.0,
+   "reasoning losses": 18.0
+  },
+  {
+   "method": "coverage",
+   "n": 310.0,
+   "short answer acc": 33.2,
+   "reasoning acc": 45.8,
+   "reasoning wins": 55.0,
+   "reasoning losses": 16.0
+  },
+  {
+   "method": "evidence",
+   "n": 310.0,
+   "short answer acc": 37.1,
+   "reasoning acc": 49.0,
+   "reasoning wins": 56.0,
+   "reasoning losses": 19.0
+  },
+  {
+   "method": "evidence_cont_tab0.25",
+   "n": 310.0,
+   "short answer acc": 37.7,
+   "reasoning acc": 50.3,
+   "reasoning wins": 57.0,
+   "reasoning losses": 18.0
+  },
+  {
+   "method": "gold",
+   "n": 310.0,
+   "short answer acc": 41.6,
+   "reasoning acc": 56.5,
+   "reasoning wins": 57.0,
+   "reasoning losses": 11.0
+  }
+ ],
+ "reasoning_by_outcome": [
+  {
+   "outcome": "complete",
+   "n": 166,
+   "short": 47.6,
+   "reasoning": 63.3
+  },
+  {
+   "outcome": "partial",
+   "n": 111,
+   "short": 14.4,
+   "reasoning": 23.4
+  },
+  {
+   "outcome": "none",
+   "n": 33,
+   "short": 12.1,
+   "reasoning": 18.2
+  }
+ ],
+ "missed_by_form": [
+  {
+   "stratum": "cross_multi",
+   "form": "Chart",
+   "pages": 37,
+   "median ColQwen rank": 2.0,
+   "topk missed %": 21.6,
+   "coverage missed %": 21.6,
+   "evidence_cont_tab0.25 missed %": 13.5
+  },
+  {
+   "stratum": "cross_multi",
+   "form": "Figure",
+   "pages": 47,
+   "median ColQwen rank": 2.0,
+   "topk missed %": 21.3,
+   "coverage missed %": 19.1,
+   "evidence_cont_tab0.25 missed %": 21.3
+  },
+  {
+   "stratum": "cross_multi",
+   "form": "Layout",
+   "pages": 20,
+   "median ColQwen rank": 2.0,
+   "topk missed %": 20.0,
+   "coverage missed %": 20.0,
+   "evidence_cont_tab0.25 missed %": 15.0
+  },
+  {
+   "stratum": "cross_multi",
+   "form": "Table",
+   "pages": 59,
+   "median ColQwen rank": 3.0,
+   "topk missed %": 23.7,
+   "coverage missed %": 22.0,
+   "evidence_cont_tab0.25 missed %": 10.2
+  },
+  {
+   "stratum": "cross_multi",
+   "form": "Text",
+   "pages": 82,
+   "median ColQwen rank": 3.0,
+   "topk missed %": 32.9,
+   "coverage missed %": 31.7,
+   "evidence_cont_tab0.25 missed %": 28.0
+  },
+  {
+   "stratum": "cross_multi",
+   "form": "untagged",
+   "pages": 3,
+   "median ColQwen rank": 1.0,
+   "topk missed %": 0.0,
+   "coverage missed %": 0.0,
+   "evidence_cont_tab0.25 missed %": 0.0
+  },
+  {
+   "stratum": "same_mod",
+   "form": "Chart",
+   "pages": 66,
+   "median ColQwen rank": 3.0,
+   "topk missed %": 34.8,
+   "coverage missed %": 31.8,
+   "evidence_cont_tab0.25 missed %": 21.2
+  },
+  {
+   "stratum": "same_mod",
+   "form": "Figure",
+   "pages": 161,
+   "median ColQwen rank": 3.0,
+   "topk missed %": 36.6,
+   "coverage missed %": 36.0,
+   "evidence_cont_tab0.25 missed %": 37.3
+  },
+  {
+   "stratum": "same_mod",
+   "form": "Layout",
+   "pages": 29,
+   "median ColQwen rank": 3.0,
+   "topk missed %": 24.1,
+   "coverage missed %": 24.1,
+   "evidence_cont_tab0.25 missed %": 24.1
+  },
+  {
+   "stratum": "same_mod",
+   "form": "Table",
+   "pages": 136,
+   "median ColQwen rank": 6.0,
+   "topk missed %": 40.4,
+   "coverage missed %": 40.4,
+   "evidence_cont_tab0.25 missed %": 33.1
+  },
+  {
+   "stratum": "same_mod",
+   "form": "Text",
+   "pages": 104,
+   "median ColQwen rank": 3.0,
+   "topk missed %": 29.8,
+   "coverage missed %": 28.8,
+   "evidence_cont_tab0.25 missed %": 26.9
+  }
+ ],
+ "cross_partial_pairs": [
+  {
+   "found -> missed": [
+    "Text",
+    "Text"
+   ],
+   "pairs": 15
+  },
+  {
+   "found -> missed": [
+    "Table",
+    "Table"
+   ],
+   "pairs": 12
+  },
+  {
+   "found -> missed": [
+    "Figure",
+    "Layout"
+   ],
+   "pairs": 5
+  },
+  {
+   "found -> missed": [
+    "Chart",
+    "Text"
+   ],
+   "pairs": 5
+  },
+  {
+   "found -> missed": [
+    "Layout",
+    "Layout"
+   ],
+   "pairs": 4
+  },
+  {
+   "found -> missed": [
+    "Figure",
+    "Figure"
+   ],
+   "pairs": 4
+  },
+  {
+   "found -> missed": [
+    "Table",
+    "Text"
+   ],
+   "pairs": 2
+  },
+  {
+   "found -> missed": [
+    "Text",
+    "Figure"
+   ],
+   "pairs": 2
+  },
+  {
+   "found -> missed": [
+    "Chart",
+    "Chart"
+   ],
+   "pairs": 2
+  },
+  {
+   "found -> missed": [
+    "Chart",
+    "Table"
+   ],
+   "pairs": 1
+  },
+  {
+   "found -> missed": [
+    "Text",
+    "Table"
+   ],
+   "pairs": 1
+  },
+  {
+   "found -> missed": [
+    "Text",
+    "Chart"
+   ],
+   "pairs": 1
+  },
+  {
+   "found -> missed": [
+    "Layout",
+    "Figure"
+   ],
+   "pairs": 1
+  },
+  {
+   "found -> missed": [
+    "Layout",
+    "Table"
+   ],
+   "pairs": 1
+  }
+ ],
+ "decomposition": {
+  "n": 310,
+  "unparsed": 0,
+  "needs_hist": {
+   "1": 173,
+   "2": 117,
+   "3": 17,
+   "4": 3
+  },
+  "gold_pages_ranked_first_by_some_need_pct": 39.0,
+  "all_gold_ranked_first_by_needs_pct": 14.5,
+  "question_top1_in_gold_pct": 63.5
+ },
+ "need_forms": {
+  "n": 310,
+  "unparsed": 4,
+  "all_needs_any_pct": 1.9,
+  "predicted_forms_include_a_labelled_source_pct": 72.3,
+  "predicted_forms_include_every_labelled_source_pct": 48.1,
+  "gold_pages_holding_an_expected_form_pct": 79.1
+ },
+ "facts_split": [
+  {
+   "('set', '')": "control",
+   "('facts', '')": "fallback (no fact)",
+   "('n', 'coverage')": 6,
+   "('n', 'evidence')": 6,
+   "('complete', 'coverage')": 16.7,
+   "('complete', 'evidence')": 33.3,
+   "('acc', 'coverage')": 0.0,
+   "('acc', 'evidence')": 0.0
+  },
+  {
+   "('set', '')": "control",
+   "('facts', '')": "with facts",
+   "('n', 'coverage')": 447,
+   "('n', 'evidence')": 447,
+   "('complete', 'coverage')": 88.8,
+   "('complete', 'evidence')": 90.2,
+   "('acc', 'coverage')": 60.9,
+   "('acc', 'evidence')": 61.3
+  },
+  {
+   "('set', '')": "multi",
+   "('facts', '')": "fallback (no fact)",
+   "('n', 'coverage')": 6,
+   "('n', 'evidence')": 6,
+   "('complete', 'coverage')": 0.0,
+   "('complete', 'evidence')": 0.0,
+   "('acc', 'coverage')": 0.0,
+   "('acc', 'evidence')": 0.0
+  },
+  {
+   "('set', '')": "multi",
+   "('facts', '')": "with facts",
+   "('n', 'coverage')": 304,
+   "('n', 'evidence')": 304,
+   "('complete', 'coverage')": 56.6,
+   "('complete', 'evidence')": 61.5,
+   "('acc', 'coverage')": 33.9,
+   "('acc', 'evidence')": 37.8
+  }
+ ],
+ "no_fact_by_doc_type": [
+  {
+   "doc_type": "Research report / Introduction",
+   "n": 85,
+   "no_fact_pct": 0.0
+  },
+  {
+   "doc_type": "Academic paper",
+   "n": 62,
+   "no_fact_pct": 1.6
+  },
+  {
+   "doc_type": "Financial report",
+   "n": 43,
+   "no_fact_pct": 2.3
+  },
+  {
+   "doc_type": "Tutorial/Workshop",
+   "n": 40,
+   "no_fact_pct": 2.5
+  },
+  {
+   "doc_type": "Guidebook",
+   "n": 38,
+   "no_fact_pct": 2.6
+  },
+  {
+   "doc_type": "Brochure",
+   "n": 26,
+   "no_fact_pct": 7.7
+  },
+  {
+   "doc_type": "Administration/Industry file",
+   "n": 16,
+   "no_fact_pct": 0.0
+  }
+ ],
+ "no_fact_by_qtype": [
+  {
+   "qtype": "count",
+   "n": 125,
+   "no_fact_pct": 3.2
+  },
+  {
+   "qtype": "lookup",
+   "n": 86,
+   "no_fact_pct": 1.2
+  },
+  {
+   "qtype": "list",
+   "n": 53,
+   "no_fact_pct": 1.9
+  },
+  {
+   "qtype": "compare/compute",
+   "n": 46,
+   "no_fact_pct": 0.0
+  }
+ ],
+ "no_fact_by_needs": [
+  {
+   "needs": 1,
+   "n": 173,
+   "no_fact_pct": 2.3
+  },
+  {
+   "needs": 2,
+   "n": 117,
+   "no_fact_pct": 1.7
+  },
+  {
+   "needs": 3,
+   "n": 20,
+   "no_fact_pct": 0.0
+  }
+ ]
+}

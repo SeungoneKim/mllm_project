@@ -1,0 +1,123 @@
+# Examples (k = 5)
+
+## evidence_cont_tab0.25 completes, top-k does not (42 questions)
+
+- **qid 45** (ddoseattle-150627210357-lva1-app6891_95.pdf, Text): What are the examples the slides show "what does not make you data-driven"
+  - answer: ['Having lots of reports', 'Having lots of dashboards', 'Having lots of alerts', 'Having a hadopt cluster'] | gold pages [7, 8, 9, 16]
+  - needs: ['examples of what does not make you data-driven in the slides']
+  - topk: pages [7, 49, 9, 8, 11] -> ['reports', 'dashboards', 'alerts']
+  - coverage: pages [7, 49, 9, 8, 11] -> ['reports', 'dashboards', 'alerts']
+  - evidence_cont_tab0.25: pages [8, 9, 7, 16, 49] -> ['lots of reports', 'lots of dashboards', 'lots of alerts', 'a hadoop cluster', 'blindly following data']
+  - gold: pages [7, 8, 9, 16] -> ['lots of reports', 'lots of dashboards', 'lots of alerts', 'a hadoop cluster']
+  - fact (pages [7]): Having lots of reports does not make you data-driven.
+  - fact (pages [8]): Having lots of dashboards does not make you data-driven.
+  - fact (pages [9]): Having lots of alerts does not make you data-driven.
+  - fact (pages [16]): Having a hadoop cluster does not make you data-driven.
+- **qid 67** (2310.05634v2.pdf, Text): According to author's definition on conscious incompetence, when can a sentence map to both [NA] and a list of sub-graph knowledge?
+  - answer: If it can be partially verified by the knowledge graph G | gold pages [2, 3]
+  - needs: ["author's definition of conscious incompetence", "sentence mapping to both [NA] and list of sub-graph knowledge according to author's definition"]
+  - topk: pages [2, 5, 8, 4, 7] -> if it includes some knowledge to be verified, but the knowledge is absent in the knowledge graph G
+  - coverage: pages [2, 5, 8, 4, 7] -> if it includes some knowledge to be verified, but the knowledge is absent in the knowledge graph G
+  - evidence_cont_tab0.25: pages [2, 3, 5, 8, 4] -> if the knowledge is absent but the knowledge is present
+  - gold: pages [2, 3] -> if the knowledge is absent in the knowledge graph G
+  - fact (pages [2, 3]): We extend this task setting to include conscious incompetence. Given the same input, each sentence s in the output text t can map to a Not Applicable Citation (we use [NA] to represent it) if it includes some knowledge to be verified, but the knowledge is absent in the knowledge graph G. A sentence can map to both [NA] and a list of sub-graph knowledge if it can be partially verified by the knowledge graph G.
+- **qid 81** (2312.10997v5.pdf, Text): Which subsection does the section "AUGMENTATION PROCESS IN RAG" include?
+  - answer: ['Iterative Retrieval ', 'Recursive Retrieval ', 'Adaptive Retrieval '] | gold pages [10, 11]
+  - needs: ['subsection included in the section AUGMENTATION PROCESS IN RAG']
+  - topk: pages [10, 2, 1, 5, 3] -> ['Iterative Retrieval']
+  - coverage: pages [10, 2, 1, 5, 3] -> ['Iterative Retrieval']
+  - evidence_cont_tab0.25: pages [10, 2, 1, 6, 11] -> ['A. Iterative Retrieval', 'B. Recursive Retrieval', 'C. Adaptive Retrieval']
+  - gold: pages [10, 11] -> ['A. Iterative Retrieval', 'B. Recursive Retrieval', 'C. Adaptive Retrieval']
+  - fact (pages [10]): The section 'AUGMENTATION PROCESS IN RAG' includes the subsection 'Iterative Retrieval'.
+- **qid 87** (honor_watch_gs_pro.pdf, Table): How many distinct button functions are there during a workout?
+  - answer: 5 | gold pages [12, 13]
+  - needs: ['distinct button functions during a workout']
+  - topk: pages [12, 19, 21, 3, 18] -> 6
+  - coverage: pages [12, 19, 21, 3, 18] -> 6
+  - evidence_cont_tab0.25: pages [12, 13, 19, 18, 3] -> 6
+  - gold: pages [12, 13] -> 6
+  - fact (pages [12]): Button functions during a workout: Press the Up button, Press the Down button, Press and hold the Up button, Press and hold the Down button, Swipe up or down on the screen, Swipe left or right on the screen.
+
+## top-k completes, evidence_cont_tab0.25 does not (12 questions)
+
+- **qid 122** (PG_2020.03.09_US-Germany_FINAL.pdf, Chart): List all titles of the charts (for example, Americans and Germans diverge sharply in their views of bilateral relations) in which the results are grouped by political affiliation.
+  - answer: ['Republican support for increased defense spending from Europe has waned since 2017', 'Supporters of CDU/CSU more likely to favor increased defense spending', 'Democrats and Republicans are about as likely to name Germany as a top foreign policy partner, but Republicans are keener on Israel', 'Supporters of different parties take alternate stances on U.S.-German cooperation', 'Ideological differences in views of the UN, EU and Russia'] | gold pages [8, 12, 14, 18]
+  - needs: ['titles of charts grouped by political affiliation']
+  - topk: pages [4, 12, 18, 8, 14] -> ['Republican support for increased defense spending from Europe has waned since 2017', 'Supporters of CDU/CSU more likely to favor increased defense spending', 'Democrats and Republicans are about as likely to name Germany as a top foreign policy partner, but Republicans are keener on Israel', 'Supporters of different parties take alternate stances on U.S.-German cooperation', 'Ideological differences in views of the UN, EU and Russia']
+  - coverage: pages [18, 4, 12, 8, 14] -> ['Republican support for increased defense spending from Europe has waned since 2017', 'Supporters of CDU/CSU more likely to favor increased defense spending', 'Democrats and Republicans are about as likely to name Germany as a top foreign policy partner, but Republicans are keener on Israel', 'Supporters of different parties take alternate stances on U.S.-German cooperation', 'Ideological differences in views of the UN, EU and Russia']
+  - evidence_cont_tab0.25: pages [14, 12, 18, 4, 11] -> ['Democrats and Republicans are about as likely to name Germany as a top foreign policy partner, but Republicans are keener on Israel', 'Supporters of different parties take alternate stances on U.S.-German cooperation']
+  - gold: pages [8, 12, 14, 18] -> ['Republican support for increased defense spending from Europe has waned since 2017', 'Supporters of CDU/CSU more likely to favor increased defense spending', 'Democrats and Republicans are about as likely to name Germany as a top foreign policy partner, but Republicans are keener on Israel', 'Supporters of different parties take alternate stances on U.S.-German cooperation', 'Germans prioritize the U.S. relationship over China, but more divided on
+  - fact (pages [12]): Democrats and Republicans are about as likely to name Germany as a top foreign policy partner, but Republicans are keener on Israel
+  - fact (pages [14]): Supporters of different parties take alternate stances on U.S.-German cooperation
+- **qid 135** (379f44022bb27aa53efd5d322c7b57bf.pdf, Text): List all pages on which the logo of CQC locates. The answer should be formatted as a list like ['Page 2', 'Page 4'].
+  - answer: ['Page 1', 'Page 5'] | gold pages [1, 5]
+  - needs: ['pages with logo of CQC']
+  - topk: pages [1, 5, 13, 3, 2] -> ['Page 1', 'Page 5']
+  - coverage: pages [1, 5, 13, 3, 2] -> ['Page 1', 'Page 5']
+  - evidence_cont_tab0.25: pages [1, 16, 13, 9, 3] -> ['Page 1']
+  - gold: pages [1, 5] -> ['Page 1', 'Page 5']
+  - fact (pages [1]): The logo of CQC is located on Page 1.
+- **qid 141** (efd88e41c5f2606c57929cac6c1c0605.pdf, Text): How many chapter authors of this report come from Columbia University?
+  - answer: 3 | gold pages [14, 15]
+  - needs: ['chapter authors from Columbia University']
+  - topk: pages [14, 15, 17, 11, 7] -> 2
+  - coverage: pages [14, 15, 17, 11, 7] -> 2
+  - evidence_cont_tab0.25: pages [14, 11, 17, 5, 7] -> 2
+  - gold: pages [14, 15] -> 2
+  - fact (pages [14]): Radley Horton is a Chapter Author from Columbia University.
+- **qid 206** (05-03-18-political-release.pdf, Chart + Text): Among the adults conducted the survey on April 25 - May 1 2018, how many adults rated Trump's government ethical standards as poor?
+  - answer: 541 | gold pages [3, 4]
+  - needs: ["number of adults who rated Trump's government ethical standards as poor in the survey conducted April 25 - May 1 2018"]
+  - topk: pages [3, 8, 4, 9, 10] -> 58
+  - coverage: pages [3, 8, 4, 9, 10] -> 58
+  - evidence_cont_tab0.25: pages [3, 17, 8, 11, 9] -> 644
+  - gold: pages [3, 4] -> 58
+  - fact (pages [3]): 39% say the administration’s ethical standards are excellent or good, while 58% rate them as not good or poor.
+
+## top-k complete but wrong, gold also wrong (reader failure) (86 questions)
+
+- **qid 1** (PH_2016.06.08_Economy-Final.pdf, Table): According to the report, which one is greater in population in the survey? Foreign born Latinos, or the Latinos interviewed by cellphone?
+  - answer: Latinos interviewed by cellphone | gold pages [19, 20]
+  - needs: ['population of Foreign born Latinos in the survey', 'population of Latinos interviewed by cellphone in the survey']
+  - topk: pages [19, 20, 5, 21, 10] -> Foreign born Latinos
+  - coverage: pages [19, 20, 5, 21, 10] -> Foreign born Latinos
+  - evidence_cont_tab0.25: pages [19, 20, 5, 21, 10] -> Foreign born Latinos
+  - gold: pages [19, 20] -> Foreign born Latinos
+  - fact (pages [19]): For the full sample, a total of 795 respondents were foreign born (excluding Puerto Rico).
+  - fact (pages [19]): The sample consisted of a landline sampling frame (yielding 449 completed interviews) and a cellphone sampling frame (1,051 interviews).
+- **qid 3** (PH_2016.06.08_Economy-Final.pdf, Text): Among all 12 references in this report, how many are from its own research center?
+  - answer: 8 | gold pages [2, 22, 23]
+  - needs: ["references from the report's own research center"]
+  - topk: pages [22, 23, 3, 2, 18] -> 5
+  - coverage: pages [18, 22, 23, 3, 2] -> 5
+  - evidence_cont_tab0.25: pages [23, 22, 19, 3, 2] -> 5
+  - gold: pages [2, 22, 23] -> 6
+  - fact (pages [22]): Pew Research Center. 2015. "As Election Year Nears, Public Sees Mixed Economic Picture: Less economic optimism, but fewer feel like they're falling behind." Washington, D.C.: December.
+  - fact (pages [23]): Pew Research Center. 2014. "Most See Inequality Growing, but Partisans Differ Over Solutions." Washington, D.C.: January.
+  - fact (pages [23]): Pew Research Center. 2009. "Between Two Worlds: How Young Latinos Come of Age in America." Washington, D.C.: December.
+  - fact (pages [22]): Lopez, Mark Hugo, Ana Gonzalez-Barrera and Jens Manuel Krogstad. 2014. "Latino Support for Democrats Falls, but Democratic Advantage Remains." Washington, D.C.: Pew Research Center, October.
+  - fact (pages [22]): Kochhar, Rakesh and Richard Fry. 2014. "Wealth inequality has widened along racial, ethnic lines since end of the Great Recession." Washington, D.C.: Pew Research Center, December.
+  - fact (pages [22]): Kochhar, Rakesh, Richard Fry and Paul Taylor. 2011. "Wealth Gaps Rise to Record Highs Between Whites, Blacks, Hispanics." Washington, D.C.: Pew Research Center, July.
+  - fact (pages [22]): Kochhar, Rakesh. 2014. "Latino Jobs Growth Driven by U.S. Born: Immigrants No Longer the Majority of Hispanic Workers." Washington, D.C.: Pew Research Center, June.
+  - fact (pages [23]): Pew Research Center. 2014. "Most See Inequality Growing, but Partisans Differ Over Solutions." Washington, D.C.: January.
+  - fact (pages [23]): Pew Research Center. 2009. "Between Two Worlds: How Young Latinos Come of Age in America." Washington, D.C.: December.
+  - fact (pages [22]): Pew Research Center. 2015. "As Election Year Nears, Public Sees Mixed Economic Picture: Less economic optimism, but fewer feel like they're falling behind." Washington, D.C.: December.
+- **qid 7** (Independents-Report.pdf, Text): What's the percentage of people who are democrats and voted in the last election compared to the entire population in 2018?
+  - answer: 18.29% | gold pages [3, 5]
+  - needs: ['percentage of democrats who voted in the last election in 2018', 'entire population in 2018']
+  - topk: pages [4, 5, 3, 22, 20] -> 59
+  - coverage: pages [3, 4, 5, 22, 20] -> 59
+  - evidence_cont_tab0.25: pages [22, 3, 4, 5, 16] -> 59
+  - gold: pages [3, 5] -> 59
+  - fact (pages [22]): 59% of Democrats said they voted
+  - fact (pages [4]): 59% of Democrats said they voted
+  - fact (pages [5]): 54% of Republicans said they voted
+  - fact (pages [3]): 38% of the public identify as independents, 31% as Democrats, 26% as Republicans
+- **qid 46** (ddoseattle-150627210357-lva1-app6891_95.pdf, Figure + Layout): Which Youtube does the slides use to show the consequce of blindly following data?
+  - answer: Girl crash into lake following bad GPS direction | gold pages [49, 50]
+  - needs: ['Youtube used to show the consequence of blindly following data']
+  - topk: pages [49, 25, 50, 9, 47] -> KOMO 4
+  - coverage: pages [49, 25, 50, 9, 47] -> KOMO 4
+  - evidence_cont_tab0.25: pages [50, 49, 25, 41, 51] -> KOMO 4
+  - gold: pages [49, 50] -> KOMO 4
+  - fact (pages [50]): The slides use YouTube to show the consequence of blindly following data.

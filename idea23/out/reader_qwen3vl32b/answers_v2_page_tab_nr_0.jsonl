@@ -1,0 +1,157 @@
+{"qid": 7, "pages": [3, 4, 5, 21, 22], "pred": "59", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 11, "pages": [4, 10, 14, 19, 20], "pred": "0", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 32, "pages": [11, 18, 33, 41, 47], "pred": "5", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 36, "pages": [16, 18, 24, 28, 31], "pred": "0", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 64, "pages": [3, 6, 7, 8, 9], "pred": "5", "input_tokens": 3879, "image_tokens": 3795}
+{"qid": 89, "pages": [2, 5, 8, 9, 15], "pred": "30", "input_tokens": 3882, "image_tokens": 3795}
+{"qid": 103, "pages": [6, 7, 10, 14, 17], "pred": "['College of Engineering', 'Nanyang Business School']", "input_tokens": 3904, "image_tokens": 3795}
+{"qid": 105, "pages": [7, 11, 12, 13, 14], "pred": "37", "input_tokens": 3774, "image_tokens": 3680}
+{"qid": 111, "pages": [9, 25, 27, 39, 40], "pred": "200", "input_tokens": 3974, "image_tokens": 3840}
+{"qid": 119, "pages": [3, 11, 13, 14, 17], "pred": "['UK', 'France', 'Japan', 'Russia', 'China', 'Canada', 'Israel', 'Mexico', 'Austria']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 153, "pages": [3, 8, 24, 27, 29], "pred": "Not all recruiting organizations use LinkedIn job postings or Recruiter job slots. Why are questions about these capabilities included on the exam?", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 169, "pages": [1, 3, 4, 9, 31], "pred": "['NEWSPAPER', 'TELEVISION', 'RADIO']", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 169, "pages": [18, 29, 31, 41, 43], "pred": "['Radio', 'Mobile Phone', 'Television', 'Newspaper', 'Internet']", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 177, "pages": [8, 11, 22, 25, 43], "pred": "2", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 180, "pages": [3, 4, 17, 21, 77], "pred": "0.015", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 180, "pages": [3, 4, 17, 21, 112], "pred": "0.009", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 180, "pages": [3, 17, 21, 110, 112], "pred": "0.0018", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 183, "pages": [1, 2, 3, 16, 18], "pred": "1.4", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 183, "pages": [1, 2, 5, 16, 18], "pred": "1.4", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 192, "pages": [4, 7, 8, 9, 16], "pred": "17.7", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 197, "pages": [2, 19, 23, 25, 37], "pred": "2", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 199, "pages": [41, 45, 47, 48, 49], "pred": "['Page 45', 'Page 47', 'Page 48', 'Page 49']", "input_tokens": 2551, "image_tokens": 2420}
+{"qid": 202, "pages": [6, 65, 66, 67, 68], "pred": "['Canada', 'Europe', 'Taiwan', 'Russia', 'China']", "input_tokens": 2541, "image_tokens": 2420}
+{"qid": 206, "pages": [3, 4, 8, 9, 17], "pred": "58", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 210, "pages": [8, 9, 11, 12, 13], "pred": "22", "input_tokens": 3973, "image_tokens": 3840}
+{"qid": 214, "pages": [3, 5, 7, 10, 17], "pred": "14.0", "input_tokens": 3986, "image_tokens": 3840}
+{"qid": 223, "pages": [3, 5, 8, 9, 10], "pred": "['90%', '42%', '39%']", "input_tokens": 3998, "image_tokens": 3840}
+{"qid": 223, "pages": [3, 8, 9, 10, 19], "pred": "['90%', '42%', '39%']", "input_tokens": 3999, "image_tokens": 3840}
+{"qid": 227, "pages": [5, 8, 18, 19, 20], "pred": "49", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 227, "pages": [8, 18, 19, 20, 24], "pred": "49", "input_tokens": 3964, "image_tokens": 3840}
+{"qid": 248, "pages": [2, 3, 6, 7, 9], "pred": "0", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 309, "pages": [2, 3, 8, 20, 24], "pred": "3.5.4 Precautions for connecting this unit with other healthcare devices", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 312, "pages": [15, 29, 31, 37, 38], "pred": "7", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 312, "pages": [29, 31, 32, 37, 38], "pred": "3", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 327, "pages": [40, 41, 42, 44, 45], "pred": "28", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 378, "pages": [4, 5, 11, 18, 19], "pred": "0", "input_tokens": 3881, "image_tokens": 3795}
+{"qid": 380, "pages": [14, 15, 18, 19, 20], "pred": "10734.16", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 381, "pages": [3, 6, 8, 15, 16], "pred": "6", "input_tokens": 3924, "image_tokens": 3840}
+{"qid": 382, "pages": [4, 5, 6, 15, 16], "pred": "3", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 382, "pages": [4, 5, 6, 15, 17], "pred": "3", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 396, "pages": [3, 11, 13, 16, 17], "pred": "['25', '15']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 403, "pages": [1, 28, 48, 58, 74], "pred": "['Chapter 8', 'Chapter 9', 'Chapter 10']", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 429, "pages": [1, 2, 9, 12, 28], "pred": "2", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 431, "pages": [29, 30, 31, 32, 41], "pred": "5", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 433, "pages": [1, 3, 57, 60, 62], "pred": "Dog", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 442, "pages": [12, 13, 17, 19, 20], "pred": "2", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 460, "pages": [2, 5, 6, 7, 12], "pred": "40.5", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 460, "pages": [5, 6, 12, 13, 26], "pred": "39.9% + 20.5% = 60.4%", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 478, "pages": [87, 88, 89, 91, 104], "pred": "['Boiler: over-temperature', 'Heater error']", "input_tokens": 3903, "image_tokens": 3795}
+{"qid": 485, "pages": [2, 3, 5, 17, 21], "pred": "[]", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 487, "pages": [2, 15, 18, 19, 21], "pred": "0", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 499, "pages": [9, 10, 17, 22, 26], "pred": "65", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 503, "pages": [14, 17, 29, 57, 66], "pred": "Cuban", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 503, "pages": [15, 29, 56, 57, 66], "pred": "Cuban", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 517, "pages": [6, 8, 9, 10, 13], "pred": "Covina and West Covina", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 562, "pages": [10, 11, 12, 14, 26], "pred": "['46', '27', '64']", "input_tokens": 3982, "image_tokens": 3840}
+{"qid": 571, "pages": [6, 9, 10, 59, 68], "pred": "Earning less than a man doing the same job, being treated as if not competent, experiencing repeated small slights, and receiving less support from senior leaders.", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 571, "pages": [9, 10, 58, 59, 68], "pred": "Earned less than a woman/man doing the same job, treated as if not competent, repeated small slights, and received less support from senior leaders.", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 575, "pages": [6, 7, 10, 29, 31], "pred": "77.0", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 575, "pages": [10, 29, 57, 68, 84], "pred": "58.0", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 603, "pages": [19, 20, 21, 31, 44], "pred": "Editor-in-Chief", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 618, "pages": [13, 14, 20, 53, 76], "pred": "0", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 622, "pages": [24, 29, 42, 43, 48], "pred": "3", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 628, "pages": [3, 7, 9, 14, 19], "pred": "3", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 628, "pages": [3, 8, 9, 14, 19], "pred": "5", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 633, "pages": [1, 2, 5, 6, 14], "pred": "AR-LSAT", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 633, "pages": [1, 3, 5, 6, 14], "pred": "AR-LSAT", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 655, "pages": [13, 17, 20, 28, 30], "pred": "Department of Communications and New Media", "input_tokens": 3779, "image_tokens": 3680}
+{"qid": 662, "pages": [14, 16, 17, 18, 20], "pred": "['16', '18', '20']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 663, "pages": [2, 3, 5, 17, 18], "pred": "3", "input_tokens": 3916, "image_tokens": 3831}
+{"qid": 687, "pages": [7, 28, 29, 30, 31], "pred": "Clinton", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 724, "pages": [9, 50, 51, 53, 54], "pred": "['wall forms being lifted by crane', 'curved staircase']", "input_tokens": 3986, "image_tokens": 3885}
+{"qid": 725, "pages": [6, 13, 34, 54, 55], "pred": "2", "input_tokens": 3981, "image_tokens": 3885}
+{"qid": 739, "pages": [8, 9, 11, 13, 16], "pred": "3", "input_tokens": 3974, "image_tokens": 3885}
+{"qid": 750, "pages": [14, 19, 20, 21, 32], "pred": "['Fuel filter', 'Fuel pump, high pressure']", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 762, "pages": [6, 7, 8, 18, 22], "pred": "2", "input_tokens": 3925, "image_tokens": 3840}
+{"qid": 766, "pages": [8, 16, 17, 20, 24], "pred": "10", "input_tokens": 3925, "image_tokens": 3840}
+{"qid": 766, "pages": [8, 16, 20, 23, 24], "pred": "14", "input_tokens": 3925, "image_tokens": 3840}
+{"qid": 774, "pages": [3, 5, 11, 12, 23], "pred": "7", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 775, "pages": [6, 7, 24, 26, 27], "pred": "1", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 811, "pages": [10, 12, 14, 15, 57], "pred": "60", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 816, "pages": [6, 10, 21, 23, 24], "pred": "2", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 822, "pages": [1, 11, 12, 16, 17], "pred": "['Hamilton County']", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 867, "pages": [2, 7, 13, 20, 112], "pred": "0", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 867, "pages": [2, 7, 20, 110, 112], "pred": "0", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 872, "pages": [13, 44, 76, 99, 109], "pred": "['Perceptual Error', 'Lack of Knowledge', 'Reasoning Error']", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 873, "pages": [13, 20, 21, 79, 89], "pred": "0", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 874, "pages": [2, 36, 56, 69, 77], "pred": "0", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 880, "pages": [11, 39, 49, 69, 76], "pred": "3", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 880, "pages": [39, 40, 49, 69, 76], "pred": "3", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 884, "pages": [22, 23, 27, 30, 34], "pred": "0", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 884, "pages": [23, 27, 30, 31, 43], "pred": "0", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 887, "pages": [6, 28, 35, 40, 42], "pred": "['A.1 NLP Tasks', 'D.1 SELF-SUPERVISED VISION MODELS', 'E.1 SYNTHETIC EXPERIMENTS ON SIMULATION DIFFICULTY']", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 903, "pages": [2, 51, 52, 61, 105], "pred": "4", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 905, "pages": [11, 18, 50, 106, 117], "pred": "0", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 910, "pages": [1, 27, 28, 29, 30], "pred": "10", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 913, "pages": [1, 8, 27, 28, 29], "pred": "0", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 918, "pages": [6, 7, 11, 12, 14], "pred": "4370", "input_tokens": 3889, "image_tokens": 3795}
+{"qid": 918, "pages": [10, 11, 12, 13, 14], "pred": "3296", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 938, "pages": [3, 4, 5, 10, 19], "pred": "5", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 956, "pages": [11, 16, 45, 53, 55], "pred": "55", "input_tokens": 3971, "image_tokens": 3885}
+{"qid": 957, "pages": [9, 14, 26, 27, 44], "pred": "[]", "input_tokens": 3989, "image_tokens": 3885}
+{"qid": 969, "pages": [2, 3, 5, 6, 20], "pred": "['Event Relation Extraction', 'Deductive Reasoning']", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 970, "pages": [3, 11, 12, 14, 16], "pred": "6", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1008, "pages": [8, 69, 70, 71, 101], "pred": "2.78", "input_tokens": 3889, "image_tokens": 3795}
+{"qid": 1008, "pages": [69, 70, 101, 109, 174], "pred": "2.08", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 1008, "pages": [69, 71, 75, 96, 114], "pred": "1.88", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 1010, "pages": [69, 70, 96, 109, 193], "pred": "0.051", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 1010, "pages": [69, 71, 101, 109, 193], "pred": "0.104", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 1011, "pages": [8, 70, 71, 124, 125], "pred": "5.5", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 1011, "pages": [28, 66, 70, 124, 174], "pred": "3.15", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 1011, "pages": [31, 71, 75, 86, 174], "pred": "10.5", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 1015, "pages": [36, 37, 38, 39, 60], "pred": "6,880", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1016, "pages": [31, 38, 39, 40, 52], "pred": "7,531", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1016, "pages": [37, 38, 39, 40, 52], "pred": "6,692", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1017, "pages": [36, 37, 38, 39, 41], "pred": "7,311", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1018, "pages": [21, 36, 38, 40, 60], "pred": "0.587", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1018, "pages": [36, 38, 39, 40, 60], "pred": "0.478", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1020, "pages": [21, 38, 39, 40, 60], "pred": "0.23", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1020, "pages": [21, 38, 40, 41, 60], "pred": "0.23", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1020, "pages": [38, 39, 40, 52, 60], "pred": "0.22", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1024, "pages": [36, 38, 39, 40, 60], "pred": "0.297", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1036, "pages": [34, 39, 40, 42, 43], "pred": "0.304", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1036, "pages": [34, 39, 40, 43, 44], "pred": "0.303", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1036, "pages": [34, 40, 42, 43, 44], "pred": "0.303", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1041, "pages": [31, 36, 59, 61, 92], "pred": "7.28", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1041, "pages": [36, 38, 59, 61, 92], "pred": "3.57", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1042, "pages": [31, 36, 38, 40, 91], "pred": "1.98", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1042, "pages": [36, 38, 40, 60, 91], "pred": "1.87", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1043, "pages": [36, 38, 39, 61, 62], "pred": "10.57", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1045, "pages": [36, 38, 60, 61, 62], "pred": "10.57", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1051, "pages": [20, 36, 37, 38, 40], "pred": "36.52", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1052, "pages": [26, 32, 37, 38, 68], "pred": "0.235", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1052, "pages": [26, 32, 37, 38, 69], "pred": "0.233", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1052, "pages": [32, 37, 38, 42, 68], "pred": "0.232", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1053, "pages": [36, 38, 39, 40, 74], "pred": "0.023", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1053, "pages": [36, 38, 39, 40, 77], "pred": "0.023", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1054, "pages": [36, 38, 39, 40, 49], "pred": "0.112", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1054, "pages": [38, 39, 40, 41, 74], "pred": "0.113", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1054, "pages": [38, 39, 40, 41, 77], "pred": "0.114", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1055, "pages": [29, 32, 38, 39, 67], "pred": "0.197", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1056, "pages": [29, 37, 38, 40, 79], "pred": "0.034", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1057, "pages": [40, 41, 50, 74, 77], "pred": "0.363", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1058, "pages": [34, 37, 38, 40, 57], "pred": "0.875", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1066, "pages": [4, 63, 64, 96, 97], "pred": "['1.47']", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 1066, "pages": [16, 59, 63, 64, 104], "pred": "['1.469502']", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 1067, "pages": [33, 40, 59, 60, 116], "pred": "10.2", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1068, "pages": [33, 40, 63, 77, 99], "pred": "0.81", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1068, "pages": [33, 59, 63, 73, 99], "pred": "0.77", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1068, "pages": [33, 63, 99, 104, 116], "pred": "0.86", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1072, "pages": [40, 41, 52, 64, 75], "pred": "0.061", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 1073, "pages": [22, 39, 40, 41, 61], "pred": "0.053", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 1074, "pages": [31, 40, 41, 54, 56], "pred": "0.025", "input_tokens": 3951, "image_tokens": 3840}
+{"qid": 1074, "pages": [31, 41, 44, 54, 55], "pred": "0.072", "input_tokens": 3951, "image_tokens": 3840}
+{"qid": 1079, "pages": [22, 36, 39, 40, 46], "pred": "0.061", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 1079, "pages": [22, 39, 40, 44, 69], "pred": "0.061", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 1088, "pages": [4, 5, 15, 32, 126], "pred": "['Industrial', 'Safety and Graphics', 'Health Care', 'Electronics and Energy', 'Consumer']", "input_tokens": 3946, "image_tokens": 3840}

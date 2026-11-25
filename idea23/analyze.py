@@ -8,7 +8,7 @@ The methods and the baselines of the paired tests come from versions.py. v1 and 
 the v2 versions the VLM's facts (aggregation diagnostics, the split between questions with and without a fact, where
 the questions without one are), and the v2 controls a paired test against v2's own evidence selections.
 
-Answers are scored with idea5/score.py (the rule-based part of MMLongBench-Doc's scorer); a question counts as correct
+Answers are scored with idea5/analysis/score.py (the rule-based part of MMLongBench-Doc's scorer); a question counts as correct
 when its score is above 0, as in idea5. Retrieval outcomes per question: complete (every gold page selected), partial
 (some), none. A wrong answer is retrieval-attributable when the same reader answers correctly from the gold pages.
 """
@@ -16,21 +16,26 @@ import importlib.util
 import json
 import math
 
+import os
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
-from common import ANNOTATIONS, IDEA23, OUT, VERSION, VOUT, load_qa, read_jsonl, test_questions
+from common import ANNOTATIONS, BENCH, IDEA23, OUT, VERSION, VOUT, load_qa, read_jsonl, test_questions
 from versions import VERSIONS
 
-ANALYSIS = VOUT / "analysis"
+# IDEA23_READER=out/reader_<name>: score another reader model's answers, into out/<version>/analysis_reader_<name>/
+READER = Path(os.environ.get("IDEA23_READER", OUT / "reader"))
+ANALYSIS = VOUT / ("analysis" if READER.name == "reader" else f"analysis_{READER.name}")
+COT = OUT / ("reader_cot" + READER.name[len("reader"):])  # the same reader asked to reason first (reader.py --reason)
 MAIN_K = 5
 METHODS = VERSIONS[VERSION]["reader"]
 MAIN = VERSIONS[VERSION]["main"]  # the version's own method, compared with top-k in the failure analysis
 GROUPS = ["multi", "same_mod", "cross_multi", "control"]
 
-_spec = importlib.util.spec_from_file_location("idea5_score", IDEA23.parent / "idea5" / "score.py")
-idea5_score = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(idea5_score)
+from common import answer_scorer
+idea5_score = answer_scorer()  # idea5's scorer on MMLongBench-Doc, the official one (binary at 0.5) on LongDocURL
 
 
 def mcnemar(b, c):
@@ -56,7 +61,7 @@ def per_question():
     """One row per (question, method, k) with retrieval outcome and, when the reader has run, the answer."""
     qs = test_questions(load_qa()).set_index("qid")
     answers = {(r["qid"], tuple(r["pages"])): r["pred"]
-               for p in sorted((OUT / "reader").glob("answers_*.jsonl")) for r in read_jsonl(p)}
+               for p in sorted(READER.glob("answers_*.jsonl")) for r in read_jsonl(p)}
     n_needs = {r["qid"]: len(r["needs"]) for r in read_jsonl(OUT / "decomp.jsonl")}
     rows = []
     for r in read_jsonl(VOUT / "selections.jsonl"):
@@ -147,7 +152,7 @@ def paired_vs_v2(df, method="evidence"):
     """This version's `method` against v2's (the VLM reading element crops), per group and k, on complete retrieval
     and answers; v2's answers come from the shared reader cache."""
     answers = {(r["qid"], tuple(r["pages"])): r["pred"]
-               for p in sorted((OUT / "reader").glob("answers_*.jsonl")) for r in read_jsonl(p)}
+               for p in sorted(READER.glob("answers_*.jsonl")) for r in read_jsonl(p)}
     qa = load_qa().set_index("qid")
     other = {(r["qid"], r["k"]): r["pages"] for r in read_jsonl(OUT / "v2" / "selections.jsonl") if r["method"] == method}
     rows = []
@@ -229,11 +234,12 @@ def reasoning_ablation(df):
     """The short-answer reader against the same reader asked to reason first (reader.py --reason, out/reader_cot),
     on multi-page questions at k = 5. Returns (per method, per retrieval outcome of top-k) or (None, None)."""
     cot = {(r["qid"], tuple(r["pages"])): r["pred"]
-           for p in sorted((OUT / "reader_cot").glob("answers_*.jsonl")) for r in read_jsonl(p)}
+           for p in sorted(COT.glob("answers_*.jsonl")) for r in read_jsonl(p)}
     if not cot:
         return None, None
     qa = load_qa().set_index("qid")
-    m = df[(df.set == "multi") & df.method.isin(["topk", "coverage", "gold"]) & ((df.k == MAIN_K) | (df.method == "gold"))]
+    ms = list(unique(["topk", "coverage"] + (["evidence"] if VERSION != "v0" else []) + [MAIN, "gold"]))  # v2_page_fix: its own selector too (reader_cot holds its pages)
+    m = df[(df.set == "multi") & df.method.isin(ms) & ((df.k == MAIN_K) | (df.method == "gold"))]
     m = m.assign(correct_cot=[None if (r.qid, tuple(sorted(r.pages))) not in cot else
                               float(idea5_score.score(qa.loc[r.qid].answer, cot[(r.qid, tuple(sorted(r.pages)))],
                                                       qa.loc[r.qid].answer_format) > 0) for r in m.itertuples()])
@@ -245,7 +251,7 @@ def reasoning_ablation(df):
     t = m[m.method == "topk"]
     by_outcome = t.groupby("outcome").agg(n=("qid", "size"), short=("correct", lambda c: 100 * c.mean()),
                                           reasoning=("correct_cot", lambda c: 100 * c.mean())).round(1)
-    return per_method.reindex(["topk", "coverage", "gold"]), by_outcome.reindex(["complete", "partial", "none"])
+    return per_method.reindex(ms), by_outcome.reindex(["complete", "partial", "none"])
 
 
 def decomposition_diagnostics(qs):
@@ -438,11 +444,12 @@ def main():
             t = breakdown(df, col)
             out[f"by_{col}"] = json.loads(t.to_json())
             lines += [f"## By {col} (multi, k = 5; complete-evidence recall and accuracy, %)", "", md(t), ""]
-        ann = pd.read_csv(ANNOTATIONS)[["qid", "category"]]
-        t = breakdown(df.merge(ann, on="qid"), "category", min_n=1)
-        lines += ["## By Analysis 2 category (annotated questions in multi only)", "", md(t), ""]
+        if BENCH == "mmlb":  # Analysis 2's annotations are of MMLongBench-Doc questions
+            ann = pd.read_csv(ANNOTATIONS)[["qid", "category"]]
+            t = breakdown(df.merge(ann, on="qid"), "category", min_n=1)
+            lines += ["## By Analysis 2 category (annotated questions in multi only)", "", md(t), ""]
 
-    per_method, by_outcome = reasoning_ablation(df) if have_answers and VERSION == "v0" else (None, None)
+    per_method, by_outcome = reasoning_ablation(df) if have_answers and VERSION in ("v0", "v2_page_fix", "v2_page_fix_pt") else (None, None)
     if per_method is not None:
         out["reasoning"] = per_method.reset_index().to_dict("records")
         out["reasoning_by_outcome"] = by_outcome.reset_index().to_dict("records")

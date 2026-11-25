@@ -31,12 +31,17 @@ Defaults are fixed a priori; out/sensitivity.csv reports how the retrieval metri
 test questions, for discussion only (no setting is chosen from it).
 """
 import json
+import pickle
 
 import numpy as np
 import pandas as pd
 
 from common import IDEA1_SCORES, OUT, VERSION, VOUT, load_elements, load_qa, read_jsonl, test_questions
-from evidence import ANCHOR_PAGES, GAMMA, Elements, coverage_with_units, need_gates, page_forms
+from common import DOC_DIR, FORMS
+from evidence import (ANCHOR_PAGES, GAMMA, W_TAB, Elements, add_continuations, continuation, coverage_with_units,
+                      need_gates, page_forms, table_channel)
+
+TAB_WEIGHTS = (0.25, 0.5, 1.0)  # evidence_cont_tab<w>: weights of the table channel, chosen on the dev documents
 from versions import VERSIONS
 
 KS = (1, 3, 5, 10)
@@ -153,7 +158,7 @@ def select_mod(sq_raw, sn_raw, k, gates, lam_k=LAMBDA_K):
     return {m: [int(p) + 1 for p in s] for m, s in out.items()}
 
 
-def select_elements(E, k, gates, units=None, lam_k=LAMBDA_K, evidence=False):
+def select_elements(E, k, gates, units=None, lam_k=LAMBDA_K, evidence=False, tab=None, cont=None):
     """v2: page selection from element scores (evidence.Elements), and with `evidence` from the VLM's facts too.
     units = (options per fact, r_need [m, U], r_q [U]), or None for a question the VLM gave no fact for, whose
     evidence selection is then elem_coverage_mod's. -> (selections, indices of the facts covered)."""
@@ -161,6 +166,9 @@ def select_elements(E, k, gates, units=None, lam_k=LAMBDA_K, evidence=False):
     pn, pn_mod = E.page_max(E.need), E.page_max(gates * E.need)
     out = {"elem_topk": list(ranking(pq)[:k]), "elem_coverage": coverage_greedy(pn, pq, k, cand, lam),
            "elem_coverage_mod": coverage_greedy(pn_mod, pq, k, cand, lam)}
+    if tab is not None:  # [1 + m, U] table text bonus of the question and the needs, at weight 1
+        out["elem_coverage_tab"] = coverage_greedy(E.page_max(E.need + W_TAB * tab[1:]),
+                                                   E.page_max(E.q + W_TAB * tab[0])[0], k, cand, lam)
     got = []
     if evidence:
         pages = []
@@ -168,6 +176,14 @@ def select_elements(E, k, gates, units=None, lam_k=LAMBDA_K, evidence=False):
             opts, r_need, r_q = units
             pages, got = coverage_with_units(opts, r_need, r_q, k, lam)
         out["evidence"] = coverage_greedy(pn_mod, pq, k, cand, lam, init=pages)
+        if cont is not None:
+            init = add_continuations(pages, cont, k, set(cand))
+            out["evidence_cont"] = coverage_greedy(pn_mod, pq, k, cand, lam, init=init)
+            if tab is not None:  # the table channel in the fill-up after the facts' pages, one weight per method
+                for w in TAB_WEIGHTS:
+                    out[f"evidence_cont_tab{w:g}"] = coverage_greedy(
+                        E.page_max(gates * E.need + w * tab[1:]), E.page_max(E.q + w * tab[0])[0], k, cand, lam,
+                        init=init)
     return {m: [int(p) + 1 for p in s] for m, s in out.items()}, got
 
 
@@ -176,17 +192,65 @@ def metrics(sel, gold):
     return {"recall": len(s & g) / len(g), "complete": float(g <= s), "any": float(bool(s & g))}
 
 
+DECOMP = VERSIONS[VERSION].get("decomp")  # v0_d2: the second decomposer's needs and their scores
+
+
+PAGE_TEXT = VERSIONS[VERSION].get("page_text")  # {"channel": "dense" | "bm25", "w": weight}: page_text.py
+
+
+def fuse_page_text(sc, pt):
+    """ColQwen2.5 page scores with the page text channel added: minmax(ColQwen) + w * minmax(text), for the question
+    and every need (page_text.py; the weight and channel were chosen on dev with page_text_sweep.py)."""
+    import pickle
+    t = pickle.load(open(OUT / "page_text_scores.pkl", "rb"))[pt["channel"]]
+    nk, w = f"need_{DECOMP or 'd1'}", pt["w"]
+    out = {"q": {}, "need": {}, "pooled": sc["pooled"]}
+    for qid, s in sc["q"].items():
+        if qid not in t["q"]:
+            out["q"][qid], out["need"][qid] = s, sc["need"][qid]
+            continue
+        out["q"][qid] = minmax(s) + w * minmax(t["q"][qid])
+        out["need"][qid] = np.stack([minmax(a) + w * minmax(b) for a, b in
+                                     zip(np.atleast_2d(sc["need"][qid]), np.atleast_2d(t[nk][qid]))])
+    print(f"page text channel fused: {pt}", flush=True)
+    return out
+
+
+# Tables at retrieval (table_text.py, table_sweep.py): {"heading": True} scores each table by its crop widened to take
+# in its heading (embed.py tables_head); {"rows": {"channel": "dense" | "bm25", "w": w}} adds to every table element's
+# score w * minmax over the document's tables of its best row's score, for the question and each need.
+TABLES = VERSIONS[VERSION].get("tables", {})
+
+
+def table_rows_bonus(E, r, rows, cfg):
+    """[1 + m, U] the rows bonus of the question and each need on the table elements (0 elsewhere)."""
+    out = np.zeros((1 + E.need.shape[0], len(E.els)))
+    idx, ch = rows["tables"].get(r.doc_id, []), rows[cfg["channel"]]
+    if not idx or r.qid not in ch["q"]:
+        return out
+    for i, x in enumerate([ch["q"][r.qid]] + list(np.atleast_2d(ch[f"need_{DECOMP or 'd1'}"][r.qid]))[:len(out) - 1]):
+        x = np.asarray(x, float)
+        fin = np.isfinite(x)
+        x = np.where(fin, x, x[fin].min() if fin.any() else 0)
+        out[i, idx] = cfg["w"] * minmax(x)
+    return out
+
+
 def load_inputs():
     qs = test_questions(load_qa())
-    sc = pd.read_pickle(OUT / "scores.pkl")
+    sc = pd.read_pickle(OUT / (f"scores_{DECOMP}.pkl" if DECOMP else "scores.pkl"))
+    if PAGE_TEXT:
+        sc = fuse_page_text(sc, PAGE_TEXT)
     bm25 = pd.read_pickle(IDEA1_SCORES)["bm25"]
-    decomp = {r["qid"]: r["needs"] for r in read_jsonl(OUT / "decomp.jsonl")}
+    decomp = {r["qid"]: r["needs"] for r in read_jsonl(OUT / (f"decomp_{DECOMP}.jsonl" if DECOMP else "decomp.jsonl"))}
     return qs, sc, bm25, decomp
 
 
 def check_against_idea1(qs, sc):
     """Our ColQwen2.5 run should reproduce Analysis 1's scores up to rendering differences."""
     old = pd.read_pickle(IDEA1_SCORES)["colqwen"]
+    if old is None:  # another benchmark (bm25_pages.py): no earlier ColQwen run to compare with
+        return
     m = qs[qs.set == "multi"]
     for name, get in [("this run", lambda q: sc["q"][q]), ("idea1/scores.pkl", lambda q: old[q])]:
         c = np.mean([set(g) <= set(ranking(get(q))[:5] + 1) for q, g in zip(m.qid, m.gold)])
@@ -210,14 +274,23 @@ class VersionInputs:
     def __init__(self, qs, sc, decomp, methods, facts=True):
         self.mod = any(m.startswith("coverage_mod") for m in methods)
         self.elem = any(m.startswith("elem_") or m == "evidence" for m in methods)
-        self.sc, self.decomp, self.forms, self.els, self.facts = sc, decomp, {}, {}, None
+        self.tab = any(m == "elem_coverage_tab" or m.startswith("evidence_cont_tab") for m in methods)
+        self.cont = any(m.startswith("evidence_cont") for m in methods)
+        self.sc, self.decomp, self.forms, self.els, self.facts, self.rows = sc, decomp, {}, {}, None, None
         if self.mod or self.elem:
-            self.forms = {r["qid"]: r["forms"] for r in read_jsonl(OUT / "need_forms.jsonl")}
+            self.forms = {r["qid"]: r["forms"] for r in read_jsonl(OUT / (f"need_forms_{DECOMP}.jsonl" if DECOMP
+                                                                          else "need_forms.jsonl"))}
+            if VERSIONS[VERSION].get("forms") == "oracle":
+                self.forms = oracle_forms(qs, sc)
             self.els = {d: load_elements(d) for d in qs.doc_id.unique()}
+            if self.cont:
+                self.heights = page_heights(qs.doc_id.unique())
             print(f"need forms for {len(self.forms)} questions, elements for {len(self.els)} documents "
                   f"({sum(map(len, self.els.values()))} elements)")
         if self.elem:
-            self.es = pd.read_pickle(OUT / "element_scores.pkl")
+            self.es = pd.read_pickle(OUT / ("element_scores" + (f"_{DECOMP}" if DECOMP else "")
+                                            + ("_tabhead" if TABLES.get("heading") else "") + ".pkl"))
+            self.rows = pickle.load(open(OUT / "table_text_scores.pkl", "rb")) if TABLES.get("rows") else None
             if facts and "evidence" in methods:
                 self.facts = load_facts()
 
@@ -227,8 +300,12 @@ class VersionInputs:
 
     def elements(self, r):
         sn = self.sc["need"][r.qid]
-        return Elements(self.els[r.doc_id], r.doc_pages, self.es["q"][r.qid], self.es["need"][r.qid],
-                        self.sc["q"][r.qid], sn)
+        E = Elements(self.els[r.doc_id], r.doc_pages, self.es["q"][r.qid], self.es["need"][r.qid],
+                     self.sc["q"][r.qid], sn)
+        if self.rows is not None:  # the table rows bonus (table_text.py), on every use of the element scores
+            b = table_rows_bonus(E, r, self.rows, TABLES["rows"])
+            E.q, E.need = E.q + b[0], E.need + b[1:]
+        return E
 
     def units(self, r, E, gamma=GAMMA):
         """The VLM's facts of one question as (options, r_need, r_q), or None when it has no aggregation."""
@@ -246,6 +323,35 @@ class VersionInputs:
             if fact["needs"]:
                 r_need[[j for j in range(len(r_need)) if j not in fact["needs"]], u] *= gamma
         return opts, r_need, np.clip(f["r_q"], 0, None)
+
+
+def oracle_forms(qs, sc):
+    """P2 upper bound: each need expects the form of the gold page it scores highest (out/page_tags.jsonl, one form
+    per gold page), or the question's labelled evidence forms when that page has no tag."""
+    tags = {(r["qid"], r["page"]): r["form"] for r in read_jsonl(OUT / "page_tags.jsonl")}
+    out, tagged = {}, 0
+    for r in qs.itertuples():
+        sn = sc["need"].get(r.qid)
+        if sn is None:
+            continue
+        forms = []
+        for row in np.atleast_2d(sn):
+            best = max(r.gold, key=lambda g: row[g - 1])
+            f = tags.get((r.qid, best))
+            tagged += f is not None
+            forms.append([f] if f in FORMS else list(r.mods) or ["any"])
+        out[r.qid] = forms
+    print(f"oracle need forms for {len(out)} questions ({tagged} needs from a page tag, the rest from the labels)")
+    return out
+
+
+def page_heights(doc_ids):
+    import pymupdf
+    out = {}
+    for d in doc_ids:
+        with pymupdf.open(DOC_DIR / d) as doc:
+            out[d] = [pg.rect.height for pg in doc]
+    return out
 
 
 def load_facts():
@@ -292,7 +398,7 @@ def main(candidates=False):
         return write_candidates(qs, vin)
     if vin.elem and "evidence" in methods and vin.facts is None:
         print("no VLM facts yet (units.py): evidence is left out")
-        methods = [m for m in methods if m != "evidence"]
+        methods = [m for m in methods if not m.startswith("evidence")]
     check_against_idea1(qs, sc)
 
     sel_rows, met_rows, sens_rows, choices = [], [], [], []
@@ -306,12 +412,14 @@ def main(candidates=False):
         E = vin.elements(r) if vin.elem else None
         egates = need_gates(forms, E.form) if vin.elem else None
         units = vin.units(r, E) if vin.elem else None
+        tab = table_channel(E, [r.question] + list(vin.decomp[r.qid]), w=1.0) if vin.elem and vin.tab else None
+        cont = continuation(E.els, vin.heights[r.doc_id]) if vin.elem and vin.cont else None
         for k in KS:
             sel = select_all(r, sq, b, sn, pooled, k)
             if vin.mod:
                 sel.update(select_mod(sq, sn, k, gates))
             if vin.elem:
-                more, got = select_elements(E, k, egates, units, evidence="evidence" in methods)
+                more, got = select_elements(E, k, egates, units, evidence="evidence" in methods, tab=tab, cont=cont)
                 sel.update(more)
                 if "evidence" in methods:
                     choices.append({"qid": int(r.qid), "k": k, "facts": got, "pages": sel["evidence"],
@@ -358,7 +466,7 @@ def main(candidates=False):
                 f.write(json.dumps(row) + "\n")
     ret = table(met_rows, ["method", "k"])
     ret.to_csv(VOUT / "retrieval.csv", index=False)
-    sens = table(sens_rows, ["method", "param", "k"])
+    sens = table(sens_rows, ["method", "param", "k"]) if sens_rows else pd.DataFrame(columns=["group"])
     sens.to_csv(VOUT / "sensitivity.csv", index=False)
 
     order = [m for m in methods if m != "gold"]

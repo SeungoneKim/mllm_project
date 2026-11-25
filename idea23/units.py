@@ -37,6 +37,13 @@ def main():
     import torch
     from transformers import AutoModel, AutoTokenizer
     rows = {r["qid"]: r for p in sorted(AGG.glob("facts_*.jsonl")) for r in read_jsonl(p)}
+    retried = 0
+    for p in sorted(AGG.glob("retry_*.jsonl")):  # aggregate.py --retry: a second ask for questions with no fact
+        for r in read_jsonl(p):
+            if r["facts"] and not rows.get(r["qid"], {}).get("facts"):
+                rows[r["qid"]], retried = {**r, "retried": True}, retried + 1
+    if retried:
+        print(f"{retried} questions have facts from the retry pass", flush=True)
     cands = {r["qid"]: r for r in read_jsonl(VOUT / "candidates.jsonl")}
     keep = {q: r for q, r in rows.items() if r["parsed"] and r["facts"]}
     qa = load_qa().set_index("qid")

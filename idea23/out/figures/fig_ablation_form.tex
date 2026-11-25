@@ -1,0 +1,53 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=8.10cm,paperheight=5.75cm,textwidth=8.10cm,textheight=5.75cm,margin=0pt,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}
+\begin{document}\noindent
+\definecolor{c868E8C}{HTML}{868E8C}
+\definecolor{cB5820A}{HTML}{B5820A}
+\begin{tikzpicture}[x=1cm,y=1cm,line join=round,line cap=round]
+\useasboundingbox (0,0) rectangle (8.10,5.75);
+\footnotesize
+\draw[black!10,line width=0.3pt] (1.650,1.950) -- (7.750,1.950);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,1.950) {0};
+\draw[black!10,line width=0.3pt] (1.650,2.650) -- (7.750,2.650);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,2.650) {20};
+\draw[black!10,line width=0.3pt] (1.650,3.350) -- (7.750,3.350);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,3.350) {40};
+\draw[black!10,line width=0.3pt] (1.650,4.050) -- (7.750,4.050);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,4.050) {60};
+\draw[black!10,line width=0.3pt] (1.650,4.750) -- (7.750,4.750);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,4.750) {80};
+\draw[black!10,line width=0.3pt] (1.650,5.450) -- (7.750,5.450);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,5.450) {100};
+\draw[black!45,line width=0.5pt] (1.650,1.950) -- (7.750,1.950);
+\draw[black!45,line width=0.5pt] (1.650,1.950) -- (1.650,5.450);
+\node[rotate=90,anchor=south,font=\scriptsize] at (0.970,3.700) {questions with all evidence (\%)};
+\node[anchor=north,font=\scriptsize] at (2.667,1.850) {none right};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (2.667,1.550) {$n=91$\\+0 / $-$0};
+\fill[c868E8C] (2.267,1.950) rectangle (2.647,4.064);
+\node[anchor=south,font=\tiny,text=black!60] at (2.457,4.104) {60.4};
+\fill[cB5820A] (2.687,1.950) rectangle (3.067,4.064);
+\node[anchor=south,font=\tiny,text=black!60] at (2.877,4.104) {60.4};
+\node[anchor=north,font=\scriptsize] at (4.700,1.850) {some right};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (4.700,1.550) {$n=21$\\+0 / $-$0};
+\fill[c868E8C] (4.300,1.950) rectangle (4.680,3.616);
+\node[anchor=south,font=\tiny,text=black!60] at (4.490,3.656) {47.6};
+\fill[cB5820A] (4.720,1.950) rectangle (5.100,3.616);
+\node[anchor=south,font=\tiny,text=black!60] at (4.910,3.656) {47.6};
+\node[anchor=north,font=\scriptsize] at (6.733,1.850) {all right};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (6.733,1.550) {$n=197$\\+1 / $-$1};
+\fill[c868E8C] (6.333,1.950) rectangle (6.713,3.690);
+\node[anchor=south,font=\tiny,text=black!60] at (6.523,3.730) {49.7};
+\fill[cB5820A] (6.753,1.950) rectangle (7.133,3.690);
+\node[anchor=south,font=\tiny,text=black!60] at (6.943,3.730) {49.7};
+\fill[c868E8C] (1.650,0.720) rectangle (1.910,0.980);
+\node[anchor=west,font=\scriptsize] at (2.050,0.850) {v0};
+\fill[cB5820A] (2.970,0.720) rectangle (3.230,0.980);
+\node[anchor=west,font=\scriptsize] at (3.370,0.850) {v1};
+\end{tikzpicture}
+\end{document}

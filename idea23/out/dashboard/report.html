@@ -1,0 +1,750 @@
+<title>What the Selectors Buy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root {
+  --paper: #F3F5F2; --surface: #FCFCFB; --raised: #FFFFFF;
+  --ink: #1A1D1C; --muted: #5E6665; --faint: #868E8C;
+  --line: #DEE2DD; --line-soft: #E9ECE8;
+  --accent: #3351A8; --hit: #00897B; --miss: #C23B22; --evid: #B5820A;
+  --hit-wash: #00897B1F; --miss-wash: #C23B221F; --evid-wash: #B5820A26; --accent-wash: #3351A814;
+  --sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121513; --surface: #181C19; --raised: #1E221F;
+    --ink: #E8EBE6; --muted: #9BA39D; --faint: #7C8580;
+    --line: #2C312D; --line-soft: #242822;
+    --accent: #7D95DE; --hit: #2BAD9C; --miss: #DE6349; --evid: #D4AE42;
+    --hit-wash: #2BAD9C26; --miss-wash: #DE634926; --evid-wash: #D4AE4226; --accent-wash: #7D95DE1A;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121513; --surface: #181C19; --raised: #1E221F;
+  --ink: #E8EBE6; --muted: #9BA39D; --faint: #7C8580;
+  --line: #2C312D; --line-soft: #242822;
+  --accent: #7D95DE; --hit: #2BAD9C; --miss: #DE6349; --evid: #D4AE42;
+  --hit-wash: #2BAD9C26; --miss-wash: #DE634926; --evid-wash: #D4AE4226; --accent-wash: #7D95DE1A;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 16px;
+       line-height: 1.62; margin: 0; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1060px; margin: 0 auto; padding-inline: 20px; padding-block: 0 72px; }
+
+h1, h2, h3, h4 { font-family: var(--sans); font-weight: 600; letter-spacing: -0.012em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2rem, 1.3rem + 2.8vw, 3rem); line-height: 1.05; letter-spacing: -0.028em; font-weight: 700; }
+h2 { font-size: clamp(1.4rem, 1.1rem + 1.1vw, 1.9rem); line-height: 1.14; }
+h3 { font-size: 1.1rem; line-height: 1.3; }
+h4 { font-size: 0.92rem; line-height: 1.3; }
+p { margin: 0; }
+.eyebrow { font-family: var(--mono); font-size: 0.68rem; font-weight: 500; letter-spacing: 0.14em;
+           text-transform: uppercase; color: var(--faint); }
+.lede { font-size: 1.12rem; color: var(--muted); max-width: 66ch; }
+.note { font-size: 0.87rem; color: var(--muted); max-width: 72ch; }
+.body-text { font-size: 1rem; color: var(--muted); max-width: 68ch; }
+.body-text b, .note b, .lede b { color: var(--ink); font-weight: 600; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+a { color: var(--accent); text-underline-offset: 2px; }
+
+section { padding-block: 46px; border-top: 1px solid var(--line); scroll-margin-top: 54px; }
+.stack { display: flex; flex-direction: column; gap: 20px; }
+.stack-sm { display: flex; flex-direction: column; gap: 11px; }
+.head { display: flex; flex-direction: column; gap: 9px; margin-bottom: 26px; }
+
+/* part divider */
+.part { padding-block: 54px 0; border-top: 2px solid var(--ink); }
+.part-no { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
+           color: var(--accent); margin-bottom: 10px; }
+.part h2 { font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.4rem); }
+
+header.top { padding-block: 54px 10px; }
+nav.jump { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line); }
+nav.jump .inner { max-width: 1060px; margin: 0 auto; padding-inline: 20px; display: flex; gap: 20px;
+  overflow-x: auto; scrollbar-width: none; }
+nav.jump .inner::-webkit-scrollbar { display: none; }
+nav.jump a { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none; padding-block: 12px; white-space: nowrap;
+  border-bottom: 2px solid transparent; }
+nav.jump a:hover, nav.jump a:focus-visible { color: var(--ink); border-bottom-color: var(--ink); }
+
+/* tables */
+.scroller { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-family: var(--mono); font-size: 0.78rem;
+        font-variant-numeric: tabular-nums; }
+th { text-align: right; font-weight: 500; color: var(--faint); font-size: 0.67rem; letter-spacing: 0.06em;
+     text-transform: uppercase; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+td { padding: 9px 12px; border-bottom: 1px solid var(--line-soft); text-align: right; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tbody tr:hover td { background: var(--accent-wash); }
+td.name { font-family: var(--sans); font-weight: 500; font-size: 0.83rem; white-space: normal; min-width: 11rem; }
+td.sub { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); white-space: normal; min-width: 13rem; }
+td.v { color: var(--faint); font-size: 0.72rem; }
+.best { color: var(--hit); font-weight: 600; }
+.dim { color: var(--faint); }
+tr.rule td { border-top: 2px solid var(--line); }
+tr.ceil td { color: var(--faint); font-style: italic; }
+
+/* spec table (the version comparison) */
+.spec td, .spec th { white-space: normal; }
+.spec td.yes { color: var(--hit); font-weight: 600; }
+.spec td.no { color: var(--faint); }
+
+/* kpi */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 14px; }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 15px 16px; }
+.kpi .k { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase;
+          color: var(--faint); }
+.kpi .v { font-family: var(--sans); font-size: 1.95rem; font-weight: 600; line-height: 1.1;
+          letter-spacing: -0.02em; font-variant-numeric: tabular-nums; margin-top: 4px; }
+.kpi .s { font-size: 0.82rem; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+.kpi.alarm { border-left: 3px solid var(--miss); } .kpi.alarm .v { color: var(--miss); }
+.kpi.good { border-left: 3px solid var(--hit); } .kpi.good .v { color: var(--hit); }
+
+/* bars */
+.bars { display: flex; flex-direction: column; gap: 6px; }
+.brow { display: grid; grid-template-columns: 205px 1fr; gap: 12px; align-items: center; }
+.blabel { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); text-align: right;
+          overflow-wrap: anywhere; }
+.btrack { display: flex; flex-direction: column; gap: 3px; }
+.bline { display: flex; align-items: center; gap: 7px; height: 16px; }
+.bfill { height: 13px; border-radius: 0 3px 3px 0; background: var(--accent); min-width: 2px; }
+.bfill.alt { background: color-mix(in srgb, var(--accent) 32%, var(--surface)); }
+.bval { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); font-variant-numeric: tabular-nums;
+        white-space: nowrap; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-family: var(--mono); font-size: 0.68rem;
+          color: var(--faint); }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.swatch { width: 11px; height: 11px; border-radius: 2px; border: 1px solid var(--line); display: inline-block; }
+
+/* the pipeline chain */
+.chain { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px; }
+.stage { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 15px 15px 13px;
+         display: flex; flex-direction: column; gap: 9px; border-top: 3px solid var(--faint); }
+.stage.works { border-top-color: var(--hit); }
+.stage.inert { border-top-color: var(--faint); }
+.stage.cond { border-top-color: var(--evid); }
+.stage.unknown { border-top-color: var(--line); border-top-style: dashed; }
+.stage .who { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.07em; text-transform: uppercase;
+              color: var(--faint); }
+.stage h4 { font-size: 0.98rem; }
+.stage .adds { font-size: 0.86rem; color: var(--muted); line-height: 1.45; }
+.stat { display: grid; grid-template-columns: auto 1fr; gap: 3px 9px; font-family: var(--mono); font-size: 0.7rem;
+        font-variant-numeric: tabular-nums; margin-top: auto; padding-top: 7px; border-top: 1px solid var(--line-soft); }
+.stat .lbl { color: var(--faint); } .stat .num { color: var(--ink); text-align: right; }
+.verdict { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.06em; text-transform: uppercase;
+           padding: 2px 7px; border-radius: 2px; align-self: flex-start; }
+.verdict.works { color: var(--hit); background: var(--hit-wash); }
+.verdict.inert { color: var(--faint); background: var(--line-soft); }
+.verdict.cond { color: var(--evid); background: var(--evid-wash); }
+.verdict.unknown { color: var(--muted); background: var(--line-soft); }
+
+/* ablation blocks */
+.abl { background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 17px 18px;
+       display: flex; flex-direction: column; gap: 12px; }
+.abl-head { display: flex; gap: 10px; align-items: baseline; justify-content: space-between; flex-wrap: wrap; }
+.abl-q { font-family: var(--mono); font-size: 0.71rem; color: var(--faint); }
+.delta { font-family: var(--mono); font-weight: 600; font-variant-numeric: tabular-nums; }
+.delta.up { color: var(--hit); } .delta.down { color: var(--miss); } .delta.flat { color: var(--faint); }
+.takeaway { font-size: 0.95rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: 13px; }
+.takeaway b { color: var(--ink); }
+
+.callout { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+           border-radius: 4px; padding: 15px 17px; font-size: 0.95rem; color: var(--muted); max-width: 76ch; }
+.callout b { color: var(--ink); }
+.callout.warn { border-left-color: var(--evid); }
+.loading { font-family: var(--mono); font-size: 0.78rem; color: var(--faint); padding: 24px 0; }
+footer { border-top: 1px solid var(--line); padding-block: 26px 0; }
+.links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.linkcard { font-family: var(--mono); font-size: 0.73rem; padding: 8px 12px; border: 1px solid var(--line);
+            border-radius: 4px; background: var(--surface); color: var(--muted); text-decoration: none; }
+.linkcard:hover { border-color: var(--accent); color: var(--accent); }
+
+@media (max-width: 640px) {
+  .brow { grid-template-columns: 1fr; gap: 2px; }
+  .blabel { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+<nav class="jump">
+  <div class="inner">
+    <a href="#setup">Setup</a>
+    <a href="#s1">1 &middot; v0 vs baselines</a>
+    <a href="#s2">2 &middot; v0 / v1 / v2</a>
+    <a href="#s3">3 &middot; v2 ablation</a>
+    <a href="#s4">4 &middot; Components</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">11-777 midterm &middot; Ideas 2 + 3 &middot; MMLongBench-Doc &middot; 310 multi-page + 453 single-page questions</p>
+  <h1 style="margin-block:14px 18px">What the Selectors Buy</h1>
+  <p class="lede">Four questions, in order. Does set coverage beat the published baselines, and does the reader
+  have headroom left? Do the three versions differ? Inside v2, what does the work? And for each component the
+  versions add &mdash; how good is it, and does the selector convert that into pages?</p>
+</header>
+
+<section id="setup">
+  <div class="head">
+    <p class="eyebrow">Setup</p>
+    <h2>One selector, three sets of inputs</h2>
+    <p class="note">The decomposer, the page encoder, the reader and the page budget k = 5 are identical across
+    versions. Only what the selector may look at changes, so any difference is the input's.</p>
+  </div>
+  <div class="scroller">
+    <table class="spec">
+      <thead><tr><th></th><th style="text-align:right">v0</th><th style="text-align:right">v1</th><th style="text-align:right">v2</th></tr></thead>
+      <tbody>
+        <tr><td class="name">Multimodal-aware</td><td class="no">No</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+        <tr><td class="name">Retrieval granularity</td><td>Page-level</td><td>Page-level</td><td>Evidence-level</td></tr>
+        <tr><td class="name">Expected evidence form</td><td class="no">Not considered</td><td class="yes">Considered</td><td class="yes">Considered</td></tr>
+        <tr><td class="name">Evidence form detection</td><td class="no">No</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+        <tr class="rule"><td class="sub">what the selector maximises</td>
+          <td class="v">need coverage over pages</td><td class="v">+ form discount &gamma;</td><td class="v">coverage over the VLM's facts</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:14px"><b>Two metrics.</b> <i>All evidence selected</i> is the share of questions
+  whose every labelled evidence page is among the five chosen &mdash; questions, not pages. <i>Reader accuracy</i> is
+  the benchmark's rule-based score above zero from Qwen2.5-VL-7B on those same five pages.</p>
+</section>
+
+<div class="part" id="s1">
+  <p class="part-no">Part 1</p>
+  <h2>v0 against the baselines, and the reader's headroom</h2>
+  <p class="body-text" style="margin-top:12px">Every selector here starts from the same ColQwen2.5 page scores;
+  they differ only in what they do with them. Multi-page questions at five pages.</p>
+</div>
+
+<section style="border-top:0;padding-top:26px">
+  <div class="stack">
+    <div class="stack-sm">
+      <h3>Set coverage against published baselines</h3>
+      <div class="scroller">
+        <table id="baseline-table">
+          <thead><tr><th>Selector</th><th>all evidence</th><th>reader correct</th><th>vs top-k (w/l)</th><th>p</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="body-text" id="baseline-note"></p>
+    </div>
+
+    <div class="stack-sm">
+      <h3>Does reasoning help the reader?</h3>
+      <div class="scroller">
+        <table id="reasoning-table">
+          <thead><tr><th>Pages given</th><th>short answer</th><th>reason first</th><th>delta</th><th>w/l</th><th>p</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="body-text" id="reasoning-note"></p>
+    </div>
+  </div>
+</section>
+
+<div class="part" id="s2">
+  <p class="part-no">Part 2</p>
+  <h2>v0 vs v1 vs v2</h2>
+  <p class="body-text" style="margin-top:12px">The three versions, then the two views that say where their wrong
+  answers come from and which modality each one drops.</p>
+</div>
+
+<section style="border-top:0;padding-top:26px">
+  <div class="stack">
+    <div class="kpis" id="headline-kpis"></div>
+
+    <div class="stack-sm">
+      <h3>Every version and control at five pages</h3>
+      <div class="scroller">
+        <table id="main-table">
+          <thead><tr><th>Selector</th><th>multi, all evidence</th><th>multi acc</th><th>single, all evidence</th><th>single acc</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="note" id="main-note"></p>
+    </div>
+
+    <div class="stack-sm">
+      <h3>Where the wrong answers come from</h3>
+      <p class="note">Every multi-page question in exactly one band. Only the red band is a retrieval problem: the
+      evidence was incomplete and the same reader answers correctly when handed the gold pages.</p>
+      <div class="bars" id="failure-bars"></div>
+      <p class="legend" id="failure-legend"></p>
+      <p class="body-text" id="failure-note"></p>
+    </div>
+
+    <div class="stack-sm">
+      <h3>Which modality each version drops</h3>
+      <p class="note">Share of the gold pages of each evidence form that the selector left out, over multi-page
+      questions. The form of a gold page is the one the reader names for it (<span class="mono">tag_pages.py</span>).</p>
+      <div class="scroller">
+        <table id="form-table"><thead><tr><th>Evidence form</th><th>gold pages</th></tr></thead><tbody></tbody></table>
+      </div>
+      <p class="body-text" id="form-note"></p>
+    </div>
+  </div>
+</section>
+
+<div class="part" id="s3">
+  <p class="part-no">Part 3</p>
+  <h2>Inside v2: what actually does the work</h2>
+  <p class="body-text" style="margin-top:12px">v2 changes two things at once &mdash; the unit that is scored, and a
+  VLM that reads the candidates. The ladder separates them; the controls change one thing about the VLM each.</p>
+</div>
+
+<section style="border-top:0;padding-top:26px">
+  <div class="stack">
+    <div class="stack-sm">
+      <h3>The ladder inside v2</h3>
+      <div class="scroller">
+        <table id="ladder-table">
+          <thead><tr><th>Selector</th><th>all evidence</th><th>reader correct</th><th>what it adds</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="body-text" id="ladder-note"></p>
+    </div>
+
+    <div class="stack-sm">
+      <h3>The controls: what the VLM reads, and which VLM</h3>
+      <div class="scroller">
+        <table id="control-table">
+          <thead><tr><th>Run</th><th>changed from v2</th><th>k = 3</th><th>k = 5</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="body-text" id="control-note"></p>
+    </div>
+  </div>
+</section>
+
+<div class="part" id="s4">
+  <p class="part-no">Part 4</p>
+  <h2>Each component: how good is it, and does it matter?</h2>
+  <p class="body-text" style="margin-top:12px">A component can fail two ways, and the aggregates above cannot tell
+  them apart: it can be <b>wrong</b>, or it can be <b>inert</b> &mdash; right, and the selector does nothing with it.
+  The first table is each component's own quality; the panels under it split the questions by whether the component
+  succeeded and compare the version that adds it with the version below.</p>
+</div>
+
+<section style="border-top:0;padding-top:26px">
+  <div class="stack">
+    <div class="stack-sm">
+      <h3>How good each component is at its own job</h3>
+      <div class="scroller">
+        <table id="quality-table">
+          <thead><tr><th>Component</th><th>model</th><th>its own metric</th><th>value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="stack-sm">
+      <h3>The expected-form predictor, per form</h3>
+      <div class="scroller">
+        <table id="formacc-table">
+          <thead><tr><th>Form</th><th>labelled</th><th>predicted</th><th>precision</th><th>recall</th><th>F1</th><th>form on the gold page predicted</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="body-text" id="formacc-note"></p>
+    </div>
+
+    <h3>Does the selector convert it?</h3>
+    <div class="stack" id="ablation-blocks"></div>
+
+    <div class="callout warn" id="gap-callout">
+      <b>One row of the setup table is still unmeasured: evidence form detection.</b>
+      Everything here tests the <i>predicted</i> forms. Whether PP-DocLayoutV3 assigns the right form to a page has
+      no ground truth in MMLongBench-Doc and was never evaluated &mdash; the one available proxy, agreement with the
+      per-page forms in <span class="mono">page_tags.jsonl</span>, needs the element index that
+      <span class="mono">segment.py</span> writes outside the repository. Given that the form gate is inert even
+      with a perfect prediction, this is where the remaining explanation has to be.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="note">Numbers from <span class="mono">idea23/out/dashboard/errors.json</span>
+  (<span class="mono">python error_export.py</span>); the same file drives the paper figures
+  (<span class="mono">python figures.py</span>). Reader Qwen2.5-VL-7B at 1,024 visual tokens a page; decomposer and
+  form predictor Qwen3-8B; retriever ColQwen2.5; v2 aggregation Qwen3-VL-8B. Nothing is trained on the benchmark.</p>
+  <div class="links">
+    <a class="linkcard" href="https://claude.ai/artifact/M7tZEe1Sqa6FmykSFiSyL2" target="_blank" rel="noopener">Per-question explorer &rarr;</a>
+    <a class="linkcard" href="https://claude.ai/artifact/EnRJiZRq5Z9GtmJz2ei9JJ" target="_blank" rel="noopener">Pipeline dashboard &rarr;</a>
+  </div>
+</footer>
+
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const $ = (s, r) => (r || document).querySelector(s);
+  const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
+  const f1 = (v) => (v == null ? "—" : v.toFixed(1));
+  const signed = (v) => (v > 0 ? "+" : v < 0 ? "−" : "±") + Math.abs(v).toFixed(1);
+  const kpi = (k, v, s, cls) => { const n = el("div", "kpi" + (cls ? " " + cls : ""));
+    n.append(el("div", "k", k), el("div", "v", v), el("div", "s", s)); return n; };
+  const wl = (w, l) => { const s = el("span", "wl");
+    s.append(el("span", "w", "+" + w), el("span", "s", "/"), el("span", "l", "−" + l)); return s; };
+
+  const ROWS = ["top-k", "v0 coverage", "v1 coverage + forms", "v2 facts, VLM reads crops",
+                "v2_page facts, VLM reads pages", "v2_page_eq, pages at the crops' budget",
+                "v2_32b facts, Qwen3-VL-32B on crops", "gold pages only"];
+  const SHORT = {
+    "top-k": "Top-k (M3DocRAG)", "v0 coverage": "v0 · need coverage",
+    "v1 coverage + forms": "v1 · + expected form", "v2 facts, VLM reads crops": "v2 · evidence facts",
+    "v2_page facts, VLM reads pages": "control · VLM reads whole pages",
+    "v2_page_eq, pages at the crops' budget": "control · whole pages, crop budget",
+    "v2_32b facts, Qwen3-VL-32B on crops": "control · Qwen3-VL-32B",
+    "gold pages only": "gold pages (reader ceiling)",
+  };
+  const CONTROLS = [
+    ["v2 facts, VLM reads crops", "— (the reference)"],
+    ["v2_page facts, VLM reads pages", "the VLM reads whole pages, not element crops"],
+    ["v2_page_eq, pages at the crops' budget", "whole pages at the crops' visual-token budget"],
+    ["v2_32b facts, Qwen3-VL-32B on crops", "Qwen3-VL-32B instead of 8B, crops unchanged"],
+  ];
+  const LADDER_ADDS = {
+    "top-k": "— the baseline",
+    "v0 coverage": "set coverage over the decomposed needs",
+    "v1 + forms": "+ the expected-form discount",
+    "element top-k": "scores element crops instead of pages",
+    "element coverage": "+ set coverage, at element level",
+    "elem. cov. + forms": "+ the form discount, at element level",
+    "v2 facts": "+ a VLM reading the candidates, coverage over its facts",
+  };
+  const QUALITY = [
+    ["Decomposition", "decomposition", "model", "questions split into ≥ 2 needs",
+     (q) => (100 - q.single_need_pct).toFixed(1) + "%  (" + q.n + " questions)"],
+    ["Expected evidence form", "expected_form", "model", "micro F1 against the labelled evidence sources",
+     (q) => q.micro_f1 + "%  (exact set " + q.exact_set_pct + "%, covers all labels " + q.covers_all_labels_pct + "%)"],
+    ["Evidence form detection", "form_detection", "model", "accuracy", () => "not measured"],
+    ["Evidence-level retrieval", "granularity", "model", "gold pages reaching the candidate pool",
+     (q) => q.gold_pages_in_candidate_pool_pct + "%  (all of a question's: " + q.all_gold_in_pool_pct + "%)"],
+    ["VLM fact aggregation", "vlm_facts", "model", "gold pages it saw and stated a fact about",
+     (q) => q.fact_recall_of_seen_gold_pct + "%  (whole pages: " + q.fact_recall_whole_pages_pct +
+            "%; no fact at all for " + q.no_fact_pct + "% of questions)"],
+  ];
+  const ABL_ORDER = ["decomposition", "expected form", "granularity", "vlm facts"];
+  const ABL_TITLE = {
+    "decomposition": "Decomposition — what v0 adds over top-k",
+    "expected form": "Expected evidence form — what v1 adds over v0",
+    "granularity": "Evidence-level retrieval — one half of what v2 adds",
+    "vlm facts": "VLM fact aggregation — the other half",
+  };
+  const ABL_TAKE = {
+    "decomposition": "On the 173 questions the decomposer does not split, v0 and top-k pick <b>exactly the same five pages</b> — 0 wins, 0 losses. Every point v0 scores comes from the 44% that split.",
+    "expected form": "The gate is <b>not broken, it is inert</b>. Where the prediction contains every labelled evidence source, and where it contains the form actually on each gold page, adding it moves complete recall by zero. Improving the predictor cannot help: 79% of gold pages already hold a form their needs expect.",
+    "granularity": "Element scores on their own are <b>slightly negative</b>. What they provide is the candidate pool, and that pool is a hard ceiling: where it misses a gold page — 30% of questions — recall is 2.2% for v0 and 0.0% for v2.",
+    "vlm facts": "v2's value is <b>entirely conditional on the VLM's recall</b>, and monotone in it. With facts on every gold page the selector converts almost perfectly (88.9 → 96.3); with facts on none it is <i>worse</i> than having no VLM.",
+  };
+  const FAIL_SEG = [
+    ["right", "var(--hit)", "answered correctly"],
+    ["wrong_complete", "var(--faint)", "wrong, every evidence page selected — the reader"],
+    ["wrong_missing_fixable", "var(--miss)", "wrong, evidence missing, right from the gold pages — retrieval"],
+    ["wrong_missing_hopeless", "var(--line)", "wrong, evidence missing, wrong from the gold pages too"],
+  ];
+  const FORM_METHODS = [["topk", "top-k"], ["coverage", "v0"], ["coverage_mod", "v1"], ["evidence", "v2"]];
+
+  let DATA = null;
+  const b = (label, group, k) => DATA.budget.find((r) => r.label === label && r.group === group && r.k === k);
+
+  /* ---- Part 1 ---- */
+  function drawBaselines() {
+    const rows = DATA.baselines.filter((r) => r.group === "multi");
+    const tb = $("#baseline-table tbody");
+    rows.forEach((r) => {
+      const tr = el("tr");
+      if (r.method === "coverage") tr.classList.add("rule");
+      tr.append(el("td", "name", r.label), el("td", r.method === "coverage" ? "best" : "", f1(r.complete)),
+        el("td", r.acc == null ? "dim" : "", r.acc == null ? "not read" : f1(r.acc)));
+      const w = el("td");
+      if (r.wins != null && r.method !== "topk") w.append(wl(r.wins, r.losses)); else w.textContent = "—";
+      tr.append(w, el("td", r.p != null && r.p < 0.05 ? "" : "dim", r.p == null ? "—" : r.p.toFixed(4)));
+      tb.append(tr);
+    });
+    const g = (m) => rows.find((r) => r.method === m);
+    $("#baseline-note").innerHTML =
+      "<b>All three published rerankers are worse than plain top-k.</b> MMR loses the most (" +
+      f1(g("mmr").complete) + "%, " + g("mmr").wins + " wins against " + g("mmr").losses +
+      " losses, p = " + g("mmr").p + ") — the most statistically solid non-trivial result in the project, and " +
+      "a negative one: forcing diversity without reference to the question pushes the evidence pages of a " +
+      "multi-page question apart, and those pages are <i>alike</i> by nature (a table continued, a run of slides). " +
+      "Decompose + RRF (" + f1(g("decomp_rrf").complete) + "%) uses the same needs as v0 but fuses their rankings " +
+      "by summation; v0's set coverage takes a max per need instead and reaches " + f1(g("coverage").complete) +
+      "%. BM25 alone collapses to " + f1(g("bm25").complete) + "%: the text layer cannot find chart or figure evidence.";
+  }
+
+  function drawReasoning() {
+    const tb = $("#reasoning-table tbody");
+    const NAME = { topk: "top-k's five pages", coverage: "v0's five pages", gold: "the gold pages only" };
+    DATA.reasoning.forEach((r) => {
+      const tr = el("tr");
+      const d = r.reasoning - r.short;
+      tr.append(el("td", "name", NAME[r.method] || r.method), el("td", null, f1(r.short)),
+        el("td", null, f1(r.reasoning)), el("td", d > 0 ? "best" : "", signed(d)));
+      const w = el("td"); w.append(wl(r.wins, r.losses)); tr.append(w);
+      tr.append(el("td", r.p < 0.05 ? "" : "dim", r.p.toFixed(4)));
+      tb.append(tr);
+    });
+    const gold = DATA.reasoning.find((r) => r.method === "gold");
+    $("#reasoning-note").innerHTML =
+      "Asking the same reader to reason before answering is worth about a point on retrieved pages and <b>" +
+      signed(gold.reasoning - gold.short) + " points on the gold pages</b> (" + gold.wins + "/" + gold.losses +
+      ", p = " + gold.p + "). The reader's headroom is largest exactly where the evidence is already right, which " +
+      "is the same conclusion the failure bands reach in Part 2. The ablation ran for top-k, v0 and the gold pages " +
+      "only: <span class='mono'>out/reader_cot</span> does not hold v1's or v2's page sets (289 of 310 and 108 of " +
+      "310), and scoring the covered part would be scoring the subset where they agree with v0.";
+  }
+
+  /* ---- Part 2 ---- */
+  function drawVersions() {
+    const g = b("gold pages only", "multi", 0) || DATA.budget.find((r) => r.label === "gold pages only" && r.group === "multi");
+    const topk = b("top-k", "multi", 5), v0 = b("v0 coverage", "multi", 5),
+          v2 = b("v2 facts, VLM reads crops", "multi", 5), vp = b("v2_page facts, VLM reads pages", "multi", 5);
+    $("#headline-kpis").append(
+      kpi("top-k baseline", f1(topk.complete) + "%", "multi-page, all evidence selected at five pages"),
+      kpi("best of our three", f1(v2.complete) + "%", "v2, " + signed(v2.complete - topk.complete) + " pts over top-k", "good"),
+      kpi("best control", f1(vp.complete) + "%", "the VLM reading whole pages instead of crops", "good"),
+      kpi("reader ceiling", f1(g.acc) + "%", "accuracy from the gold pages alone", "alarm"));
+
+    const tb = $("#main-table tbody");
+    const bestOf = (group, key) => Math.max(...ROWS.filter((l) => l !== "gold pages only")
+      .map((l) => { const r = b(l, group, 5); return r && r[key] != null ? r[key] : -1; }));
+    const bests = { mc: bestOf("multi", "complete"), ma: bestOf("multi", "acc"),
+                    cc: bestOf("control", "complete"), ca: bestOf("control", "acc") };
+    ROWS.forEach((label) => {
+      const m = b(label, "multi", 5) || DATA.budget.find((r) => r.label === label && r.group === "multi");
+      const c = b(label, "control", 5) || DATA.budget.find((r) => r.label === label && r.group === "control");
+      if (!m && !c) return;
+      const tr = el("tr");
+      const gold = label === "gold pages only";
+      if (gold || label === "v2_page facts, VLM reads pages") tr.classList.add("rule");
+      if (gold) tr.classList.add("ceil");
+      tr.append(el("td", "name", SHORT[label] || label));
+      [[m, "complete", "mc"], [m, "acc", "ma"], [c, "complete", "cc"], [c, "acc", "ca"]].forEach(([r, key, bk]) => {
+        const val = gold && key === "complete" ? "—" : (r && r[key] != null ? f1(r[key]) : "—");
+        tr.append(el("td", !gold && r && r[key] === bests[bk] ? "best" : gold ? "dim" : "", val));
+      });
+      tb.append(tr);
+    });
+    $("#main-note").innerHTML =
+      "v1 scores exactly what v0 does on multi-page questions. v2 adds " + f1(v2.complete - v0.complete) +
+      " points, and the control that only changes what the VLM reads adds " + f1(vp.complete - v2.complete) +
+      " more — which is Part 3. The single-page columns are the control a multi-page selector must not damage; " +
+      "none of them do.";
+  }
+
+  function drawFailure() {
+    const rows = DATA.failure_split.filter((r) => r.group === "multi");
+    const host = $("#failure-bars");
+    const byMethod = { topk: "top-k", coverage: "v0", coverage_mod: "v1", evidence: "v2", evidence_pagevlm: "v2_page" };
+    rows.forEach((r) => {
+      const row = el("div", "brow");
+      row.append(el("div", "blabel", byMethod[r.method] || r.method));
+      const track = el("div", "btrack");
+      const line = el("div", "bline");
+      line.style.gap = "0";
+      FAIL_SEG.forEach(([key, colour, label]) => {
+        const seg = el("div", "bfill");
+        seg.style.width = (100 * r[key]) / r.n + "%";
+        seg.style.background = colour;
+        seg.style.borderRadius = "0";
+        seg.title = label + ": " + r[key];
+        line.append(seg);
+      });
+      line.append(el("span", "bval", r.right + " / " + r.wrong_missing_fixable + " / " +
+        (r.wrong_complete + r.wrong_missing_hopeless)));
+      track.append(line);
+      row.append(track);
+      host.append(row);
+    });
+    const lg = $("#failure-legend");
+    FAIL_SEG.forEach(([, colour, label]) => {
+      const s = el("span");
+      const i = el("i", "swatch"); i.style.background = colour; i.style.borderColor = colour;
+      s.append(i, document.createTextNode(label));
+      lg.append(s);
+    });
+    const t = rows.find((r) => r.method === "topk"), v = rows.find((r) => r.method === "evidence");
+    $("#failure-note").innerHTML =
+      "The band retrieval can win is <b>" + v.wrong_missing_fixable + " to " + t.wrong_missing_fixable +
+      " questions wide</b>. The band where every evidence page was selected and the answer is still wrong is " +
+      t.wrong_complete + " to " + v.wrong_complete + ", and it does not move between versions. v2 shrinks the " +
+      "red band from " + t.wrong_missing_fixable + " to " + v.wrong_missing_fixable + " and turns " +
+      (v.right - t.right) + " more questions right; the grey band is untouched. The trailing numbers are " +
+      "correct / retrieval-attributable / reader-attributable.";
+  }
+
+  function drawForms() {
+    const data = DATA.missed_by_form.filter((r) => r.group === "multi");
+    const forms = [...new Set(data.map((r) => r.form))];
+    const head = $("#form-table thead tr");
+    FORM_METHODS.forEach(([, lab]) => head.append(el("th", null, lab)));
+    const tb = $("#form-table tbody");
+    forms.forEach((form) => {
+      const tr = el("tr");
+      const vals = FORM_METHODS.map(([m]) => (data.find((r) => r.form === form && r.method === m) || {}).missed_pct);
+      const worst = Math.max(...vals.filter((v) => v != null));
+      tr.append(el("td", "name", form),
+        el("td", "dim", String((data.find((r) => r.form === form) || {}).pages)));
+      vals.forEach((v) => tr.append(el("td", v === worst ? "" : "", v == null ? "—" : f1(v))));
+      tb.append(tr);
+    });
+    const tbl = (f, m) => (data.find((r) => r.form === f && r.method === m) || {}).missed_pct;
+    $("#form-note").innerHTML =
+      "<b>Tables are the hard modality for every version</b> — missed " + f1(tbl("Table", "topk")) +
+      "% by top-k against 22 to 32% for everything else — and the only form on which the versions separate " +
+      "(" + f1(tbl("Table", "topk")) + " → " + f1(tbl("Table", "coverage")) + " → " +
+      f1(tbl("Table", "coverage_mod")) + " → " + f1(tbl("Table", "evidence")) + "). v2's one regression is " +
+      "Figure (" + f1(tbl("Figure", "coverage")) + " → " + f1(tbl("Figure", "evidence")) +
+      "), consistent with cropping a figure away from the caption that identifies it.";
+  }
+
+  /* ---- Part 3 ---- */
+  function drawLadder() {
+    const rows = DATA.ladder.filter((r) => r.group === "multi");
+    const tb = $("#ladder-table tbody");
+    const best = Math.max(...rows.map((r) => r.complete));
+    rows.forEach((r) => {
+      const tr = el("tr");
+      if (r.method === "elem_topk") tr.classList.add("rule");
+      tr.append(el("td", "name", r.label), el("td", r.complete === best ? "best" : "", f1(r.complete)),
+        el("td", null, f1(r.acc)), el("td", "sub", LADDER_ADDS[r.label] || ""));
+      tb.append(tr);
+    });
+    const g = (m) => rows.find((r) => r.method === m);
+    $("#ladder-note").innerHTML =
+      "Granularity on its own buys nothing: element top-k is <b>below</b> page top-k (" + f1(g("elem_topk").complete) +
+      " vs " + f1(g("topk").complete) + "), and element coverage lands at " + f1(g("elem_coverage").complete) +
+      " against page coverage's " + f1(g("coverage").complete) + ". The form gate does nothing at element level " +
+      "either (" + f1(g("elem_coverage_mod").complete) + "). The whole of v2's gain is the last rung — the VLM " +
+      "reading the candidates and coverage running over its facts.";
+  }
+
+  function drawControls() {
+    const tb = $("#control-table tbody");
+    CONTROLS.forEach(([label, change]) => {
+      const k3 = b(label, "multi", 3), k5 = b(label, "multi", 5);
+      if (!k5) return;
+      const tr = el("tr");
+      tr.append(el("td", "name", SHORT[label] || label), el("td", "sub", change));
+      [k3, k5].forEach((r) => {
+        const td = el("td");
+        td.append(el("span", null, f1(r.complete)), el("span", "dim", " / "), el("span", null, f1(r.acc)));
+        tr.append(td);
+      });
+      tb.append(tr);
+    });
+    const v2 = b("v2 facts, VLM reads crops", "multi", 5), vp = b("v2_page facts, VLM reads pages", "multi", 5),
+          ve = b("v2_page_eq, pages at the crops' budget", "multi", 5), v32 = b("v2_32b facts, Qwen3-VL-32B on crops", "multi", 5);
+    const q = DATA.component_quality.vlm_facts;
+    $("#control-note").innerHTML =
+      "Reading whole pages instead of crops is worth <b>" + signed(vp.complete - v2.complete) +
+      " points</b>, and " + signed(ve.complete - v2.complete) + " even at the crops' own token budget — so it " +
+      "is page context, not budget. A larger VLM on the same crops reaches " + f1(v32.complete) +
+      ", about what the 8B reaches on whole pages. The mechanism is visible upstream: the 8B states a fact about " +
+      q.fact_recall_of_seen_gold_pct + "% of the gold pages it sees as crops and " + q.fact_recall_whole_pages_pct +
+      "% of the same pages read whole. <b>The element level contributes nothing of its own on this benchmark</b>; " +
+      "what works is a VLM reading about ten candidate pages and stating facts.";
+  }
+
+  /* ---- Part 4 ---- */
+  function drawQuality() {
+    const q = DATA.component_quality;
+    const tb = $("#quality-table tbody");
+    QUALITY.forEach(([name, key, modelKey, metric, fmt]) => {
+      const tr = el("tr");
+      const unmeasured = key === "form_detection";
+      if (unmeasured) tr.classList.add("ceil");
+      tr.append(el("td", "name", name), el("td", "v", q[key][modelKey]), el("td", "sub", metric),
+        el("td", unmeasured ? "dim" : "best", fmt(q[key])));
+      tb.append(tr);
+    });
+
+    const per = q.expected_form.per_form;
+    const tb2 = $("#formacc-table tbody");
+    per.forEach((r) => {
+      const tr = el("tr");
+      tr.append(el("td", "name", r.form), el("td", "dim", String(r.labelled)), el("td", "dim", String(r.predicted)),
+        el("td", null, f1(r.precision)), el("td", null, f1(r.recall)), el("td", null, f1(r.f1)),
+        el("td", null, r.page_hit == null ? "—" : f1(r.page_hit)));
+      tb2.append(tr);
+    });
+    const tbl = per.find((r) => r.form === "Table"), fig = per.find((r) => r.form === "Figure"),
+          lay = per.find((r) => r.form === "Layout");
+    $("#formacc-note").innerHTML =
+      "The predictor sees the question only; the benchmark's evidence-source labels are never shown to it. " +
+      "<b>Table is over-predicted</b> (" + tbl.predicted + " predictions against " + tbl.labelled +
+      " labels, precision " + f1(tbl.precision) + "%): anything numeric gets guessed as a table. Figure is the " +
+      "opposite, conservative (precision " + f1(fig.precision) + "%, recall " + f1(fig.recall) +
+      "%) — it only says Figure when the question names a picture. Layout is close to unusable (F1 " +
+      f1(lay.f1) + "%). Micro F1 over all forms is " + q.expected_form.micro_f1 + "%, against " +
+      "41.9% for always answering “Table + Text”, so there is real signal — it just does not reach " +
+      "the page sets, which is the next table.";
+  }
+
+  function drawAblation() {
+    const host = $("#ablation-blocks");
+    ABL_ORDER.forEach((component) => {
+      const rows = DATA.ablation.filter((r) => r.component === component);
+      if (!rows.length) return;
+      const box = el("div", "abl");
+      const head = el("div", "abl-head");
+      head.append(el("h3", null, ABL_TITLE[component]));
+      box.append(head);
+      [...new Set(rows.map((r) => r.question))].forEach((qn) => {
+        const sub = rows.filter((r) => r.question === qn);
+        const block = el("div", "stack-sm");
+        block.append(el("p", "abl-q", qn + "   ·   " + sub[0].base + " → " + sub[0].new));
+        const sc = el("div", "scroller");
+        const t = el("table"), th = el("thead"), htr = el("tr");
+        ["split", "n", sub[0].base, sub[0].new, "delta", "w/l", "p"].forEach((h) => htr.append(el("th", null, h)));
+        th.append(htr);
+        const tb = el("tbody");
+        sub.forEach((r) => {
+          const tr = el("tr");
+          const d = r.new_complete - r.base_complete;
+          tr.append(el("td", "name", r.split), el("td", "dim", String(r.n)),
+            el("td", null, f1(r.base_complete)), el("td", null, f1(r.new_complete)),
+            el("td", d > 0.5 ? "delta up" : d < -0.5 ? "delta down" : "delta flat", signed(d)),
+            el("td", "dim", r.wins + "/" + r.losses),
+            el("td", r.p < 0.1 ? "" : "dim", r.p.toFixed(3)));
+          tb.append(tr);
+        });
+        t.append(th, tb); sc.append(t); block.append(sc); box.append(block);
+      });
+      const take = el("div", "takeaway");
+      take.innerHTML = ABL_TAKE[component];
+      box.append(take);
+      host.append(box);
+    });
+  }
+
+  fetch("errors.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => {
+      DATA = d;
+      [["baselines", drawBaselines], ["reasoning", drawReasoning], ["versions", drawVersions],
+       ["failure", drawFailure], ["forms", drawForms], ["ladder", drawLadder], ["controls", drawControls],
+       ["quality", drawQuality], ["ablation", drawAblation]].forEach(([name, fn]) => {
+        try { fn(); } catch (err) { console.error("section " + name + " failed", err); }
+      });
+    })
+    .catch((e) => {
+      const p = el("p", "loading", "Could not load errors.json (" + e.message +
+        "). Serve this folder over HTTP: python -m http.server, from idea23/out/dashboard.");
+      $("#ablation-blocks").append(p);
+    });
+})();
+</script>

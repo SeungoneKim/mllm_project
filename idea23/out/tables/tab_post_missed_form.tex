@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+  Selector & Text (186) & Layout (49) & Table (195) & Chart (103) & Figure (208) \\
+  \midrule
+  Top-$k$ (M3DocRAG) & 30.1 & 24.5 & 46.2 & 29.1 & 31.7 \\
+  v0: need coverage & 30.1 & 24.5 & 44.1 & 29.1 & 31.2 \\
+  v2: element coverage, expected form & 30.1 & 28.6 & 42.1 & 28.2 & 32.7 \\
+  VLM facts from whole pages & 28.0 & 20.4 & 33.3 & 19.4 & 34.1 \\
+  + page a table continues on & 28.0 & 20.4 & 31.3 & 19.4 & 34.1 \\
+  + table text in the fill-up & 28.0 & 20.4 & 27.7 & 19.4 & 33.7 \\
+  + page text channel & 27.4 & 20.4 & 26.2 & 18.4 & 33.7 \\
+  + statement needs, table headings and rows for the VLM's candidates & 26.9 & 30.6 & 17.9 & 19.4 & 34.6 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Share of the multi-page questions' gold pages that the $k=5$ pages miss, by the gold page's evidence form (number of gold pages in brackets), as each retrieval step is added.}
+\label{tab:post_missed_form}
+\end{table}

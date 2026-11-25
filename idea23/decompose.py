@@ -5,6 +5,14 @@
 The needs are the sub-queries d_1..d_m of the coverage objective (selection.py) and of the decomposition baseline.
 The few-shot examples are written by hand and do not come from MMLongBench-Doc, so nothing is fit to the test set.
 A reply that does not parse falls back to the question itself (m = 1), and is counted in the log.
+
+  DECOMP=d2 python decompose.py          # the second prompt (TODO.md P1) -> out/decomp_d2.jsonl
+
+The first prompt leaves 56% of the multi-page questions as one need, and on those coverage picks the same pages as
+top-k. They are mostly counting and enumeration, implicit formulas (financial ratios) and comparisons. The second
+prompt (SYSTEM_D2, EXAMPLES_D2) adds a rule for each of the three, with new hand-written examples that again do not
+come from MMLongBench-Doc. It was written after reading the midterm's failure analysis, which is test data, so its
+numbers on the test questions are not a clean held-out result.
 """
 import argparse
 import json
@@ -46,9 +54,66 @@ EXAMPLES = [
 ]
 
 
+SYSTEM_D2 = SYSTEM.replace("- Use at most 4 queries.", """\
+- Counting and listing: if the things to count or list are spread over several parts of the document (several \
+years, groups, sections, charts or tables), write one query for each part. If the question does not say which parts, \
+write one query for the things themselves and one for the section, table or chart that most likely lists them.
+- Formulas: if the answer is a ratio, margin, rate, growth, average, per-share value, difference or total that the \
+document may not state directly, write one query for each quantity in its formula, using the names they have in \
+reports and financial statements (e.g. "net income", "total shareholders' equity", "total current liabilities").
+- Comparisons: if the question compares or ranks things, write one query for each thing compared.
+- Use at most 4 queries.""")
+
+EXAMPLES_D2 = EXAMPLES + [
+    ("What is the company's return on equity for fiscal year 2022? Round to two decimals.",
+     ["net income for fiscal year 2022", "total shareholders' equity for fiscal year 2022"]),
+    ("What is the quick ratio of the firm at the end of 2020?",
+     ["cash and cash equivalents and accounts receivable at the end of 2020",
+      "inventories at the end of 2020", "total current liabilities at the end of 2020"]),
+    ("Which of the three regions grew its sales fastest between 2017 and 2019?",
+     ["sales by region in 2017", "sales by region in 2019"]),
+    ("How many students from each faculty took part in the exchange programme in 2016 and 2017 in total?",
+     ["exchange programme participants by faculty in 2016", "exchange programme participants by faculty in 2017"]),
+    ("List all the awards the museum has received.",
+     ["awards received by the museum", "section of the report listing the museum's awards and recognition"]),
+]
+# d3 (tables, retrieval side): d2, and each query for a reported quantity also names the statement or table that
+# reports it. 37 of the 45 table gold pages that never reach the VLM are financial statements behind a ratio question
+# (out/v2_page_fix/table_check.md); the pages are titled by their statement ("CONSOLIDATED BALANCE SHEETS"), which the
+# page text channel and the page image can match. The examples are again written by hand.
+SYSTEM_D3 = SYSTEM_D2.replace("- Comparisons:", """\
+- Where it is reported: if a quantity is normally reported in a financial statement or a standard table, add its \
+name to the query (e.g. "net income in the consolidated statements of income", "total assets in the consolidated \
+balance sheets", "depreciation and amortization in the consolidated statements of cash flows").
+- Comparisons:""")
+EXAMPLES_D3 = EXAMPLES + [
+    ("What is the company's return on equity for fiscal year 2022? Round to two decimals.",
+     ["net income for fiscal year 2022 in the consolidated statements of income",
+      "total shareholders' equity for fiscal year 2022 in the consolidated balance sheets"]),
+    ("What is the quick ratio of the firm at the end of 2020?",
+     ["cash and cash equivalents and accounts receivable at the end of 2020 in the consolidated balance sheets",
+      "inventories at the end of 2020 in the consolidated balance sheets",
+      "total current liabilities at the end of 2020 in the consolidated balance sheets"]),
+    ("What was the free cash flow of the group in 2018?",
+     ["net cash provided by operating activities in 2018 in the consolidated statements of cash flows",
+      "capital expenditures (purchases of property and equipment) in 2018 in the consolidated statements of cash "
+      "flows"]),
+    ("Which of the three regions grew its sales fastest between 2017 and 2019?",
+     ["sales by region in 2017", "sales by region in 2019"]),
+    ("How many students from each faculty took part in the exchange programme in 2016 and 2017 in total?",
+     ["exchange programme participants by faculty in 2016", "exchange programme participants by faculty in 2017"]),
+    ("List all the awards the museum has received.",
+     ["awards received by the museum", "section of the report listing the museum's awards and recognition"]),
+]
+PROMPTS = {"d1": (SYSTEM, EXAMPLES), "d2": (SYSTEM_D2, EXAMPLES_D2), "d3": (SYSTEM_D3, EXAMPLES_D3)}
+VARIANT = os.environ.get("DECOMP", "d1")
+OUT_FILE = OUT / ("decomp.jsonl" if VARIANT == "d1" else f"decomp_{VARIANT}.jsonl")
+
+
 def messages(question):
-    msgs = [{"role": "system", "content": SYSTEM}]
-    for q, needs in EXAMPLES:
+    system, examples = PROMPTS[VARIANT]
+    msgs = [{"role": "system", "content": system}]
+    for q, needs in examples:
         msgs += [{"role": "user", "content": f"Question: {q}"},
                  {"role": "assistant", "content": json.dumps({"queries": needs})}]
     msgs.append({"role": "user", "content": f"Question: {question.strip()}"})
@@ -74,7 +139,7 @@ def main(limit):
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
     qs = test_questions(load_qa())
-    out_file = OUT / "decomp.jsonl"
+    out_file = OUT_FILE
     done = {r["qid"] for r in read_jsonl(out_file)}
     todo = qs[~qs.qid.isin(done)].head(limit or None)
     print(f"{len(qs)} test questions, {len(done)} done, {len(todo)} to go", flush=True)
