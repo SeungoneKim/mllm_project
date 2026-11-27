@@ -652,4 +652,26 @@ multi-page questions: top-k 42.2 (v0), need coverage 43.0, and v2_page_tab_nr's 
 the best selector. The gain is real but much smaller than on MMLongBench-Doc (+2.6 against +13.2 points). One reason
 is the VLM's candidates: they hold every gold page for 58.4% of the multi-page questions, against 64.2% for
 ColQwen2.5's top pages at the same count (72.9 against 70.6 on MMLongBench-Doc), so the candidate routes
-(Elements.candidates) do not carry over. The readers have not been run on LongDocURL yet.
+(Elements.candidates) do not carry over.
+
+Readers on LongDocURL (Qwen3-VL-8B, `out_longdocurl/reader_qwen3vl8b/` and `reader_cot_qwen3vl8b/`; top-k and
+coverage from v0, the rest from v2_page_tab_nr). Accuracy is the share of questions with an official score of at
+least 0.5 (score_ldu.Binary); the official "generalized accuracy" (mean score) is 2 to 3 points lower throughout.
+
+| pages | multi, short | multi, reasoning first | single, short |
+|---|---|---|---|
+| top-k | 61.5 | 61.2 | 61.7 |
+| need coverage | 61.1 | 61.4 | 61.9 |
+| evidence | 61.6 | **63.1** | 61.9 |
+| evidence_cont_tab0.25 | 61.7 | 62.6 | 61.6 |
+| gold pages | 69.1 | 68.4 | 66.2 |
+
+- The selectors do not change the answers on LongDocURL. evidence_cont_tab0.25 against top-k is 46 wins to 43
+  losses with short answers (p = 0.83) and 82 to 66 with reasoning (p = 0.22; dev 23 to 24, test 59 to 42).
+  Single-page accuracy does not drop (32 to 33).
+- Reasoning first does not help the 8B reader here (61.5 against 61.2 on top-k), unlike on MMLongBench-Doc (+11).
+- Gold pages are 7 to 8 points above top-k, so there is room for retrieval, but our selectors take only 2.6 points
+  of complete@5 from it, and those do not reach the answers.
+- Accuracy is much higher than on MMLongBench-Doc (61 against 26 on top-k) because the official scorer gives credit
+  for close matches: strings by ANLS (a misspelt string scores 0.98), list items by their best ANLS match, so
+  "ITEM NUMBER 26" in place of "28" counts. Strings are right 79% of the time, integers and lists about 50%.

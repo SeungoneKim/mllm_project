@@ -1,0 +1,409 @@
+{"qid": 5, "pages": [39, 40, 43, 44, 46], "pred": "Figure 20", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 11, "pages": [47, 66, 74, 75, 77], "pred": "C", "input_tokens": 2443, "image_tokens": 2280}
+{"qid": 18, "pages": [5, 20, 21, 27, 29], "pred": "A", "input_tokens": 4032, "image_tokens": 3885}
+{"qid": 25, "pages": [3, 5, 21, 41, 43], "pred": "['Section 6: Grey seal predation (cetaceans)']", "input_tokens": 3916, "image_tokens": 3795}
+{"qid": 31, "pages": [7, 8, 46, 47, 49], "pred": "['Table 3-5. Experiences regarding brown bears']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 36, "pages": [18, 19, 20, 21, 99], "pred": "Mice", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 42, "pages": [2, 21, 25, 53, 63], "pred": "Typic Torripsamment", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 47, "pages": [2, 8, 18, 19, 31], "pred": "['Stock-Based Compensation Expense', 'Stock-Based Compensation']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 53, "pages": [13, 56, 57, 61, 62], "pred": "['Table 6-6. Concentration (in mg/kg) of Non-Target Analytes']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 59, "pages": [10, 30, 43, 45, 46], "pred": "δ(t) = δ₀(1 - 0.4 sin(6t))", "input_tokens": 3910, "image_tokens": 3795}
+{"qid": 63, "pages": [42, 84, 86, 87, 90], "pred": "(A). GE2a", "input_tokens": 3980, "image_tokens": 3831}
+{"qid": 69, "pages": [33, 74, 86, 87, 88], "pred": "No", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 74, "pages": [65, 66, 68, 69, 70], "pred": "7.1.2 Multi-Family Homes", "input_tokens": 4042, "image_tokens": 3840}
+{"qid": 78, "pages": [9, 21, 22, 36, 37], "pred": "We would fall into comas and eventually die.", "input_tokens": 2432, "image_tokens": 2340}
+{"qid": 84, "pages": [2, 3, 5, 43, 68], "pred": "45322", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 90, "pages": [6, 9, 58, 59, 63], "pred": "10", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 96, "pages": [15, 17, 18, 40, 66], "pred": "École Normale Supérieure", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 102, "pages": [11, 13, 45, 50, 51], "pred": "['Appendix A: Overview of CLMRS currently in place in the cocoa sector in Côte d’Ivoire and Ghana', 'Appendix A', 'Appendix A: Overview of CLMRS projects reviewed, by component']", "input_tokens": 3923, "image_tokens": 3795}
+{"qid": 108, "pages": [40, 41, 42, 57, 61], "pred": "A", "input_tokens": 3989, "image_tokens": 3840}
+{"qid": 114, "pages": [36, 38, 40, 59, 60], "pred": "16. FAIR VALUE OF FINANCIAL INSTRUMENTS", "input_tokens": 4067, "image_tokens": 3840}
+{"qid": 119, "pages": [7, 18, 27, 61, 67], "pred": "3.3 Enjeux internationaux de la question de cohérence des politiques", "input_tokens": 4025, "image_tokens": 3795}
+{"qid": 123, "pages": [16, 17, 18, 22, 70], "pred": "Schedule of Trust Fund Reserves, Statement of Miscellaneous Trust Escrows, Statement of Miscellaneous Trust Reserves, CASH RECONCILIATION JUNE 30, 2015, ANALYSIS OF SEWER UTILITY ASSESSMENT TRUST CASH AND INVESTMENTS", "input_tokens": 3983, "image_tokens": 3780}
+{"qid": 128, "pages": [77, 82, 83, 120, 146], "pred": "['ACCELERATE', 'EMPOWER']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 135, "pages": [17, 42, 44, 62, 66], "pred": "Purdue University", "input_tokens": 1271, "image_tokens": 1170}
+{"qid": 141, "pages": [25, 32, 33, 41, 56], "pred": "use Introspector API correctly and specify the stop class", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 148, "pages": [12, 13, 22, 26, 28], "pred": "10. SHARE CAPITAL", "input_tokens": 4043, "image_tokens": 3840}
+{"qid": 152, "pages": [13, 32, 78, 93, 118], "pred": "8172", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 159, "pages": [5, 44, 46, 99, 100], "pred": "$21 million", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 164, "pages": [14, 15, 16, 19, 28], "pred": "B", "input_tokens": 4023, "image_tokens": 3840}
+{"qid": 170, "pages": [4, 16, 17, 18, 28], "pred": "5", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 175, "pages": [3, 18, 20, 21, 68], "pred": "['ARTICLE 5 TESTING AND INVESTIGATIONS']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 180, "pages": [8, 11, 13, 125, 126], "pred": "57 feet 5 inches", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 185, "pages": [39, 90, 97, 101, 105], "pred": "0.018", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 189, "pages": [26, 41, 42, 47, 63], "pred": "8.5", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 195, "pages": [18, 21, 28, 29, 30], "pred": "PLAN COMMISSION APPLICATION FORM", "input_tokens": 4022, "image_tokens": 3792}
+{"qid": 200, "pages": [19, 49, 52, 53, 54], "pred": "Yes", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 205, "pages": [7, 10, 11, 60, 61], "pred": "['Renewable energy: Solar capacity', 'Renewable energy: Wind capacity']", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 212, "pages": [13, 21, 22, 26, 47], "pred": "2.3.3 Communication Implementation", "input_tokens": 4025, "image_tokens": 3795}
+{"qid": 219, "pages": [7, 19, 32, 33, 50], "pred": "6", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 224, "pages": [7, 33, 34, 36, 38], "pred": "Yes", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 230, "pages": [51, 53, 55, 65, 73], "pred": "C", "input_tokens": 4036, "image_tokens": 3840}
+{"qid": 235, "pages": [53, 56, 58, 59, 60], "pred": "7", "input_tokens": 3977, "image_tokens": 3840}
+{"qid": 241, "pages": [32, 34, 38, 40, 42], "pred": "['1981-1991', '1991-2001']", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 247, "pages": [45, 101, 104, 105, 108], "pred": "56 - 64%", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 253, "pages": [11, 42, 43, 44, 50], "pred": "Yes", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 259, "pages": [20, 38, 46, 50, 62], "pred": "D", "input_tokens": 4103, "image_tokens": 3840}
+{"qid": 264, "pages": [13, 98, 100, 101, 102], "pred": "B", "input_tokens": 3994, "image_tokens": 3840}
+{"qid": 270, "pages": [4, 15, 31, 39, 54], "pred": "Dynegy Merger Transaction", "input_tokens": 4059, "image_tokens": 3840}
+{"qid": 277, "pages": [20, 42, 89, 93, 109], "pred": "September 2019", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 282, "pages": [54, 58, 60, 61, 66], "pred": "0.23", "input_tokens": 3778, "image_tokens": 3680}
+{"qid": 288, "pages": [15, 65, 66, 67, 131], "pred": "No", "input_tokens": 4019, "image_tokens": 3910}
+{"qid": 294, "pages": [31, 45, 50, 55, 56], "pred": "A", "input_tokens": 3947, "image_tokens": 3795}
+{"qid": 300, "pages": [5, 22, 30, 45, 51], "pred": "B", "input_tokens": 3951, "image_tokens": 3795}
+{"qid": 305, "pages": [23, 41, 42, 43, 46], "pred": "δ(t) = δ₀(1 - 0.4 sin(7t))", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 311, "pages": [21, 38, 39, 49, 59], "pred": "1:1,380", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 316, "pages": [2, 10, 29, 45, 54], "pred": "['HALF/LIFE', 'TAKING BACK GOD']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 321, "pages": [106, 107, 117, 123, 146], "pred": "['multi-purpose tables', 'support collaborative meetings', 'training sessions', 'stand-alone workstations', 'Rectangle Table', 'various finishes', 'edge options', 'leg options', 'base options', 'top shapes', 'other options']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 327, "pages": [4, 5, 27, 28, 29], "pred": "No", "input_tokens": 3991, "image_tokens": 3885}
+{"qid": 334, "pages": [34, 35, 38, 39, 41], "pred": "21", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 340, "pages": [13, 24, 25, 42, 57], "pred": "D", "input_tokens": 4016, "image_tokens": 3840}
+{"qid": 346, "pages": [9, 53, 54, 100, 101], "pred": "R-134a", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 353, "pages": [5, 26, 27, 28, 29], "pred": "Session 2: Nunavut's New SAR Training", "input_tokens": 4059, "image_tokens": 3840}
+{"qid": 359, "pages": [5, 22, 30, 31, 60], "pred": "['Table 2']", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 363, "pages": [3, 6, 76, 77, 83], "pred": "2", "input_tokens": 3883, "image_tokens": 3795}
+{"qid": 369, "pages": [46, 53, 61, 83, 86], "pred": "['2024']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 373, "pages": [14, 27, 58, 59, 60], "pred": "7-day", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 379, "pages": [15, 16, 27, 28, 56], "pred": "2015", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 385, "pages": [10, 67, 68, 69, 71], "pred": "['Predicted trajectories using the short-term TP (Leg 1: LFPG to LORP)', 'Clustered trajectories using the short-term TP (Leg 1: LFPG to LORP)']", "input_tokens": 3906, "image_tokens": 3795}
+{"qid": 392, "pages": [10, 11, 12, 21, 26], "pred": "3", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 398, "pages": [31, 79, 83, 84, 85], "pred": "7.5.1 POLAR Belt and POLAR Transmitter", "input_tokens": 4030, "image_tokens": 3795}
+{"qid": 403, "pages": [69, 73, 75, 79, 88], "pred": "4.5.1 Reliability", "input_tokens": 4085, "image_tokens": 3840}
+{"qid": 408, "pages": [52, 54, 63, 64, 65], "pred": "No", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 415, "pages": [61, 64, 66, 68, 71], "pred": "['FIGURE_5.7: Geometric resolution test', 'FIGURE_5.8: Radiometric Enhancement Test']", "input_tokens": 3910, "image_tokens": 3795}
+{"qid": 421, "pages": [10, 26, 31, 40, 66], "pred": "4", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 426, "pages": [71, 77, 78, 80, 81], "pred": "['10%', '20%']", "input_tokens": 3906, "image_tokens": 3795}
+{"qid": 432, "pages": [2, 10, 69, 81, 83], "pred": "['Strategic Technology Programme (STP) Module 5 – Networks for Distributed Energy Resources', 'Strategic Technology Programme (STP) Module 3 – Cable networks', 'Strategic Technology Programme (STP) Module 4 – Substations']", "input_tokens": 3929, "image_tokens": 3795}
+{"qid": 437, "pages": [10, 16, 17, 38, 52], "pred": "2445000", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 443, "pages": [47, 80, 81, 82, 92], "pred": "4", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 448, "pages": [1, 4, 17, 18, 28], "pred": "10572305", "input_tokens": 3931, "image_tokens": 3831}
+{"qid": 454, "pages": [1, 16, 33, 42, 51], "pred": "60775", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 461, "pages": [60, 114, 115, 117, 122], "pred": "['2.4.3.5 Biomass and Carbon Estimation Limitations']", "input_tokens": 3931, "image_tokens": 3795}
+{"qid": 465, "pages": [5, 6, 47, 48, 50], "pred": "Table 15", "input_tokens": 3906, "image_tokens": 3795}
+{"qid": 471, "pages": [42, 46, 50, 52, 63], "pred": "A", "input_tokens": 4021, "image_tokens": 3840}
+{"qid": 477, "pages": [45, 47, 48, 53, 65], "pred": "2.1", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 483, "pages": [44, 97, 106, 107, 108], "pred": "150 MPa", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 488, "pages": [60, 66, 74, 75, 77], "pred": "37,599", "input_tokens": 2377, "image_tokens": 2280}
+{"qid": 494, "pages": [8, 58, 59, 60, 61], "pred": "15.6", "input_tokens": 4003, "image_tokens": 3910}
+{"qid": 500, "pages": [9, 10, 40, 41, 42], "pred": "C", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 505, "pages": [5, 6, 8, 15, 75], "pred": "The total amount of superannuation that can be transferred into the retirement phase.", "input_tokens": 3879, "image_tokens": 3795}
+{"qid": 511, "pages": [16, 30, 41, 54, 64], "pred": "['joint tenancy', 'tenancy in common']", "input_tokens": 3910, "image_tokens": 3795}
+{"qid": 518, "pages": [27, 28, 29, 30, 31], "pred": "84%", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 524, "pages": [19, 20, 28, 34, 49], "pred": "A", "input_tokens": 1317, "image_tokens": 1170}
+{"qid": 529, "pages": [47, 48, 62, 63, 79], "pred": "Yes", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 535, "pages": [9, 10, 11, 14, 17], "pred": "Yes", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 541, "pages": [4, 6, 16, 17, 18], "pred": "2.2 Torque Calculations & Servo Selection", "input_tokens": 4004, "image_tokens": 3795}
+{"qid": 546, "pages": [2, 12, 43, 44, 51], "pred": "['1972 Building - ICU/Emergency', '1961 Building']", "input_tokens": 3951, "image_tokens": 3840}
+{"qid": 551, "pages": [24, 25, 26, 27, 28], "pred": "12", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 557, "pages": [31, 33, 51, 52, 56], "pred": "143,656", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 563, "pages": [4, 24, 26, 50, 59], "pred": "['Key Informant Interviews', 'Online Survey', '4 Focus Groups', 'Review of the literature on COVID-19 related services in the Brampton community', 'Collection of official COVID-19-related statistics/factual data on the residents of the Brampton community']", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 569, "pages": [2, 8, 9, 12, 36], "pred": "['FINDINGS AND RECOMMENDATIONS', 'ANALYSIS PART B']", "input_tokens": 3914, "image_tokens": 3795}
+{"qid": 575, "pages": [24, 42, 47, 48, 49], "pred": "Imported", "input_tokens": 2378, "image_tokens": 2280}
+{"qid": 580, "pages": [11, 27, 34, 40, 52], "pred": "Nancy Neal, RN", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 585, "pages": [2, 80, 81, 91, 105], "pred": "['Separate Cash Flow Statement', 'Separate Statement of Changes in Equity (in Equity)']", "input_tokens": 3923, "image_tokens": 3795}
+{"qid": 591, "pages": [22, 26, 30, 47, 57], "pred": "['YURIMAGUAS', 'MOQUEGUA']", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 596, "pages": [3, 14, 19, 21, 29], "pred": "13089", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 602, "pages": [20, 30, 37, 38, 94], "pred": "81", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 608, "pages": [8, 28, 29, 30, 62], "pred": "4", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 614, "pages": [10, 11, 15, 49, 50], "pred": "No", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 620, "pages": [13, 47, 48, 57, 62], "pred": "['Table 5-3. Precision Summary']", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 625, "pages": [22, 50, 53, 54, 63], "pred": "$371.75", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 631, "pages": [27, 30, 69, 73, 74], "pred": "381", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 638, "pages": [51, 65, 68, 70, 72], "pred": "['50-64', '35-49']", "input_tokens": 3957, "image_tokens": 3840}
+{"qid": 644, "pages": [13, 16, 19, 21, 23], "pred": "Step 3: Determine Critical Behaviors", "input_tokens": 4028, "image_tokens": 3840}
+{"qid": 649, "pages": [17, 18, 22, 30, 34], "pred": "K = Q / (A i)", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 654, "pages": [5, 79, 80, 81, 82], "pred": "6", "input_tokens": 3889, "image_tokens": 3795}
+{"qid": 659, "pages": [6, 51, 53, 59, 84], "pred": "40", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 664, "pages": [27, 31, 47, 55, 57], "pred": "['FAM-01C01', 'FAL-01D02', 'FAG-08C01', 'FAA-01C09']", "input_tokens": 3904, "image_tokens": 3795}
+{"qid": 668, "pages": [10, 11, 37, 39, 41], "pred": "['Table 4.12. Summary of the advantages and disadvantages of the stability methods for digestate']", "input_tokens": 3927, "image_tokens": 3795}
+{"qid": 674, "pages": [32, 34, 38, 39, 48], "pred": "['ITEM NUMBER 21', 'ITEM NUMBER 24D']", "input_tokens": 3979, "image_tokens": 3840}
+{"qid": 679, "pages": [62, 63, 64, 65, 70], "pred": "No", "input_tokens": 3906, "image_tokens": 3795}
+{"qid": 685, "pages": [2, 7, 10, 22, 30], "pred": "['Forward-Looking Statements', 'Business Overview']", "input_tokens": 3961, "image_tokens": 3840}
+{"qid": 691, "pages": [10, 14, 15, 20, 94], "pred": "No", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 696, "pages": [2, 47, 48, 75, 78], "pred": "23.99", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 702, "pages": [26, 53, 62, 75, 92], "pred": "(D). up to 15 days", "input_tokens": 3983, "image_tokens": 3840}
+{"qid": 708, "pages": [4, 7, 106, 107, 108], "pred": "Part 2 – Image credits", "input_tokens": 3976, "image_tokens": 3795}
+{"qid": 713, "pages": [9, 32, 34, 35, 36], "pred": "367", "input_tokens": 3872, "image_tokens": 3780}
+{"qid": 718, "pages": [16, 20, 29, 33, 41], "pred": "['DWC/0103 Prepare and maintain routine cleaning of the kitchen', 'DWC/N0104 Garbage Disposal and Clean Environment', 'DWC/N0106 Provide basic table service during meal time', 'DWC/N0107 Maintain health, safety and positive relationship at the workplace', 'DWC/N0109 Managing self, money and dignity at workplace']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 723, "pages": [6, 24, 42, 58, 70], "pred": "10,013", "input_tokens": 3958, "image_tokens": 3840}
+{"qid": 728, "pages": [6, 42, 44, 46, 47], "pred": "['III. Simulation', 'Equations of Motion']", "input_tokens": 3970, "image_tokens": 3840}
+{"qid": 733, "pages": [56, 81, 82, 83, 84], "pred": "['BRUNEI & MUARA', 'TUTONG']", "input_tokens": 2391, "image_tokens": 2280}
+{"qid": 739, "pages": [5, 6, 48, 50, 51], "pred": "Figure 30", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 745, "pages": [5, 7, 48, 49, 55], "pred": "['Workforce Equality Standards', 'Workforce Disability Equality Standard (WDES)']", "input_tokens": 3918, "image_tokens": 3795}
+{"qid": 751, "pages": [6, 12, 21, 26, 42], "pred": "['Project Summary Table']", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 756, "pages": [91, 99, 101, 106, 107], "pred": "Meeting settings", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 762, "pages": [62, 65, 66, 67, 69], "pred": "Yes", "input_tokens": 4015, "image_tokens": 3910}
+{"qid": 767, "pages": [20, 22, 23, 24, 50], "pred": "['Table 11. Debug trace operating behaviors', 'Table 13. JTAG full voltage range electricals']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 773, "pages": [5, 14, 18, 19, 34], "pred": "['OpenMP Pitfalls']", "input_tokens": 3964, "image_tokens": 3840}
+{"qid": 779, "pages": [21, 22, 23, 118, 121], "pred": "['Figure 6-7', 'Figure 6-11', 'Figure 6-12', 'Figure 6-13']", "input_tokens": 3823, "image_tokens": 3720}
+{"qid": 786, "pages": [8, 9, 10, 12, 15], "pred": "15.84%", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 793, "pages": [30, 83, 85, 98, 118], "pred": "1", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 799, "pages": [8, 39, 40, 41, 47], "pred": "Airtable", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 806, "pages": [1, 6, 15, 16, 17], "pred": "10", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 811, "pages": [36, 63, 64, 65, 71], "pred": "up to 16 inches", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 817, "pages": [74, 75, 87, 88, 89], "pred": "Mount Raju", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 823, "pages": [2, 3, 12, 13, 42], "pred": "91", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 828, "pages": [16, 17, 29, 31, 47], "pred": "No", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 835, "pages": [2, 33, 34, 69, 90], "pred": "No", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 840, "pages": [7, 8, 9, 97, 120], "pred": "['VI. Flight Profile Optimization']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 846, "pages": [24, 25, 26, 27, 30], "pred": "['Gonorrhea Reported Case Counts and Rates by Selected Demographics, WA State 2014-2018', 'Primary and Secondary Staged Syphilis Reported Case Counts and Rates by Selected Demographics, WA State 2014-2018']", "input_tokens": 3973, "image_tokens": 3840}
+{"qid": 851, "pages": [17, 20, 37, 38, 45], "pred": "Year Ended 31 March 2019", "input_tokens": 3906, "image_tokens": 3795}
+{"qid": 858, "pages": [6, 13, 21, 40, 48], "pred": "['IRM', 'PJM RTO pool-wide EFORd']", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 864, "pages": [106, 107, 109, 110, 111], "pred": "400", "input_tokens": 3961, "image_tokens": 3840}
+{"qid": 870, "pages": [5, 21, 27, 28, 29], "pred": "452", "input_tokens": 3984, "image_tokens": 3885}
+{"qid": 876, "pages": [3, 38, 56, 57, 58], "pred": "['Orientierung in der Alten Post']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 881, "pages": [41, 53, 99, 100, 101], "pred": "['pre-natal stage to toddlerhood', 'vaccination details', 'facts about pregnancy, Labour & birth, babyhood, toddlerhood', 'scrapbook of her baby', 'Happy Moments', 'My Baby Calendar']", "input_tokens": 3885, "image_tokens": 3780}
+{"qid": 887, "pages": [7, 22, 32, 34, 35], "pred": "Yes", "input_tokens": 3897, "image_tokens": 3795}
+{"qid": 893, "pages": [56, 62, 65, 88, 89], "pred": "['Current income taxes', 'Changes in deferred income taxes', 'Current and deferred income taxes recognized directly to equity', 'Provision for income taxes']", "input_tokens": 3961, "image_tokens": 3840}
+{"qid": 899, "pages": [3, 38, 39, 40, 45], "pred": "['TABLE 112: nath Delimiters', 'TABLE 113: Variable-sized Delimiters']", "input_tokens": 3958, "image_tokens": 3840}
+{"qid": 905, "pages": [23, 28, 32, 51, 58], "pred": "10.82m", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 911, "pages": [25, 40, 41, 43, 44], "pred": "420", "input_tokens": 2375, "image_tokens": 2280}
+{"qid": 915, "pages": [8, 47, 56, 85, 89], "pred": "3", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 921, "pages": [6, 7, 8, 24, 26], "pred": "['Blessed Are the Peacemakers', 'The Book of Books', 'The Existential Jesus', 'The Forgotten Gospels', 'Deus lo Volt!', 'The Logia of Yeshua']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 926, "pages": [13, 14, 15, 18, 25], "pred": "['Improve Awareness', 'Modernize Governance', 'Broaden Partnerships']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 931, "pages": [11, 32, 33, 34, 43], "pred": "To reduce reliance on single-occupancy vehicles and reduce vehicle miles traveled (VMT).", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 937, "pages": [34, 38, 39, 40, 56], "pred": "66.7", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 942, "pages": [6, 31, 32, 41, 42], "pred": "['3. Food Literacy', 'School Programming To Reach Youth', '2. Support Co-ordinated Programs that build Food Literacy and Food Skills']", "input_tokens": 3964, "image_tokens": 3840}
+{"qid": 949, "pages": [15, 59, 79, 81, 84], "pred": "['TABLE 231: Producing bold mathematical symbols']", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 955, "pages": [37, 38, 40, 42, 54], "pred": "['MUHAMMAD', 'BLUE-EYED DEVIL', 'IMPOSSIBLE MAN', 'JOURNEY TO THE END OF ISLAM', 'TRIPPING WITH ALLAH', 'WHY I AM A SALAFI', 'WITH ASH ON THEIR FACES', 'MY MERCY ENCOMPASSES ALL']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 961, "pages": [5, 10, 22, 37, 38], "pred": "['6.2', '6.0']", "input_tokens": 3908, "image_tokens": 3795}
+{"qid": 966, "pages": [7, 11, 14, 15, 16], "pred": "['CHAMPAGNE', 'NON-VINTAGE CHAMPAGNE', 'VINTAGE CHAMPAGNE']", "input_tokens": 3914, "image_tokens": 3795}
+{"qid": 971, "pages": [5, 24, 38, 52, 58], "pred": "['HISTORIC SLOPE STABILITY', 'SLOPE LANDSCAPING', 'SURFACE DRAINAGE']", "input_tokens": 3971, "image_tokens": 3840}
+{"qid": 977, "pages": [27, 35, 46, 54, 58], "pred": "Yes", "input_tokens": 3838, "image_tokens": 3740}
+{"qid": 981, "pages": [9, 28, 32, 125, 126], "pred": "Bibliography", "input_tokens": 4032, "image_tokens": 3795}
+{"qid": 988, "pages": [20, 22, 23, 24, 62], "pred": "1000", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 994, "pages": [25, 27, 37, 80, 91], "pred": "(B). players", "input_tokens": 3846, "image_tokens": 3740}
+{"qid": 998, "pages": [19, 24, 25, 37, 43], "pred": "Part II", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 1005, "pages": [16, 43, 122, 123, 146], "pred": "['Soothe Patient Chair', 'Soothe Guest Chair', 'Soothe Table', 'Ignition Multi-purpose chair', 'Adjustable Lab Stool', '10500 Reception Desk', 'Grove Lounge Chair', 'Abound Workstation']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1010, "pages": [2, 17, 27, 88, 91], "pred": "KPIs", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 1016, "pages": [5, 30, 32, 35, 36], "pred": "0.04", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 1022, "pages": [2, 8, 37, 43, 47], "pred": "['NORDIC FIBREBOARD LTD', 'PÄRNU RIVERSIDE DEVELOPMENT']", "input_tokens": 3920, "image_tokens": 3795}
+{"qid": 1027, "pages": [26, 27, 28, 55, 61], "pred": "376,000", "input_tokens": 3906, "image_tokens": 3795}
+{"qid": 1033, "pages": [56, 57, 58, 60, 61], "pred": "Revenue and expenditure recognition", "input_tokens": 4004, "image_tokens": 3795}
+{"qid": 1038, "pages": [48, 53, 114, 115, 116], "pred": "C9 or C3 × C3", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 1044, "pages": [9, 10, 11, 15, 16], "pred": "['Spotted Owlet', 'Collared Scops Owl']", "input_tokens": 3799, "image_tokens": 3700}
+{"qid": 1049, "pages": [10, 37, 40, 42, 43], "pred": "['Discriminates W-N Most', 'Discriminates W-N Least', 'Discriminates W-M Most', 'Discriminates W-M Least']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 1056, "pages": [15, 16, 17, 24, 25], "pred": "5173", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 1060, "pages": [6, 8, 29, 30, 32], "pred": "IV.2.1.1. Main categories of scientific purposes", "input_tokens": 4091, "image_tokens": 3840}
+{"qid": 1065, "pages": [10, 11, 24, 68, 69], "pred": "['FINANCIAL RATIOS']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 1071, "pages": [22, 43, 44, 45, 47], "pred": "+6", "input_tokens": 4006, "image_tokens": 3885}
+{"qid": 1077, "pages": [38, 88, 90, 93, 94], "pred": "No", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 1082, "pages": [40, 45, 48, 141, 142], "pred": "['hole drilling', 'sectioning', 'strain gauges', 'X-ray diffraction', 'neutron diffraction']", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1088, "pages": [26, 46, 55, 69, 71], "pred": "267", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 1093, "pages": [11, 31, 44, 51, 72], "pred": "B", "input_tokens": 4017, "image_tokens": 3840}
+{"qid": 1100, "pages": [70, 71, 77, 78, 79], "pred": "10", "input_tokens": 4016, "image_tokens": 3910}
+{"qid": 1107, "pages": [20, 22, 23, 24, 25], "pred": "['Adarsh Kumar', 'Alok Aggarwal', 'Neelu Jyoti Ahuja', 'Neeraj Chugh', 'Himanshu Chaudhary']", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1114, "pages": [8, 36, 37, 47, 56], "pred": "0.437", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1119, "pages": [19, 22, 23, 24, 25], "pred": "['Equality, diversity & inclusion', 'Morale', 'Quality of care', 'Safe environment - Bullying & harassment', 'Safe environment - Violence']", "input_tokens": 3924, "image_tokens": 3795}
+{"qid": 1125, "pages": [16, 32, 52, 61, 70], "pred": "0", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 1131, "pages": [2, 6, 15, 21, 24], "pred": "Chapter 2: Background", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 1136, "pages": [4, 7, 12, 13, 15], "pred": "Introduction & Project Description", "input_tokens": 4017, "image_tokens": 3795}
+{"qid": 1143, "pages": [5, 31, 33, 39, 41], "pred": "['Table 4.2']", "input_tokens": 3930, "image_tokens": 3795}
+{"qid": 1149, "pages": [7, 8, 9, 20, 29], "pred": "['Financial Report for EDA', 'REVENUE AND EXPENDITURE REPORT FOR CITY OF BRAINERD']", "input_tokens": 3970, "image_tokens": 3840}
+{"qid": 1155, "pages": [82, 84, 86, 95, 108], "pred": "$21.18", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1161, "pages": [3, 75, 76, 92, 93], "pred": "['Section 12: Bacteriology', 'Section 13: Virology']", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 1167, "pages": [19, 20, 23, 25, 26], "pred": "12", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 1174, "pages": [50, 54, 55, 56, 63], "pred": "['v-blocking mecahnism', 'Example:']", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 1181, "pages": [38, 42, 47, 48, 49], "pred": "14", "input_tokens": 3796, "image_tokens": 3700}
+{"qid": 1187, "pages": [65, 82, 96, 98, 108], "pred": "218", "input_tokens": 3986, "image_tokens": 3840}
+{"qid": 1193, "pages": [2, 14, 18, 19, 20], "pred": "['Slovakia', 'Poland', 'Ukraine', 'Russia', 'The Czech Republic', 'Europe', 'Czech Republic', 'Austria', 'Germany', 'France', 'Italy', 'Switzerland', 'United States', 'Spain', 'China', 'UK', 'Belgium', 'Netherlands', 'Sweden', 'Norway', 'Denmark', 'Finland', 'Iceland', 'Latvia', 'Lithuania', '", "input_tokens": 3897, "image_tokens": 3795}
+{"qid": 1198, "pages": [8, 27, 54, 55, 56], "pred": "yes", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 1203, "pages": [2, 5, 22, 23, 27], "pred": "['EU registered breeder', 'EU non registered breeder', 'Rest of EU', 'Rest of the world']", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 1208, "pages": [5, 39, 42, 43, 45], "pred": "79.6", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 1213, "pages": [89, 91, 92, 93, 94], "pred": "3", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 1218, "pages": [41, 43, 46, 52, 54], "pred": "0.007", "input_tokens": 3900, "image_tokens": 3795}
+{"qid": 1223, "pages": [64, 68, 71, 72, 85], "pred": "5.2", "input_tokens": 3954, "image_tokens": 3850}
+{"qid": 1228, "pages": [81, 85, 91, 92, 93], "pred": "Corrido - Passo San Lucio - Corrido", "input_tokens": 4028, "image_tokens": 3795}
+{"qid": 1233, "pages": [1, 2, 24, 25, 28], "pred": "['CompTIA Security+', 'CompTIA Cybersecurity Analyst (CySA+)', 'CompTIA Advanced Security Practitioner (CASP)', 'CompTIA IT Fundamentals', 'CompTIA A+', 'CompTIA Network+', 'CompTIA Cloud Essentials', 'CompTIA Cloud+', 'CompTIA Linux+', 'CompTIA Server+', 'CompTIA Project+', 'CompTIA CTT+']", "input_tokens": 3825, "image_tokens": 3720}
+{"qid": 1239, "pages": [30, 52, 63, 74, 75], "pred": "TI has announced that the device will be discontinued, and a lifetime-buy period is in effect.", "input_tokens": 3915, "image_tokens": 3822}
+{"qid": 1245, "pages": [68, 70, 76, 83, 102], "pred": "-13.47", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 1251, "pages": [40, 66, 85, 94, 103], "pred": "3447560", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 1257, "pages": [17, 48, 50, 51, 52], "pred": "44", "input_tokens": 3901, "image_tokens": 3800}
+{"qid": 1263, "pages": [61, 62, 66, 67, 68], "pred": "['TABLE_5.3']", "input_tokens": 3918, "image_tokens": 3795}
+{"qid": 1270, "pages": [97, 98, 99, 100, 101], "pred": "['Appellate Court of Illinois', 'Supreme Court of Illinois', 'Ninth Circuit']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1276, "pages": [33, 64, 68, 69, 70], "pred": "1. Disruption of the holy mass in the church of st. Martin the Bishop in Szubin\n2. Disruption of the holy mass in the cathedral of st. Stanislaw the Bishop and Martyr and st. Waclaw the Martyr in Świdnica\n3. Disruption of the holy mass in the church of st. Lawrence in Glinianka", "input_tokens": 4011, "image_tokens": 3795}
+{"qid": 1282, "pages": [3, 4, 16, 18, 26], "pred": "Note 23 – Reinsurance", "input_tokens": 3987, "image_tokens": 3780}
+{"qid": 1288, "pages": [42, 44, 50, 78, 85], "pred": "Rogowski Coil and Voltage connection Fuse Carrier", "input_tokens": 4020, "image_tokens": 3795}
+{"qid": 1295, "pages": [7, 18, 50, 57, 58], "pred": "-2", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 1299, "pages": [24, 37, 46, 50, 51], "pred": "['Lessons Learned & Best Practices']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 1305, "pages": [104, 105, 106, 107, 108], "pred": "Yes", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 1311, "pages": [35, 36, 39, 40, 42], "pred": "No", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1316, "pages": [19, 34, 38, 58, 71], "pred": "Yes", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 1322, "pages": [6, 20, 28, 31, 33], "pred": "Receiving a serious electric shock, and problems with correct operation may also occur.", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 1327, "pages": [4, 12, 14, 15, 92], "pred": "1", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 1332, "pages": [60, 61, 62, 68, 69], "pred": "section 117(1) permits only the copying of a program into a computer's memory in order to permit the computer to execute the program.", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 1338, "pages": [77, 80, 81, 83, 86], "pred": "170121555", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1345, "pages": [1, 3, 12, 20, 72], "pred": "1954", "input_tokens": 3881, "image_tokens": 3795}
+{"qid": 1351, "pages": [25, 28, 34, 35, 48], "pred": "Yes", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 1358, "pages": [3, 4, 63, 64, 65], "pred": "['Change Request Form for 1500 Claim Form and Instructions']", "input_tokens": 3975, "image_tokens": 3840}
+{"qid": 1364, "pages": [21, 22, 25, 26, 30], "pred": "['b. Effective September 3, 2011']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 1371, "pages": [20, 21, 29, 55, 56], "pred": "14", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1376, "pages": [57, 59, 60, 64, 65], "pred": "JBoss Seam", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1381, "pages": [28, 35, 56, 64, 74], "pred": "['0.4', '0.8', '1.5', '1.3']", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 1386, "pages": [80, 81, 82, 83, 84], "pred": "yes", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1391, "pages": [31, 42, 49, 51, 66], "pred": "RMB", "input_tokens": 3897, "image_tokens": 3795}
+{"qid": 1397, "pages": [17, 18, 73, 91, 96], "pred": "Fig. 5: Modbus settings", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 1403, "pages": [87, 88, 89, 91, 93], "pred": "No", "input_tokens": 3908, "image_tokens": 3795}
+{"qid": 1408, "pages": [8, 18, 56, 57, 62], "pred": "ASIC", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 1412, "pages": [26, 36, 37, 38, 39], "pred": "5", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 1418, "pages": [91, 92, 93, 97, 98], "pred": "1.31", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 1423, "pages": [27, 28, 35, 36, 37], "pred": "English, Grade 11, University Preparation", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1429, "pages": [25, 41, 50, 55, 56], "pred": "['Person.class']", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 1435, "pages": [3, 11, 26, 27, 28], "pred": "5628916", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1441, "pages": [93, 94, 105, 106, 108], "pred": "Nurse", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1446, "pages": [34, 35, 51, 52, 88], "pred": "Yes", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1452, "pages": [3, 58, 59, 60, 84], "pred": "200", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1458, "pages": [58, 63, 64, 66, 72], "pred": "FIGURE_5.5", "input_tokens": 3901, "image_tokens": 3795}
+{"qid": 1464, "pages": [2, 12, 20, 24, 45], "pred": "C", "input_tokens": 3994, "image_tokens": 3840}
+{"qid": 1469, "pages": [1, 5, 7, 9, 79], "pred": "Shire of Roebourne Town Planning Scheme No. 8", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 1475, "pages": [5, 6, 8, 76, 79], "pred": "Table 1 Pin Description for SOP16 package", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 1482, "pages": [1, 2, 25, 27, 29], "pred": "['Planning and Scoping', 'Information Gathering and Vulnerability Identification', 'Attacks and Exploits', 'Penetration Testing Tools', 'Reporting and Communication']", "input_tokens": 3826, "image_tokens": 3720}
+{"qid": 1488, "pages": [6, 25, 40, 51, 57], "pred": "21461", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 1493, "pages": [4, 12, 72, 80, 87], "pred": "['Table 9.7', 'Table 9.11']", "input_tokens": 3919, "image_tokens": 3795}
+{"qid": 1497, "pages": [6, 12, 55, 56, 58], "pred": "['Analysis of the cylinder profiles in service tested block', 'Microstructure', 'Thermal analysis', 'Mechanical properties', 'Residual stress/strain evolution']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1503, "pages": [3, 5, 11, 48, 53], "pred": "['5.1 Employment performance of Limerick', '5.4 Implications of Employment and Economic Development']", "input_tokens": 3916, "image_tokens": 3795}
+{"qid": 1509, "pages": [33, 34, 35, 36, 37], "pred": "['Reconciliation of restated data to reported data']", "input_tokens": 4010, "image_tokens": 3885}
+{"qid": 1515, "pages": [19, 46, 47, 56, 58], "pred": "Yes", "input_tokens": 3929, "image_tokens": 3831}
+{"qid": 1521, "pages": [20, 22, 26, 34, 35], "pred": "si fas est", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 1527, "pages": [25, 84, 85, 86, 88], "pred": "central 14°", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 1532, "pages": [18, 19, 31, 54, 68], "pred": "Codfish Mediterranean Way", "input_tokens": 3907, "image_tokens": 3795}
+{"qid": 1538, "pages": [1, 9, 18, 50, 61], "pred": "207", "input_tokens": 3889, "image_tokens": 3795}
+{"qid": 1544, "pages": [10, 74, 75, 76, 77], "pred": "['35.6 kg/yr', '66.41 kg/yr']", "input_tokens": 2388, "image_tokens": 2280}
+{"qid": 1550, "pages": [12, 22, 35, 36, 38], "pred": "['Mr. BLOOR', 'Mr. W. H. WATTS', 'Mr. HARRIS', 'Mr. F. W. JONES']", "input_tokens": 3872, "image_tokens": 3762}
+{"qid": 1555, "pages": [17, 20, 21, 35, 37], "pred": "Yes", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1561, "pages": [6, 7, 27, 28, 30], "pred": "B", "input_tokens": 3973, "image_tokens": 3840}
+{"qid": 1567, "pages": [19, 28, 29, 33, 89], "pred": "Sock Monkeys", "input_tokens": 3876, "image_tokens": 3780}
+{"qid": 1573, "pages": [9, 40, 41, 52, 54], "pred": "4", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1579, "pages": [42, 56, 57, 62, 120], "pred": "Bangles, Baubles, and Beads", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1584, "pages": [9, 29, 33, 34, 35], "pred": "Chief Executive", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 1590, "pages": [49, 50, 53, 71, 78], "pred": "['GENERAL TECHNICAL SPECIFICATIONS', 'PARTICULAR TECHNICAL SPECIFICATIONS', 'SPECIFICATION OF HYDRO-MECHANICAL WORK']", "input_tokens": 3928, "image_tokens": 3795}
+{"qid": 1595, "pages": [9, 32, 34, 35, 37], "pred": "['2016', '2017', '2018', '2019', '2020']", "input_tokens": 3931, "image_tokens": 3795}
+{"qid": 1601, "pages": [9, 28, 31, 38, 50], "pred": "2", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 1607, "pages": [66, 68, 70, 75, 76], "pred": "['AV Refresh', 'Jeff Dixon']", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1611, "pages": [34, 35, 37, 38, 115], "pred": "10.5-31 mm", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 1617, "pages": [6, 7, 10, 66, 71], "pred": "C", "input_tokens": 3927, "image_tokens": 3795}
+{"qid": 1622, "pages": [13, 14, 15, 23, 25], "pred": "['Develop/Promote CG as a Partner', 'Engage/Partner to Maximize Effectiveness']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1628, "pages": [24, 26, 27, 30, 48], "pred": "['pattern of rights exercised by the customer', 'average historical data in the last 2 years']", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 1634, "pages": [5, 49, 51, 53, 54], "pred": "['118%', '49%', '38%', '29%', '17%']", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 1640, "pages": [7, 11, 90, 91, 98], "pred": "470.86", "input_tokens": 2391, "image_tokens": 2280}
+{"qid": 1646, "pages": [1, 3, 4, 5, 8], "pred": "Published by the Delaware State Bar Association", "input_tokens": 3924, "image_tokens": 3840}
+{"qid": 1651, "pages": [2, 32, 43, 45, 48], "pred": "['Collaborative & Public Spaces', 'Seating Collections']", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1657, "pages": [21, 22, 23, 81, 84], "pred": "0", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 1662, "pages": [122, 123, 124, 125, 146], "pred": "['HEALTHCARE', 'GOVERNMENT']", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 1668, "pages": [20, 26, 27, 28, 29], "pred": "0.75", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1673, "pages": [5, 20, 21, 23, 49], "pred": "No", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1679, "pages": [27, 79, 80, 81, 82], "pred": "24.9 to 27.1 ppm", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 1685, "pages": [114, 117, 118, 145, 149], "pred": "0110-4187", "input_tokens": 3900, "image_tokens": 3795}
+{"qid": 1690, "pages": [14, 15, 16, 17, 18], "pred": "['Our strategic framework', 'Building our customer and disability expertise', 'Improve reach and awareness', 'Ensure long-term sustainability']", "input_tokens": 3928, "image_tokens": 3795}
+{"qid": 1696, "pages": [13, 24, 86, 99, 100], "pred": "No", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1701, "pages": [36, 39, 42, 48, 50], "pred": "['V. THE PARTIAL CONTROL APPLIED ON TIME-DELAY COORDINATES MAPS', 'A. The two-dimensional cubic map', 'B. The 3-dimensional hyperchaotic Hénon map']", "input_tokens": 3981, "image_tokens": 3840}
+{"qid": 1707, "pages": [1, 43, 44, 45, 52], "pred": "ASHE National Conference", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1712, "pages": [5, 16, 25, 35, 44], "pred": "Residential Properties (First-hand Sales) Ordinance", "input_tokens": 3904, "image_tokens": 3795}
+{"qid": 1717, "pages": [16, 45, 95, 97, 101], "pred": "['Second birth', 'Dreams of cooperation', 'Path to glory', 'New order, old problems']", "input_tokens": 4043, "image_tokens": 3920}
+{"qid": 1723, "pages": [8, 12, 16, 35, 49], "pred": "2", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 1729, "pages": [79, 80, 88, 90, 91], "pred": "Lenin and the Bolsheviks", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1735, "pages": [7, 8, 21, 22, 40], "pred": "29,721,765.72", "input_tokens": 3897, "image_tokens": 3780}
+{"qid": 1740, "pages": [27, 29, 30, 52, 67], "pred": "265103", "input_tokens": 3900, "image_tokens": 3795}
+{"qid": 1746, "pages": [2, 18, 31, 38, 63], "pred": "['INTRODUCTION', 'CORE WINE PAIRING', 'BY THE GLASS & OTHER FORMATS']", "input_tokens": 3920, "image_tokens": 3795}
+{"qid": 1751, "pages": [2, 34, 35, 41, 42], "pred": "Hydralift's name to refer to Hydralift", "input_tokens": 3881, "image_tokens": 3795}
+{"qid": 1757, "pages": [27, 29, 35, 46, 54], "pred": "yes", "input_tokens": 3854, "image_tokens": 3740}
+{"qid": 1763, "pages": [4, 6, 13, 26, 27], "pred": "B", "input_tokens": 4007, "image_tokens": 3840}
+{"qid": 1768, "pages": [64, 65, 71, 79, 80], "pred": "Patterns in the Scripture - Ephesians 1:17-19", "input_tokens": 4009, "image_tokens": 3840}
+{"qid": 1772, "pages": [11, 67, 80, 85, 91], "pred": "$22.0", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1778, "pages": [4, 5, 29, 41, 59], "pred": "Piece for Winds", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1784, "pages": [36, 40, 43, 55, 56], "pred": "No", "input_tokens": 3907, "image_tokens": 3795}
+{"qid": 1790, "pages": [2, 8, 22, 66, 68], "pred": "[]", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 1795, "pages": [53, 57, 64, 72, 81], "pred": "['TABLE 5.1', 'TABLE 5.2', 'TABLE 5.6']", "input_tokens": 3923, "image_tokens": 3795}
+{"qid": 1802, "pages": [8, 28, 29, 72, 73], "pred": "2.8", "input_tokens": 4015, "image_tokens": 3910}
+{"qid": 1808, "pages": [3, 7, 12, 21, 52], "pred": "3.5", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 1813, "pages": [20, 35, 53, 56, 57], "pred": "5", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 1819, "pages": [26, 27, 102, 104, 105], "pred": "['CO', 'ID', 'MT', 'WY']", "input_tokens": 3974, "image_tokens": 3840}
+{"qid": 1825, "pages": [42, 86, 87, 88, 95], "pred": "424", "input_tokens": 3938, "image_tokens": 3831}
+{"qid": 1829, "pages": [5, 8, 15, 32, 69], "pred": "0.5", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 1834, "pages": [46, 47, 48, 49, 53], "pred": "['William Anderson', 'Alvaro Cardenas', 'Lunjin Chen', 'Gregory Dussor', 'Robert Gregg', 'Kevin Hamlen', 'Seth Hays', 'Rashaunda Henderson', 'Majid Minary', 'Theodore Price', 'Mihaela Stefan']", "input_tokens": 3820, "image_tokens": 3700}
+{"qid": 1840, "pages": [9, 11, 13, 15, 16], "pred": "B", "input_tokens": 3975, "image_tokens": 3840}
+{"qid": 1845, "pages": [95, 104, 116, 126, 127], "pred": "Yes", "input_tokens": 3971, "image_tokens": 3840}
+{"qid": 1851, "pages": [52, 53, 54, 55, 61], "pred": "['Reports Evaluated (1/9)', 'Reports Evaluated (2/9)', 'Reports Evaluated (3/9)', 'Reports Evaluated (4/9)']", "input_tokens": 3823, "image_tokens": 3700}
+{"qid": 1856, "pages": [40, 43, 44, 47, 50], "pred": "['F/UTP CAT5E']", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 1862, "pages": [2, 28, 29, 30, 43], "pred": "['Table 18. 32kHz oscillator frequency specifications']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 1867, "pages": [1, 4, 5, 69, 72], "pred": "The Equestrian Club of Riyadh, PO Box 26323, Riyadh 11486, Saudi Arabia, Phone: +966 1 2540111", "input_tokens": 4008, "image_tokens": 3920}
+{"qid": 1873, "pages": [72, 76, 77, 117, 118], "pred": "302200", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 1878, "pages": [1, 6, 9, 22, 50], "pred": "['DQS and threshold models', 'FBQS (Intact and befoiled servers)']", "input_tokens": 3973, "image_tokens": 3840}
+{"qid": 1884, "pages": [6, 11, 12, 25, 26], "pred": "Advanced Autolysis", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 1890, "pages": [1, 39, 41, 42, 43], "pred": "['Automobile parts and accessories thereof of all kinds', 'Bitumen (Asphalt) and Cold Tar', 'Cement', 'Cement Concrete Blocks and Cement Bricks of all sizes', 'Chemicals of all kinds', 'Dry Fruits', 'Edible oil including Vanaspathi', 'Electrical goods of all kinds including appliances', 'Electronic goods of all kinds', 'Flooring/Wall tiles of all kinds', 'Furniture and parts thereof of all", "input_tokens": 3936, "image_tokens": 3831}
+{"qid": 1896, "pages": [50, 51, 61, 63, 64], "pred": "Figure 4.8", "input_tokens": 3949, "image_tokens": 3795}
+{"qid": 1902, "pages": [53, 54, 61, 62, 68], "pred": "['-9.210', '-26.338', '-10.871']", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 1908, "pages": [10, 11, 39, 41, 45], "pred": "['Table 4.13. Proposed relationship between self-heating class and best use of compost']", "input_tokens": 3920, "image_tokens": 3795}
+{"qid": 1912, "pages": [5, 14, 17, 18, 25], "pred": "Supply block", "input_tokens": 4035, "image_tokens": 3795}
+{"qid": 1918, "pages": [8, 46, 47, 48, 74], "pred": "165", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 1924, "pages": [17, 27, 29, 39, 45], "pred": "B", "input_tokens": 4008, "image_tokens": 3795}
+{"qid": 1929, "pages": [77, 78, 79, 80, 81], "pred": "Patterns of Prayer", "input_tokens": 4064, "image_tokens": 3840}
+{"qid": 1934, "pages": [19, 39, 107, 109, 110], "pred": "['PAYMENT FOR ESHS REQUIREMENTS', 'Schedule 10: AFFIDAVIT']", "input_tokens": 3925, "image_tokens": 3795}
+{"qid": 1939, "pages": [6, 7, 23, 24, 26], "pred": "20 m and 50 m", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 1944, "pages": [14, 18, 49, 60, 63], "pred": "THE KENTUCKY DOWNS LADIES TURF", "input_tokens": 3407, "image_tokens": 3200}
+{"qid": 1950, "pages": [3, 4, 7, 67, 68], "pred": "['Product', 'Service']", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 1956, "pages": [2, 23, 68, 69, 70], "pred": "Features of each system considered for this analysis", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1961, "pages": [54, 56, 77, 106, 110], "pred": "Lori Waterman, Jeffrey S. Cowart, Paul Creighton, Scott Haskell Campbell", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 1966, "pages": [57, 70, 75, 76, 77], "pred": "25", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 1972, "pages": [20, 29, 50, 51, 59], "pred": "100.00 plus cap and shirt", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1978, "pages": [4, 35, 42, 55, 56], "pred": "['Recommended Agri-Food For Health Strategies For Greater Positive Impact', 'Support Increased Healthy Food Availability and Access through Innovation']", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 1983, "pages": [9, 15, 16, 40, 41], "pred": "(C). sample C", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 1988, "pages": [2, 24, 43, 45, 97], "pred": "['Overseas Representative Offices', 'Upcoming International Events']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 1994, "pages": [3, 12, 22, 35, 97], "pred": "['Archduke', 'King']", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1999, "pages": [70, 72, 73, 74, 75], "pred": "No", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 2004, "pages": [4, 22, 60, 61, 62], "pred": "['2.4 Input/Output (I/O)', '2.7 CICS', '2.8 Virtualization', '2.9 DB2 for z/OS', '2.10 Coupling Facility', '2.11 Hybrid architectures', '2.12 VSAM', '2.13 Unix System Services', '2.14 WebSphere for z/OS', '2.15 Transaction Processing Facility - z/TPF']", "input_tokens": 3923, "image_tokens": 3795}
+{"qid": 2010, "pages": [7, 72, 73, 102, 104], "pred": "Love me tender", "input_tokens": 3792, "image_tokens": 3705}
+{"qid": 2016, "pages": [40, 45, 47, 48, 51], "pred": "407", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 2021, "pages": [43, 45, 48, 50, 54], "pred": "1958", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 2026, "pages": [5, 120, 121, 124, 126], "pred": "Appendix C", "input_tokens": 4085, "image_tokens": 3840}
+{"qid": 2032, "pages": [16, 28, 44, 45, 54], "pred": "35 lbs", "input_tokens": 3901, "image_tokens": 3795}
+{"qid": 2037, "pages": [4, 6, 19, 20, 61], "pred": "Figure 16", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 2043, "pages": [36, 37, 70, 91, 92], "pred": "25.15", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 2048, "pages": [10, 12, 13, 33, 34], "pred": "0.2", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 2054, "pages": [5, 40, 44, 45, 49], "pred": "['Table 4.10', 'Table 4.11']", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 2060, "pages": [15, 17, 18, 26, 27], "pred": "The Legend", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 2066, "pages": [47, 48, 49, 50, 53], "pred": "2", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 2071, "pages": [4, 20, 34, 41, 47], "pred": "5", "input_tokens": 3832, "image_tokens": 3740}
+{"qid": 2077, "pages": [66, 94, 115, 116, 117], "pred": "['3.1.1 Adaptive Tree Traits', '3.4.2 Adaptive Traits']", "input_tokens": 3926, "image_tokens": 3795}
+{"qid": 2083, "pages": [1, 2, 20, 76, 77], "pred": "['330.0 mm', '12.4 mm']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 2088, "pages": [3, 6, 7, 8, 9], "pred": "['ARTICLE 2', 'ARTICLE 2.1', 'ARTICLE 2.2', 'ARTICLE 2.3', 'ARTICLE 2.4', 'ARTICLE 2.5', 'ARTICLE 2.6', 'ARTICLE 2.7', 'ARTICLE 2.8', 'ARTICLE 2.9', 'ARTICLE 2.10']", "input_tokens": 3957, "image_tokens": 3840}
+{"qid": 2094, "pages": [44, 50, 66, 67, 86], "pred": "22.7", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 2101, "pages": [15, 38, 40, 52, 62], "pred": "Very stimulating enviroment for constructions", "input_tokens": 4041, "image_tokens": 3840}
+{"qid": 2106, "pages": [6, 7, 43, 46, 93], "pred": "['Table 5: Calculated estimates for aboveground biomass (AGB) and total vegetation biomass (TVB) in tons for each plot in megagrams (Mg, 10^3 kg), as well as estimated values of biomass per hectare and carbon content per hectare, both aboveground carbon (AGC) and total vegetation carbon (TVC).', 'Table 7: Peat depth (m), peat carbon content (Mg/", "input_tokens": 3932, "image_tokens": 3795}
+{"qid": 2110, "pages": [9, 10, 34, 46, 54], "pred": "No", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 2117, "pages": [2, 9, 16, 38, 78], "pred": "15000", "input_tokens": 3916, "image_tokens": 3795}
+{"qid": 2124, "pages": [5, 22, 26, 27, 31], "pred": "['Table 2']", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 2131, "pages": [10, 19, 31, 33, 49], "pred": "yes", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 2137, "pages": [35, 54, 55, 56, 57], "pred": "['Flavor (smell, taste, flavoring)', 'Inside Characteristics (texture & lightness)', 'Overall Appearance (surface, size, color)', 'Creativity', 'Topping (icing or decoration)']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 2143, "pages": [14, 15, 16, 22, 23], "pred": "['Table 12. JTAG limited voltage range electricals', 'Table 13. JTAG full voltage range electricals']", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 2149, "pages": [2, 6, 30, 32, 33], "pred": "['People with past convictions face lifelong barriers to stability.', 'Four out of 10 people living with past convictions experienced difficulty feeling safe.', 'Half of those with past convictions sentenced to prison or jail did not receive rehabilitation while incarcerated.']", "input_tokens": 3972, "image_tokens": 3840}
+{"qid": 2156, "pages": [96, 97, 98, 99, 100], "pred": "The Reader's Companion to Women's History", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 2162, "pages": [10, 11, 22, 37, 50], "pred": "['Native Governance & Consultation: Tribal Consultation is a Mandate – Executive Order 13175 (2000)', 'Tribal Engagement Guidance']", "input_tokens": 3964, "image_tokens": 3840}
+{"qid": 2168, "pages": [15, 16, 17, 40, 41], "pred": "A", "input_tokens": 4016, "image_tokens": 3840}
+{"qid": 2174, "pages": [6, 12, 15, 16, 19], "pred": "Royalties", "input_tokens": 4088, "image_tokens": 3840}
+{"qid": 2180, "pages": [40, 45, 48, 51, 98], "pred": "4", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 2185, "pages": [71, 73, 74, 75, 76], "pred": "84000", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 2191, "pages": [5, 6, 11, 16, 21], "pred": "Raquel Rolnik", "input_tokens": 4010, "image_tokens": 3920}
+{"qid": 2197, "pages": [5, 27, 28, 66, 68], "pred": "['First, most participants presumably knew more about their situation and what they learned than did raters who could only judge from an outside perspective what participants chose to state.', 'Second, the thoroughness of the coding system necessary to capture personality-learning episodes could require 30 minutes per protocol—even after raters were trained; thus, a more efficient approach seemed desirable.']", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 2203, "pages": [25, 26, 27, 31, 33], "pred": "['The Exam Objectives (Domains)', \"Table 7-1 'Do I Know This Already?' Section-to-Question Mapping\"]", "input_tokens": 3854, "image_tokens": 3720}
+{"qid": 2209, "pages": [4, 41, 45, 46, 59], "pred": "6.1.2.2 Cost-Benefit Analysis for the State and People", "input_tokens": 4074, "image_tokens": 3840}
+{"qid": 2214, "pages": [20, 38, 62, 65, 68], "pred": "Yes", "input_tokens": 3951, "image_tokens": 3840}
+{"qid": 2220, "pages": [62, 77, 78, 80, 81], "pred": "500", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 2226, "pages": [3, 5, 52, 53, 64], "pred": "14991", "input_tokens": 3901, "image_tokens": 3795}
+{"qid": 2231, "pages": [4, 7, 19, 46, 47], "pred": "D", "input_tokens": 3998, "image_tokens": 3840}
+{"qid": 2236, "pages": [5, 31, 33, 35, 39], "pred": "['Table 4.5']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 2241, "pages": [25, 32, 33, 54, 68], "pred": "['Contact Basin in Water', 'CSO Storage Structure in the River', 'CSO Storage Structure at Stevens Park', 'CSO Storage Structure at Baseball Field', 'Convey flows to plant through 5th Street pump station']", "input_tokens": 3808, "image_tokens": 3700}
+{"qid": 2247, "pages": [5, 11, 24, 35, 41], "pred": "['first', 'second', 'third', 'fourth', 'fifth']", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 2252, "pages": [11, 45, 48, 49, 57], "pred": "16, 185", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 2256, "pages": [7, 69, 87, 90, 91], "pred": "['Analysis of Variance for Personal Responsibility Beliefs', 'Analysis of Variance for Pity', 'Analysis of Co-variance for Personal Responsibility Beliefs', 'Analysis of Co-variance for Pity', 'Analysis of Co-variance for Anger', 'Analysis of Co-variance for Fear']", "input_tokens": 3974, "image_tokens": 3840}
+{"qid": 2261, "pages": [44, 45, 46, 48, 49], "pred": "13,800", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 2267, "pages": [4, 5, 61, 68, 69], "pred": "['Table 31. Comparison of On-Road Transportation CO2 Emissions and Potential Emission Reductions Between California and Maine']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 2272, "pages": [7, 8, 74, 75, 79], "pred": "Figure 4 Connection Diagram for WLCSP (3-2-3 ball array) package", "input_tokens": 3909, "image_tokens": 3795}
+{"qid": 2277, "pages": [7, 57, 74, 76, 82], "pred": "Yes", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 2283, "pages": [20, 67, 79, 80, 99], "pred": "['Durable Goods', 'Non-Durable Goods', 'Remote Services', 'In-Person Services']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 2290, "pages": [57, 67, 68, 69, 70], "pred": "['TABLE 1 SYSTEM TEST METHODS', 'TABLE 2 Allowable leakage per 50 joints of PVC pipe* - gph']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 2296, "pages": [9, 10, 20, 43, 46], "pred": "December 31, 2019", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 2300, "pages": [11, 13, 68, 70, 72], "pred": "B", "input_tokens": 4051, "image_tokens": 3840}
+{"qid": 2307, "pages": [34, 56, 57, 58, 60], "pred": "['Figure 83 Individual Block/Sector Lock command Sequence Diagram (SPI)', 'Figure 84 Individual Block/Sector Lock command Sequence Diagram (QPI)']", "input_tokens": 3917, "image_tokens": 3795}
+{"qid": 2313, "pages": [3, 17, 19, 23, 49], "pred": "8,036", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 2319, "pages": [94, 98, 99, 101, 103], "pred": "['Assaddaqa', 'Atasaddaqa']", "input_tokens": 3946, "image_tokens": 3840}
