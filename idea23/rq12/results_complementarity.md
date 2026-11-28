@@ -1,7 +1,7 @@
 # RQ1 results: does set-level selection help when the evidence information is held fixed?
 
-Status on 2026-11-27: P0.1 to P0.4 are done, all on cached inputs with no new model call. Answer accuracy is reported
-only where cached reader answers exist for both page sets. The full tables are in `out/rq1_tables.md` (pre-registered
+Status on 2026-11-27: P0.1 to P0.4 are done on cached inputs. The readers have since answered every new page set
+(GPU runs, see "Reader answers" below), and the comparison was repeated on the facts of the P1.2 hybrid candidates. The full tables are in `out/rq1_tables.md` (pre-registered
 comparisons) and `out/rq1_explore.md` (exploratory comparisons), and the per-question selections are in
 `out/<bench>/<version>/selections.jsonl`.
 
@@ -139,10 +139,51 @@ The selector uses three relations from the VLM's facts. Removing each one, with 
   independent ranking. The present data cannot tell whether a set objective would help with richer fact structure. A
   stronger VLM marks more of it (the midterm 32B run on crops: redundant copies in 30% of questions, joint facts in
   25%), which is a possible next test.
-- Downstream accuracy for the new page sets has not been measured. The reader cache covers the pairs evidence vs
-  top-k and need coverage vs top-k only. For evidence vs top-k the Qwen3-VL-32B reasoning reader gives +4.8 (30 / 15,
-  p = 0.036, plain) and +6.1 (34 / 15, p = 0.009, full) on MMLongBench-Doc v2_page_fix_pt. Need coverage vs top-k gives
-  +1.6 (7 / 2, p = 0.18).
+- The answers follow the retrieval results (next section). Set selection gives no answer gain over the independent
+  selector on any reader or benchmark, while both selectors beat page top-k by about the same amount.
+
+## Reader answers for the matched page sets (GPU runs, 2026-11-27)
+
+The frozen readers answered every new page set (`out*/rq12_<version>/selections.jsonl`, the answers in the shared
+caches). Accuracy difference in points, coverage (`fact_cov+fill_cov`) minus the independent selector
+(`fact_rel+fill_q`), multi-page questions, k = 5, with wins and losses for coverage:
+
+| page sets | Qwen3-VL-8B short | Qwen3-VL-8B reasoning | Qwen3-VL-32B reasoning |
+|---|---|---|---|
+| MMLB v2_page_fix_pt, plain | 0.0 (2 / 2) | -0.6 (1 / 3) | 0.0 (1 / 1) |
+| MMLB v2_page_fix_pt, full | 0.0 (3 / 3) | -0.3 (2 / 3) | -0.6 (1 / 3) |
+| MMLB v2_page_tab_nr, plain | -1.3 (1 / 5) | +0.3 (3 / 2) | +0.6 (4 / 2) |
+| MMLB v2_page_tab_nr, full | -1.9 (0 / 6, p = 0.03) | +0.3 (3 / 2) | -0.3 (3 / 4) |
+| MMLB v2_page_hyb, plain | -1.9 (0 / 6, p = 0.03) | +0.6 (5 / 3) | +0.3 (3 / 2) |
+| MMLB v2_page_hyb, full | -2.3 (0 / 7, p = 0.02) | +1.0 (6 / 3) | -0.3 (3 / 4) |
+| LDU v2_page_tab_nr, plain | +0.5 (11 / 5) | +0.2 (12 / 10) | not run |
+| LDU v2_page_tab_nr, full | +0.1 (8 / 7) | -0.1 (10 / 11) | not run |
+| LDU v2_page_hyb, plain | 0.0 (9 / 9) | -0.3 (12 / 15) | not run |
+| LDU v2_page_hyb, full | 0.0 (8 / 8) | -0.6 (9 / 16) | not run |
+
+- No reader shows an answer gain for set selection. The only cells below p = 0.05 favour the independent selector
+  (Qwen3-VL-8B short answers on MMLB, 6 or 7 questions each). They are three tests out of about thirty and pass no
+  correction, so they are a direction at most.
+- The independent selector against page top-k gives +3.5 to +5.5 points of accuracy on MMLongBench-Doc (32B
+  reasoning reader: 29 / 14, p = 0.032 on v2_page_fix_pt; 28 / 11, p = 0.009 on v2_page_tab_nr) and +0.6 to +1.5 on
+  LongDocURL (n.s.). It is about what the existing selector gains over top-k. So the answer gains of the evidence
+  selector come from the VLM's facts, as its retrieval gains do.
+- On LongDocURL the matched top-k (page text fused) was read in full for the first time: 60.5 (short) and 61.4
+  (reasoning), against 61.7 and 62.6 for evidence_cont_tab0.25 (+1.2, 49 / 35, p = 0.16; +1.2, 78 / 64, p = 0.28).
+
+## The same comparison on better candidates (v2_page_hyb)
+
+The P1.2 run (results_generalizability.md) gives new facts from different candidate pages, which hold all gold pages
+more often (MMLB 75.8%, LDU 64.6%). If set selection had failed only because complementary evidence was missing from
+the candidates, it should help more here. It does not. Multi-page complete@5, coverage minus independent:
+
+| | k = 5, plain | k = 5, full | k = 3, plain | k = 3, full |
+|---|---|---|---|---|
+| MMLB v2_page_hyb | -0.3 (2 / 3) | -0.3 (2 / 3) | -0.3 (5 / 6) | 0.0 (6 / 6) |
+| LDU v2_page_hyb | -0.1 (8 / 9) | -0.3 (6 / 9) | -0.1 (15 / 16) | -0.2 (14 / 16) |
+
+The fact-stage comparison is null again (`fact_cov` against `fact_rel` with the same fill-up: +0.1 and -0.1 on LDU),
+and the selection-only check reproduced the stored selections of the new version exactly.
 
 ## Limitations
 

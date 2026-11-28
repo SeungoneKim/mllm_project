@@ -1,0 +1,123 @@
+{"qid": 42, "pages": [2, 21, 25, 53, 66], "pred": "Typic Torripsamment", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 57, "pages": [41, 43, 45, 48, 52], "pred": "To explore how literacy can enhance and teach domestic or self-help skills, recreation-leisure skills, prevocational skills, functional academics and concepts, motor (fine and gross) skills.", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 64, "pages": [19, 24, 68, 71, 73], "pred": "['MANAGEMENT BOARD’S CONFIRMATIONS', 'NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS', 'Independent auditor’s report']", "input_tokens": 3924, "image_tokens": 3795}
+{"qid": 98, "pages": [50, 58, 80, 98, 101], "pred": "['Employment Summary', 'Supplemental Nutrition Assistance Program (Legislative proposal, subject to PAYGO)']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 100, "pages": [9, 12, 32, 94, 96], "pred": "['Creating Great Communities']", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 123, "pages": [13, 16, 17, 18, 21], "pred": "Sheet 6b1, Sheet 6b2, Sheet 6b, Sheet 6ii", "input_tokens": 3983, "image_tokens": 3780}
+{"qid": 128, "pages": [63, 77, 82, 83, 141], "pred": "['ACCELERATE', 'EMPOWER']", "input_tokens": 3964, "image_tokens": 3840}
+{"qid": 130, "pages": [6, 67, 68, 69, 100], "pred": "Yes", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 140, "pages": [44, 63, 64, 65, 90], "pred": "2013 Low Canopy", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 152, "pages": [6, 32, 72, 78, 118], "pred": "20", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 158, "pages": [17, 18, 22, 23, 39], "pred": "yes", "input_tokens": 3827, "image_tokens": 3720}
+{"qid": 167, "pages": [1, 2, 6, 14, 45], "pred": "['DWC/N0103 Prepare and maintain routine cleaning of the kitchen', 'DWC/N0104 Garbage Disposal and Clean Environment']", "input_tokens": 3971, "image_tokens": 3840}
+{"qid": 176, "pages": [3, 32, 74, 76, 77], "pred": "32", "input_tokens": 3929, "image_tokens": 3831}
+{"qid": 187, "pages": [10, 22, 23, 24, 25], "pred": "['Table 2']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 189, "pages": [22, 41, 42, 43, 46], "pred": "8.5", "input_tokens": 3903, "image_tokens": 3812}
+{"qid": 204, "pages": [20, 57, 58, 73, 103], "pred": "['Program and Financing', 'Employment Summary', 'Object Classification']", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 215, "pages": [6, 27, 41, 42, 43], "pred": "8", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 228, "pages": [6, 8, 9, 11, 24], "pred": "['Matrix Multiplication', 'Matrix Multiply in OpenMP', 'Naïve Matrix Multiply', 'OpenMP Pitfall #4: Parallel Overhead']", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 260, "pages": [17, 19, 33, 119, 120], "pred": "['1.1.2 The Value of Tropical Peat Swamp Forests', '1.1.3 Threats to Tropical Peat Swamp Forests', '2.1.1 Tropical Peat Swamp Forest Carbon']", "input_tokens": 3925, "image_tokens": 3795}
+{"qid": 266, "pages": [1, 3, 7, 28, 32], "pred": "213.72", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 288, "pages": [15, 66, 67, 69, 131], "pred": "No", "input_tokens": 4019, "image_tokens": 3910}
+{"qid": 297, "pages": [6, 7, 8, 9, 38], "pred": "['A large cooperative banking group with a diversified business model, leading market position and clear business lines (2/2)', 'Retail Banking and Insurance: two large networks of regional cooperative banks with strong brands and a leading position in the French retail market (1/4)', 'Retail Banking and Insurance: Increased use of data resources and digital services to serve the needs of our customers and their advisers(2/4)', 'Retail Banking and Insurance: the cornerstone of our ambitions to build", "input_tokens": 4005, "image_tokens": 3885}
+{"qid": 318, "pages": [14, 85, 86, 87, 88], "pred": "Login", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 335, "pages": [20, 21, 24, 25, 74], "pred": "8583", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 380, "pages": [8, 9, 32, 33, 34], "pred": "['Performance against Targets Limerick 2030 Economic and Spatial Plan', 'Performance against Targets Limerick 2030 Economic and Spatial Plan (Continued)']", "input_tokens": 3928, "image_tokens": 3795}
+{"qid": 398, "pages": [31, 83, 84, 85, 118], "pred": "7.5.1 POLAR Belt and POLAR Transmitter", "input_tokens": 4031, "image_tokens": 3795}
+{"qid": 434, "pages": [7, 74, 75, 76, 77], "pred": "['Recommendations for the Development of Limerick City']", "input_tokens": 3923, "image_tokens": 3795}
+{"qid": 466, "pages": [9, 13, 14, 18, 52], "pred": "['Australia', 'Canada', 'England', 'United States']", "input_tokens": 3900, "image_tokens": 3795}
+{"qid": 490, "pages": [2, 4, 23, 39, 64], "pred": "['SPARKLING WHITE WINE', 'RED WINE', 'SWEET & FORTIFIED WINE']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 507, "pages": [7, 97, 104, 106, 117], "pred": "['wondering', 'judging tutorial', 'looking at picture']", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 525, "pages": [70, 72, 73, 74, 76], "pred": "0", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 548, "pages": [21, 28, 41, 58, 60], "pred": "No", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 563, "pages": [24, 25, 58, 59, 61], "pred": "['Key Informant Interviews', 'Online Survey', 'Focus Groups', 'Review of the literature on COVID-19', 'Collection of official COVID-19-related statistics/factual data']", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 593, "pages": [33, 34, 36, 60, 69], "pred": "No", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 603, "pages": [38, 65, 71, 77, 79], "pred": "['Rated Voltage', 'Standard', 'Circuit Integrity', 'Flame Retardancy', 'Reduced Fire Propagation', 'Low Corrosivity', 'Low Smoke Emission']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 604, "pages": [32, 68, 106, 107, 122], "pred": "B", "input_tokens": 3947, "image_tokens": 3804}
+{"qid": 633, "pages": [4, 5, 17, 22, 23], "pred": "88.6", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 645, "pages": [9, 11, 14, 15, 16], "pred": "['Smart TVs', 'iPhones', 'Android devices', 'Microsoft Windows PCs', 'smartphones', 'routers', 'vehicles']", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 694, "pages": [1, 25, 26, 56, 58], "pred": "No", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 708, "pages": [1, 3, 4, 106, 107], "pred": "Part 2 – Image credits", "input_tokens": 3974, "image_tokens": 3795}
+{"qid": 718, "pages": [1, 2, 8, 33, 41], "pred": "['NOS Version Control']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 722, "pages": [10, 36, 37, 50, 51], "pred": "['pastry chef', 'cook']", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 738, "pages": [72, 76, 77, 115, 118], "pred": "151309", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 743, "pages": [83, 92, 93, 115, 117], "pred": "['ACCELERATE', 'EMPOWER', 'CONTAIN', 'FLAGSHIP', 'FUSE', 'COORDINATE SIT-TO-STAND', 'HUDDLE']", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 758, "pages": [24, 25, 55, 57, 62], "pred": "yes", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 765, "pages": [18, 19, 20, 34, 35], "pred": "['CONCEPT PLAN CHECKLIST', 'SITE PLAN CHECKLIST', 'PRELIMINARY PLAT CHECKLIST']", "input_tokens": 3971, "image_tokens": 3840}
+{"qid": 789, "pages": [2, 25, 33, 36, 53], "pred": "['cultivated pasture', 'high level arable farming']", "input_tokens": 3901, "image_tokens": 3795}
+{"qid": 839, "pages": [68, 75, 76, 117, 119], "pred": "['3.2.1 Trait Measurements', '3.2.2.1 Root traits']", "input_tokens": 3925, "image_tokens": 3795}
+{"qid": 856, "pages": [12, 20, 36, 71, 119], "pred": "137,000", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 860, "pages": [6, 103, 105, 106, 112], "pred": "['I', 'III', 'IV', 'X']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 873, "pages": [7, 12, 61, 62, 72], "pred": "['Optical microscopy', 'Secondary dendrite arm spacing (SDAS) measurement', 'Quantitative image analysis', 'Energy dispersive X-ray spectroscopy (EDX)', 'Wavelength dispersive X-ray spectroscopy (WDS)', 'X-ray diffraction (XRD)', 'Transmission electron microscopy (TEM)']", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 898, "pages": [48, 98, 111, 117, 118], "pred": "['Full-screen', 'Copy link', 'Conversation settings']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 903, "pages": [7, 16, 19, 42, 46], "pred": "['Passover', 'Feast of Tabernacles', 'Feast of Trumpets']", "input_tokens": 3951, "image_tokens": 3840}
+{"qid": 939, "pages": [34, 37, 59, 70, 87], "pred": "3", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 942, "pages": [31, 32, 33, 41, 42], "pred": "['3. Food Literacy', 'School Programming To Reach Youth', '4. Food Skills', '2. Support Co-ordinated Programs that build Food Literacy and Food Skills']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 964, "pages": [43, 44, 50, 54, 73], "pred": "A", "input_tokens": 4005, "image_tokens": 3840}
+{"qid": 979, "pages": [8, 16, 21, 26, 59], "pred": "144358", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 980, "pages": [15, 17, 23, 41, 42], "pred": "['Colon-Targeted Delivery Capsule (CTDC)', 'Chronotopic™ Film-coating (aqueous)']", "input_tokens": 3971, "image_tokens": 3840}
+{"qid": 992, "pages": [57, 58, 59, 61, 68], "pred": "['INNOVATION //', 'PARTNERING FOR PROGRESS', 'AN INNOVATION FOCUSED PATH TO CARBON NEUTRALITY', 'SUPPORTING CUSTOMERS THROUGH DIGITAL SOLUTIONS']", "input_tokens": 3903, "image_tokens": 3780}
+{"qid": 1045, "pages": [5, 13, 38, 50, 51], "pred": "171", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1052, "pages": [9, 76, 77, 128, 129], "pred": "4", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 1059, "pages": [2, 16, 18, 28, 45], "pred": "['SCHEDULE A: RECEIPTS']", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 1062, "pages": [2, 57, 58, 60, 61], "pred": "['Phase 1 Description, Environmental Restoration Program, Newport Banning Ranch, West Newport Oil Company, Orange County, California', 'Summary Report, Environmental Restoration Program, Newport Banning Ranch, West Newport Oil Company, Orange County, California', 'Geotechnical Feasibility Investigation, Newport/Banning Ranch Project, County of Orange, California', 'Alquist-Priolo earthquake fault zone investigation, North Branch of the Newport-Inglewood Fault Zone, Tract No.", "input_tokens": 3952, "image_tokens": 3822}
+{"qid": 1107, "pages": [24, 92, 102, 105, 107], "pred": "['Krishan Kumar Goyal', 'Rinki Singh', 'Pushhneel Verma', 'Arunesh Kumar Singh', 'Abhinav saxena']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1162, "pages": [42, 49, 79, 80, 81], "pred": "It generates 2-HG, which stabilizes HIF-1α and leads to hypermethylation of histones and DNA.", "input_tokens": 3881, "image_tokens": 3795}
+{"qid": 1167, "pages": [19, 20, 21, 23, 25], "pred": "12", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 1184, "pages": [5, 105, 106, 107, 109], "pred": "Yes", "input_tokens": 3904, "image_tokens": 3795}
+{"qid": 1228, "pages": [30, 31, 90, 92, 93], "pred": "Corrido - Passo San Lucio - Corrido", "input_tokens": 4028, "image_tokens": 3795}
+{"qid": 1258, "pages": [2, 16, 46, 67, 68], "pred": "2", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 1260, "pages": [6, 9, 36, 49, 50], "pred": "['III. THE PARTIAL CONTROL METHOD APPLIED ON VARIABLES']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 1280, "pages": [22, 65, 77, 78, 79], "pred": "['HALOGEN CONTENT TEST IN ACCORDANCE WITH DIFFERENT STANDARDS']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 1328, "pages": [12, 14, 43, 44, 46], "pred": "Outpatient Surgery", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1343, "pages": [20, 21, 22, 27, 62], "pred": "-5.4%", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1348, "pages": [3, 21, 27, 33, 60], "pred": "92", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 1403, "pages": [79, 87, 88, 91, 92], "pred": "No", "input_tokens": 3908, "image_tokens": 3795}
+{"qid": 1486, "pages": [5, 29, 30, 31, 34], "pred": "['Music composers', 'Remuneration of audiovisual authors via collective management']", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 1495, "pages": [2, 3, 4, 6, 130], "pred": "Field Guide to Training Evaluation", "input_tokens": 4031, "image_tokens": 3840}
+{"qid": 1636, "pages": [39, 46, 54, 57, 67], "pred": "4", "input_tokens": 3793, "image_tokens": 3700}
+{"qid": 1649, "pages": [11, 24, 59, 64, 65], "pred": "2003-2012", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1655, "pages": [25, 27, 32, 39, 40], "pred": "['Operating Results', 'Premium Portfolio']", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 1657, "pages": [4, 22, 80, 81, 84], "pred": "0", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 1670, "pages": [40, 76, 77, 78, 79], "pred": "7.3.7 TRAC", "input_tokens": 4009, "image_tokens": 3795}
+{"qid": 1704, "pages": [5, 10, 22, 52, 63], "pred": "3", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 1711, "pages": [68, 69, 74, 75, 76], "pred": "Add runs to both commuter routes, increase summer service to Teton Village, break Town Shuttle up into linear routes, update pass and fare options", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 1719, "pages": [32, 35, 44, 48, 51], "pred": "A", "input_tokens": 3995, "image_tokens": 3795}
+{"qid": 1721, "pages": [82, 85, 91, 102, 106], "pred": "['Furet', 'David Bell', 'Hegel']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1725, "pages": [12, 63, 64, 65, 90], "pred": "2013 Low Canopy", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1725, "pages": [44, 63, 64, 65, 90], "pred": "2013 Low Canopy", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1735, "pages": [7, 20, 21, 22, 40], "pred": "29,721,765.72", "input_tokens": 3898, "image_tokens": 3780}
+{"qid": 1737, "pages": [23, 25, 31, 35, 44], "pred": "Tim Matthews", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 1756, "pages": [76, 79, 92, 95, 99], "pred": "['Status of Direct Loans', 'Program and Financing']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 1767, "pages": [9, 14, 19, 35, 48], "pred": "['Affidavit of Committee Treasurer', 'Affidavit of Candidate']", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 1797, "pages": [66, 75, 111, 115, 119], "pred": "['MANUAL', 'MANUAL COUNTDOWN', 'MANUAL GEARSHIFT', 'CARDIO', 'PROFILES', 'TEST', 'GAMES', 'EXTERNAL']", "input_tokens": 3903, "image_tokens": 3795}
+{"qid": 1817, "pages": [31, 32, 33, 36, 65], "pred": "['COMMUNITY ENGAGEMENT // BUILDING MORE PROSPEROUS COMMUNITIES', 'COMMUNITY ENGAGEMENT // COMMUNITY IMPACT AND GIVING', 'COMMUNITY ENGAGEMENT // NEW INITIATIVES ADDRESS SYSTEMIC RACISM, THE ENVIRONMENT']", "input_tokens": 3905, "image_tokens": 3780}
+{"qid": 1821, "pages": [23, 44, 53, 86, 87], "pred": "['Table 2']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 1829, "pages": [5, 15, 32, 64, 69], "pred": "0.2", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 1843, "pages": [12, 15, 25, 28, 33], "pred": "3", "input_tokens": 3833, "image_tokens": 3740}
+{"qid": 1852, "pages": [5, 29, 30, 39, 42], "pred": "Yes", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 1887, "pages": [9, 20, 68, 70, 83], "pred": "['Test Articles and Instrumentation', 'Flight Test', 'Drag Polar In-Ground Effect']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 1889, "pages": [36, 37, 49, 50, 53], "pred": "10", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1910, "pages": [12, 57, 71, 72, 74], "pred": "852.97", "input_tokens": 2377, "image_tokens": 2280}
+{"qid": 1919, "pages": [97, 98, 111, 113, 115], "pred": "3", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 1935, "pages": [1, 33, 37, 47, 49], "pred": "B", "input_tokens": 3923, "image_tokens": 3795}
+{"qid": 1941, "pages": [55, 61, 62, 65, 85], "pred": "for acts or omissions not in good faith or involving intentional misconduct, for knowing violations of law, for any transaction from which the director derived an improper personal benefit, and for payment of dividends or approval of stock repurchases or redemptions that are unlawful under Delaware law", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1974, "pages": [43, 45, 47, 53, 55], "pred": "['Senior String Division Repertoire', 'Senior Wind Division Repertoire']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 1988, "pages": [2, 17, 24, 43, 45], "pred": "['Affiliated Institutions', 'International Events Calendar', 'Overseas Representative Offices', 'Upcoming International Events']", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 2057, "pages": [14, 15, 16, 70, 71], "pred": "['REGIONAL GEOLOGIC AND TECTONIC SETTING', 'Compton Thrust Ramp', 'Newport-Inglewood Fault Zone', 'San Joaquin Hills Blind Thrust', 'SEISMICITY AND EARTHQUAKE HISTORY']", "input_tokens": 3972, "image_tokens": 3840}
+{"qid": 2078, "pages": [2, 4, 21, 22, 23], "pred": "['The San Pedro Formation', 'Marine Terrace Deposits', 'River Alluvium (Qal)', 'Colluvium (Qcol)', 'Soil Development', 'Man-made Fill', 'GEOLOGIC STRUCTURE']", "input_tokens": 3949, "image_tokens": 3822}
+{"qid": 2082, "pages": [4, 31, 34, 37, 60], "pred": "['Role of central civil service authority', 'Functions of personnel departments']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 2100, "pages": [28, 41, 43, 45, 48], "pred": "D", "input_tokens": 3950, "image_tokens": 3795}
+{"qid": 2110, "pages": [9, 10, 41, 46, 51], "pred": "Yes", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 2122, "pages": [102, 115, 119, 124, 146], "pred": "7", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 2129, "pages": [4, 10, 14, 26, 46], "pred": "yes", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 2148, "pages": [6, 12, 14, 27, 29], "pred": "['APPRENTICESHIP', 'FURTHER EDUCATION']", "input_tokens": 3927, "image_tokens": 3795}
+{"qid": 2164, "pages": [91, 94, 95, 96, 97], "pred": "Hardware communications between modules has failed.", "input_tokens": 3884, "image_tokens": 3795}
+{"qid": 2178, "pages": [4, 12, 66, 67, 76], "pred": "146", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 2212, "pages": [8, 27, 30, 31, 32], "pred": "['Biology', 'Chemistry']", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 2214, "pages": [20, 62, 63, 65, 68], "pred": "Yes", "input_tokens": 3951, "image_tokens": 3840}
+{"qid": 2225, "pages": [2, 17, 24, 64, 68], "pred": "['ENVIRONMENTAL POLICY']", "input_tokens": 3917, "image_tokens": 3795}
+{"qid": 2274, "pages": [6, 9, 76, 77, 80], "pred": "Yes", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 2301, "pages": [21, 22, 23, 24, 46], "pred": "['Overview', 'Scope', 'Performance Criteria']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 2319, "pages": [94, 96, 97, 98, 99], "pred": "['فَيُقْفُولُ', 'فَيُقْفُولُ : then he will say', 'فَيُقْفُولُ : I would give charity', 'فَيُقْفُولُ : why don’t you.....?', 'فَيُقْفُولُ : and I would be']", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 2324, "pages": [3, 7, 9, 36, 41], "pred": "['TAKING ACTION ON SYSTEMIC RACISM', 'NEW INITIATIVES ADDRESS SYSTEMIC RACISM, THE ENVIRONMENT', \"CUMMINS' CARE INITIATIVE\"]", "input_tokens": 3904, "image_tokens": 3780}

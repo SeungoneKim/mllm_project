@@ -195,6 +195,34 @@ On `fact_cov+fill_cov`, both settings, with everything else fixed:
   route, and round-robin hybrids. N = "n" (the VLM's own page count per question) was added to N = 5, 10, 20 so that
   each route can be compared with the existing candidates at exactly their size.
 - **2026-11-27, P0.6** was run before P0.5, because it uses only cached outputs and P0.5 needs a new annotation pass.
+- **2026-11-27, GPU runs (approved by the user after P0.2 and P0.7).** Three runs, each with the frozen models,
+  prompts and budgets of the earlier runs:
+  - Readers on the RQ1 page sets. New selection-only versions `rq12_<version>` in versions.py hold the page sets
+    (`export_reader.py`). Readers: Qwen3-VL-8B short and reasoning on both benchmarks, and Qwen3-VL-32B-FP8 reasoning
+    on MMLongBench-Doc. Only uncached (question, pages) pairs were run.
+  - P1.2. New version `v2_page_hyb`: the VLM reads the hybrid_pt candidates (`make_hybrid_candidates.py`) at the same
+    page count per question, then reparse, retry, units and selection as for v2_page_tab. The hybrid route was chosen
+    from the offline P0.7 tables of both benchmarks, so the run is a retrospective test of a benchmark-independent
+    configuration, not held-out transfer.
+  - The matched selector comparison (`select_matched.py`) repeated on the v2_page_hyb facts, and its page sets read by
+    the same readers.
+  - Operational notes. One node (babel-m5-32) ran readers about 10 times slower than the others. Its two jobs were
+    cancelled and resubmitted with that node excluded, and the readers resumed from their saved answers. A duplicate
+    LongDocURL chain, left by a submission that hit the job limit halfway, was cancelled before it ran.
+
+## How to reproduce the GPU steps
+
+Submitted from `idea23/` with `jobs/gpu.sbatch`, as the earlier runs (the exact `sbatch` lines are in the SLURM
+accounting under the job names `rq12_*` and `hyb_*`):
+
+| step | command (inside the job) | GPU time |
+|---|---|---|
+| readers, RQ1 page sets | `python rq12/export_reader.py <version>`, then `IDEA23_VERSION=rq12_<version> python reader.py --ks 5 --sets multi[,control] [--reason]` with `IDEA23_READER` and `VLM_MODEL` set per reader | about 3 GPU hours in all |
+| P1.2 candidates (CPU) | `python rq12/make_hybrid_candidates.py` | 1 min |
+| P1.2 facts | `IDEA23_VERSION=v2_page_hyb python aggregate.py --shard i --nshards 8` (16 on LongDocURL) | about 1.3 (MMLB) and 4.5 (LDU) GPU hours |
+| P1.2 post | `python aggregate.py --reparse && python aggregate.py --retry && python units.py && python selection.py` | 20 to 40 min |
+| P1.2 comparison and readers | `python rq12/select_matched.py v2_page_hyb && python rq12/export_reader.py v2_page_hyb`, then the readers with `IDEA23_VERSION=rq12_v2_page_hyb` | about 2 GPU hours |
+| tables (CPU) | `cd rq12 && python report_rq1.py && python explore_rq1.py && python stagewise.py`, and `python rq12/report_p12.py` per benchmark | 5 min |
 
 ## How to reproduce
 

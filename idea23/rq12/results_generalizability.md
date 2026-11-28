@@ -1,8 +1,8 @@
 # RQ2 results: why the gain is smaller on LongDocURL
 
-Status on 2026-11-27: P0.6 (stage-wise trace) and P0.7 (offline candidate routes) are done on cached data. The
-dataset comparison of P0.2 is done except for evidence structure, which waits for the P0.5 annotation pass. Transfer
-(P1.3) and the end-to-end candidate runs (P1.2) need new VLM calls and have not been started. Tables:
+Status on 2026-11-27: P0.6 (stage-wise trace) and P0.7 (offline candidate routes) are done on cached data, and the
+end-to-end run of the hybrid candidates (P1.2) with its readers is done on GPU (see "End-to-end" below). The dataset
+comparison of P0.2 is done except for evidence structure, which waits for the P0.5 annotation pass. Tables:
 `out/stagewise.md`, `out/candidates_tables.md`, `out/candidates_comparisons.csv`; per-question rows:
 `out/<bench>/stagewise.jsonl` and `out/<bench>/candidates/routes.jsonl`.
 
@@ -128,16 +128,53 @@ Paired at N = n (multi-page, wins and losses for the first route):
   existing route on MMLongBench-Doc and +6.2 on LongDocURL, and at most 1.1 points below the best single route at
   N = 10 or n (LongDocURL, N = 10: 59.4 against 60.5 for pagetext). It also keeps single-page recall (94.3% at n on MMLB against 94.9% for elem, 96.4% on LDU
   against 95.6%). It has no weights to tune.
-- These are candidate ceilings, not final retrieval. Whether the extra candidates become complete@5 depends on the
-  VLM stating facts for them, which is the P1.2 end-to-end test. Since the selector keeps 96 to 97% of gold pages with
-  a fact, the candidate gain should carry through in proportion to the fact rate (about 70%), but that is a
-  prediction to test, not a result.
+- These are candidate ceilings, not final retrieval. The P1.2 run below tests how much of them reaches the selected
+  pages. Before the run we expected the gain to carry through roughly in proportion to the fact rate (about 70%), and
+  the measured share was about 40% on LongDocURL and close to none on MMLongBench-Doc.
+
+## End-to-end: the VLM reads the hybrid candidates (P1.2, GPU, 2026-11-27)
+
+Version `v2_page_hyb` (versions.py) is v2_page_tab_nr with one change: the VLM reads the hybrid_pt candidates
+(`make_hybrid_candidates.py`), cut to the same number of pages per question as before. The VLM (Qwen3-VL-8B, whole
+pages at 1,024 visual tokens), its prompt, the reparse and retry passes, the fact embeddings and all selectors are
+unchanged. The visual tokens per question are the same (MMLB 10,270 both; LDU 11,771 against 11,768), and the
+selectors that do not use the facts give identical page sets, so only the candidates and the facts differ. Tables:
+`out/p12_mmlb.md`, `out/p12_longdocurl.md`.
+
+Multi-page complete-evidence recall, same selector, hybrid against element-route candidates:
+
+| | candidate-complete | evidence_cont_tab0.25, k = 5 | k = 3 | single-page, k = 5 |
+|---|---|---|---|---|
+| MMLB | 75.8 vs 72.9 | 65.2 vs 64.5, +0.6 (8 / 6, p = 0.79) | 53.2 vs 54.8, -1.6 (11 / 16, p = 0.44) | 90.5 vs 90.9 (6 / 8) |
+| LDU | 64.6 vs 58.4 | **47.4 vs 44.8, +2.6** (59 / 28, p = 0.001; dev +3.3, test +2.3) | 35.8 vs 33.7, +2.1 (55 / 30, p = 0.009) | 94.4 vs 93.9 (13 / 7) |
+
+- **On LongDocURL the candidate change improves final retrieval.** About 40% of the +6.2-point candidate gain reaches
+  the 5 selected pages, in both splits and at both budgets, without hurting single-page questions. Against the
+  matched top-k, the best selector on LongDocURL now gains +4.5 points (42.9 to 47.4) instead of +1.9.
+- **On MMLongBench-Doc it is neutral.** The candidate gain is smaller (+2.9) and does not reach the final pages.
+- **Why only part of the gain carries through.** The stage-wise trace on the new facts (`out/stagewise.md`) shows that
+  the pages the hybrid adds are read less well. The fact rate on candidate gold pages falls from 70.3% to 68.1% on
+  LDU, and the share of questions lost because a candidate gold page has no fact rises from 12.6% to 15.8%. Questions
+  lost before the candidates fall from 41.1% to 35.1%. The selector still keeps 97% of gold pages with a fact.
+- **Answers do not change.** Accuracy of evidence_cont_tab0.25 on the hybrid pages against the old pages:
+
+| reader | MMLB | LDU |
+|---|---|---|
+| Qwen3-VL-8B short | 27.7 vs 28.1 (4 / 5) | 61.9 vs 61.7 (28 / 26) |
+| Qwen3-VL-8B reasoning | 43.2 vs 42.6 (9 / 7) | 62.7 vs 62.6 (39 / 38) |
+| Qwen3-VL-32B reasoning | 49.4 vs 50.0 (9 / 11) | not run |
+
+  On LongDocURL the reader is right on 57% of questions with incomplete evidence and 69% with complete evidence
+  (hybrid run), so 31 more complete questions would be worth about 4 answers in expectation, which is within noise.
+- **How to read the transfer claim.** The hybrid route has no tuned weights, and it is the same frozen configuration
+  on both benchmarks. It was chosen after the offline comparison on both benchmarks, though, so this is a
+  retrospective benchmark-independent configuration, not a held-out transfer test.
 
 ## Remaining limitations and open questions
 
 - Evidence structure on both benchmarks (P0.5) is not labelled yet, so whether LongDocURL has fewer questions where
   set selection could help is not known.
-- The matched top-k page sets on LongDocURL (page text fused) have cached reader answers for only 531 of 1,176
-  multi-page questions. The README's LongDocURL reader table compares the selector with v0 top-k (raw ColQwen2.5), a
-  different configuration. A matched reader comparison needs about 645 reader jobs per reader.
+- On LongDocURL no tested retrieval change moves accuracy significantly with Qwen3-VL-8B, including the best selector
+  against the matched top-k (+1.2, n.s., now measured on all questions). A stronger reader (the 32B, about 10 GPU
+  hours with short answers) would be needed to see whether retrieval gains can show there.
 - Fact correctness is not audited, and the routes were chosen and compared on the same questions as all earlier work.

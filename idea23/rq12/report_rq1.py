@@ -20,6 +20,8 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 IDEA23 = HERE.parent
 RUNS = [("mmlb", "v2_page_fix_pt"), ("mmlb", "v2_page_tab_nr"), ("longdocurl", "v2_page_tab_nr")]
+# P1.2: the same comparison on the facts of the hybrid candidates, once rq12/select_matched.py has run on them
+RUNS += [(b, "v2_page_hyb") for b in ("mmlb", "longdocurl") if (HERE / "out" / b / "v2_page_hyb" / "selections.jsonl").exists()]
 READERS = {"mmlb": ["reader_qwen3vl8b", "reader_cot_qwen3vl8b", "reader_cot_qwen3vl32b"],
            "longdocurl": ["reader_qwen3vl8b", "reader_cot_qwen3vl8b"]}
 CONFIRM = [("fact_cov+fill_cov|plain", "fact_rel+fill_cov|plain"),
@@ -42,6 +44,10 @@ PAIRS = CONFIRM + [
     ("fact_rel+fill_rel|plain", "elem_need_rel"),
     ("fact_cov+fill_cov|plain", "page_rel"),
     ("fact_cov+fill_cov|full", "page_rel"),
+    # exploratory (PLAN.md, Deviations): the independent selector that fills by the question score
+    ("fact_cov+fill_cov|plain", "fact_rel+fill_q|plain"),
+    ("fact_cov+fill_cov|full", "fact_rel+fill_q|full"),
+    ("fact_rel+fill_q|plain", "page_rel"),
 ]
 MAIN = ["page_rel", "need_rel", "decomp_rrf", "need_cov", "elem_need_rel", "elem_cov_mod",
         "fact_rel+fill_rel|plain", "fact_rel+fill_cov|plain", "fact_rel_strict+fill_cov|plain",

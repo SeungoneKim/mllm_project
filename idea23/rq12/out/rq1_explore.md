@@ -395,3 +395,265 @@ Complete-evidence recall (%) on multi-page questions, split by the number of nee
 | m = 1     |   5 | need_relmax             | page_rel                   |  425 |  45.4 |  47.1 |    -1.65  | -3.79    |  0.475  |   9 |  16 | 0.23     |       55.8  |
 | m >= 2    |   5 | need_relmax             | page_rel                   |  751 |  39.7 |  40.5 |    -0.799 | -3.28    |  1.8    |  41 |  47 | 0.594    |       78.3  |
 
+## mmlb v2_page_hyb
+
+### k = 5
+
+| selector                   |   all (n=310) |   m = 1 (n=104) |   m >= 2 (n=206) |   single |
+|:---------------------------|--------------:|----------------:|-----------------:|---------:|
+| page_rel                   |          53.5 |            51.0 |             54.9 |     87.4 |
+| need_rel                   |          51.3 |            51.0 |             51.5 |     87.2 |
+| need_relmax                |          54.2 |            51.0 |             55.8 |     87.9 |
+| need_cov                   |          55.5 |            51.0 |             57.8 |     87.6 |
+| elem_q_rel                 |          53.9 |            52.9 |             54.4 |     87.9 |
+| elem_need_rel              |          47.1 |            47.1 |             47.1 |     83.7 |
+| elem_need_relmax           |          48.4 |            47.1 |             49.0 |     83.4 |
+| elem_cov_mod               |          56.8 |            53.8 |             58.3 |     88.7 |
+| fact_rel+fill_q|plain      |          63.9 |            58.7 |             66.5 |     91.4 |
+| fact_rel+fill_rel|plain    |          61.9 |            54.8 |             65.5 |     90.1 |
+| fact_rel+fill_relmax|plain |          62.3 |            54.8 |             66.0 |     90.1 |
+| fact_rel+fill_cov|plain    |          64.5 |            59.6 |             67.0 |     91.2 |
+| fact_cov+fill_q|plain      |          62.9 |            58.7 |             65.0 |     91.4 |
+| fact_cov+fill_rel|plain    |          61.0 |            54.8 |             64.1 |     90.1 |
+| fact_cov+fill_relmax|plain |          61.3 |            54.8 |             64.6 |     90.1 |
+| fact_cov+fill_cov|plain    |          63.5 |            59.6 |             65.5 |     91.2 |
+| fact_rel+fill_q|full       |          65.5 |            60.6 |             68.0 |     90.7 |
+| fact_rel+fill_rel|full     |          63.5 |            55.8 |             67.5 |     89.8 |
+| fact_rel+fill_relmax|full  |          63.9 |            55.8 |             68.0 |     89.6 |
+| fact_rel+fill_cov|full     |          66.1 |            61.5 |             68.4 |     90.5 |
+| fact_cov+fill_q|full       |          64.5 |            60.6 |             66.5 |     90.7 |
+| fact_cov+fill_rel|full     |          62.6 |            55.8 |             66.0 |     89.8 |
+| fact_cov+fill_relmax|full  |          62.9 |            55.8 |             66.5 |     89.6 |
+| fact_cov+fill_cov|full     |          65.2 |            61.5 |             67.0 |     90.5 |
+
+### k = 3
+
+| selector                   |   all (n=310) |   m = 1 (n=104) |   m >= 2 (n=206) |   single |
+|:---------------------------|--------------:|----------------:|-----------------:|---------:|
+| page_rel                   |          39.7 |            35.6 |             41.7 |     82.3 |
+| need_rel                   |          35.2 |            30.8 |             37.4 |     83.7 |
+| need_relmax                |          39.4 |            30.8 |             43.7 |     83.7 |
+| need_cov                   |          40.3 |            34.6 |             43.2 |     83.0 |
+| elem_q_rel                 |          38.7 |            36.5 |             39.8 |     84.1 |
+| elem_need_rel              |          33.9 |            33.7 |             34.0 |     79.5 |
+| elem_need_relmax           |          35.5 |            33.7 |             36.4 |     78.4 |
+| elem_cov_mod               |          40.0 |            37.5 |             41.3 |     85.9 |
+| fact_rel+fill_q|plain      |          51.6 |            41.3 |             56.8 |     88.1 |
+| fact_rel+fill_rel|plain    |          50.6 |            40.4 |             55.8 |     87.4 |
+| fact_rel+fill_relmax|plain |          51.0 |            40.4 |             56.3 |     87.0 |
+| fact_rel+fill_cov|plain    |          51.9 |            42.3 |             56.8 |     87.6 |
+| fact_cov+fill_q|plain      |          51.0 |            41.3 |             55.8 |     88.1 |
+| fact_cov+fill_rel|plain    |          50.0 |            40.4 |             54.9 |     87.4 |
+| fact_cov+fill_relmax|plain |          50.3 |            40.4 |             55.3 |     87.0 |
+| fact_cov+fill_cov|plain    |          51.3 |            42.3 |             55.8 |     87.6 |
+| fact_rel+fill_q|full       |          53.2 |            42.3 |             58.7 |     87.6 |
+| fact_rel+fill_rel|full     |          50.3 |            40.4 |             55.3 |     87.4 |
+| fact_rel+fill_relmax|full  |          50.3 |            40.4 |             55.3 |     87.0 |
+| fact_rel+fill_cov|full     |          53.9 |            42.3 |             59.7 |     87.4 |
+| fact_cov+fill_q|full       |          52.6 |            42.3 |             57.8 |     87.6 |
+| fact_cov+fill_rel|full     |          49.7 |            40.4 |             54.4 |     87.4 |
+| fact_cov+fill_relmax|full  |          49.7 |            40.4 |             54.4 |     87.0 |
+| fact_cov+fill_cov|full     |          53.2 |            42.3 |             58.7 |     87.4 |
+
+### Paired, multi-page
+
+| stratum   |   k | a                       | b                          |   n |   a % |   b % |   diff pp |   ci lo |   ci hi |   W |   L |        p |   changed % |
+|:----------|----:|:------------------------|:---------------------------|----:|------:|------:|----------:|--------:|--------:|----:|----:|---------:|------------:|
+| all       |   3 | elem_cov_mod            | elem_need_relmax           | 310 |  40   |  35.5 |     4.52  |   0.348 |   8.97  |  28 |  14 | 0.0436   |       64.8  |
+| m = 1     |   3 | elem_cov_mod            | elem_need_relmax           | 104 |  37.5 |  33.7 |     3.85  |  -1.82  |  10.4   |   6 |   2 | 0.289    |       55.8  |
+| m >= 2    |   3 | elem_cov_mod            | elem_need_relmax           | 206 |  41.3 |  36.4 |     4.85  |  -0.976 |  10.7   |  22 |  12 | 0.121    |       69.4  |
+| all       |   5 | elem_cov_mod            | elem_need_relmax           | 310 |  56.8 |  48.4 |     8.39  |   3.75  |  13.2   |  40 |  14 | 0.000535 |       81.6  |
+| m = 1     |   5 | elem_cov_mod            | elem_need_relmax           | 104 |  53.8 |  47.1 |     6.73  |   0     |  14     |  11 |   4 | 0.118    |       79.8  |
+| m >= 2    |   5 | elem_cov_mod            | elem_need_relmax           | 206 |  58.3 |  49   |     9.22  |   3.28  |  15.5   |  29 |  10 | 0.00338  |       82.5  |
+| all       |   3 | elem_cov_mod            | elem_q_rel                 | 310 |  40   |  38.7 |     1.29  |  -1.58  |   4.05  |  12 |   8 | 0.503    |       22.6  |
+| m = 1     |   3 | elem_cov_mod            | elem_q_rel                 | 104 |  37.5 |  36.5 |     0.962 |   0     |   3.06  |   1 |   0 | 1        |       10.6  |
+| m >= 2    |   3 | elem_cov_mod            | elem_q_rel                 | 206 |  41.3 |  39.8 |     1.46  |  -2.79  |   5.91  |  11 |   8 | 0.648    |       28.6  |
+| all       |   5 | elem_cov_mod            | elem_q_rel                 | 310 |  56.8 |  53.9 |     2.9   |   0.629 |   5.44  |  11 |   2 | 0.0225   |       17.4  |
+| m = 1     |   5 | elem_cov_mod            | elem_q_rel                 | 104 |  53.8 |  52.9 |     0.962 |   0     |   3.06  |   1 |   0 | 1        |        6.73 |
+| m >= 2    |   5 | elem_cov_mod            | elem_q_rel                 | 206 |  58.3 |  54.4 |     3.88  |   0.505 |   7.25  |  10 |   2 | 0.0386   |       22.8  |
+| all       |   3 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 310 |  53.2 |  52.6 |     0.645 |  -1.02  |   2.37  |   5 |   3 | 0.727    |       14.5  |
+| m = 1     |   3 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 104 |  42.3 |  42.3 |     0     |  -2.83  |   2.83  |   1 |   1 | 1        |       13.5  |
+| m >= 2    |   3 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 206 |  58.7 |  57.8 |     0.971 |  -1.3   |   3.26  |   4 |   2 | 0.688    |       15    |
+| all       |   5 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 310 |  65.2 |  64.5 |     0.645 |   0     |   1.72  |   2 |   0 | 0.5      |       14.2  |
+| m = 1     |   5 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 104 |  61.5 |  60.6 |     0.962 |   0     |   3.06  |   1 |   0 | 1        |        7.69 |
+| m >= 2    |   5 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 206 |  67   |  66.5 |     0.485 |   0     |   1.6   |   1 |   0 | 1        |       17.5  |
+| all       |   3 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 310 |  53.2 |  49.7 |     3.55  |   0.678 |   6.75  |  14 |   3 | 0.0127   |       35.8  |
+| m = 1     |   3 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 104 |  42.3 |  40.4 |     1.92  |  -1.89  |   6     |   3 |   1 | 0.625    |       37.5  |
+| m >= 2    |   3 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 206 |  58.7 |  54.4 |     4.37  |   0.467 |   8.76  |  11 |   2 | 0.0225   |       35    |
+| all       |   5 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 310 |  65.2 |  62.9 |     2.26  |  -1.01  |   5.71  |  17 |  10 | 0.248    |       68.7  |
+| m = 1     |   5 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 104 |  61.5 |  55.8 |     5.77  |   0     |  11.3   |   8 |   2 | 0.109    |       64.4  |
+| m >= 2    |   5 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 206 |  67   |  66.5 |     0.485 |  -3.88  |   4.76  |   9 |   8 | 1        |       70.9  |
+| all       |   3 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 310 |  51.3 |  51   |     0.323 |  -1.52  |   2.28  |   4 |   3 | 1        |       13.5  |
+| m = 1     |   3 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 104 |  42.3 |  41.3 |     0.962 |   0     |   3.06  |   1 |   0 | 1        |       10.6  |
+| m >= 2    |   3 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 206 |  55.8 |  55.8 |     0     |  -2.56  |   2.6   |   3 |   3 | 1        |       15    |
+| all       |   5 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 310 |  63.5 |  62.9 |     0.645 |   0     |   1.72  |   2 |   0 | 0.5      |       11.6  |
+| m = 1     |   5 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 104 |  59.6 |  58.7 |     0.962 |   0     |   3.06  |   1 |   0 | 1        |        5.77 |
+| m >= 2    |   5 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 206 |  65.5 |  65   |     0.485 |   0     |   1.6   |   1 |   0 | 1        |       14.6  |
+| all       |   3 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 310 |  51.3 |  50.3 |     0.968 |  -1.81  |   4.01  |  10 |   7 | 0.629    |       37.7  |
+| m = 1     |   3 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 104 |  42.3 |  40.4 |     1.92  |  -2.59  |   6.93  |   4 |   2 | 0.688    |       41.3  |
+| m >= 2    |   3 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 206 |  55.8 |  55.3 |     0.485 |  -3.23  |   4.55  |   6 |   5 | 1        |       35.9  |
+| all       |   5 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 310 |  63.5 |  61.3 |     2.26  |  -1.04  |   5.56  |  17 |  10 | 0.248    |       71.3  |
+| m = 1     |   5 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 104 |  59.6 |  54.8 |     4.81  |   0     |  10.1   |   7 |   2 | 0.18     |       68.3  |
+| m >= 2    |   5 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 206 |  65.5 |  64.6 |     0.971 |  -3.61  |   5.29  |  10 |   8 | 0.815    |       72.8  |
+| all       |   3 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 310 |  51.3 |  51.6 |    -0.323 |  -2.66  |   2.03  |   5 |   6 | 1        |       19    |
+| m = 1     |   3 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 104 |  42.3 |  41.3 |     0.962 |   0     |   3.06  |   1 |   0 | 1        |       15.4  |
+| m >= 2    |   3 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 206 |  55.8 |  56.8 |    -0.971 |  -4.4   |   2.39  |   4 |   6 | 0.754    |       20.9  |
+| all       |   5 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 310 |  63.5 |  63.9 |    -0.323 |  -1.45  |   0.692 |   2 |   3 | 1        |       14.5  |
+| m = 1     |   5 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 104 |  59.6 |  58.7 |     0.962 |   0     |   3.06  |   1 |   0 | 1        |        7.69 |
+| m >= 2    |   5 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 206 |  65.5 |  66.5 |    -0.971 |  -2.97  |   0.966 |   1 |   3 | 0.625    |       18    |
+| all       |   3 | fact_rel+fill_q|plain   | page_rel                   | 310 |  51.6 |  39.7 |    11.9   |   7.05  |  16.8   |  49 |  12 | 1.97e-06 |       64.8  |
+| m = 1     |   3 | fact_rel+fill_q|plain   | page_rel                   | 104 |  41.3 |  35.6 |     5.77  |  -0.909 |  12.1   |   9 |   3 | 0.146    |       61.5  |
+| m >= 2    |   3 | fact_rel+fill_q|plain   | page_rel                   | 206 |  56.8 |  41.7 |    15     |   8.65  |  21.8   |  40 |   9 | 9.26e-06 |       66.5  |
+| all       |   5 | fact_rel+fill_q|plain   | page_rel                   | 310 |  63.9 |  53.5 |    10.3   |   6.3   |  14.2   |  36 |   4 | 1.86e-07 |       64.8  |
+| m = 1     |   5 | fact_rel+fill_q|plain   | page_rel                   | 104 |  58.7 |  51   |     7.69  |   2     |  13.5   |   9 |   1 | 0.0215   |       60.6  |
+| m >= 2    |   5 | fact_rel+fill_q|plain   | page_rel                   | 206 |  66.5 |  54.9 |    11.7   |   6.8   |  16.7   |  27 |   3 | 8.43e-06 |       67    |
+| all       |   3 | need_cov                | need_relmax                | 310 |  40.3 |  39.4 |     0.968 |  -2.52  |   4.76  |  17 |  14 | 0.72     |       51.3  |
+| m = 1     |   3 | need_cov                | need_relmax                | 104 |  34.6 |  30.8 |     3.85  |   0     |   8.74  |   5 |   1 | 0.219    |       43.3  |
+| m >= 2    |   3 | need_cov                | need_relmax                | 206 |  43.2 |  43.7 |    -0.485 |  -5.45  |   5     |  12 |  13 | 1        |       55.3  |
+| all       |   5 | need_cov                | need_relmax                | 310 |  55.5 |  54.2 |     1.29  |  -1.99  |   4.79  |  17 |  13 | 0.585    |       63.9  |
+| m = 1     |   5 | need_cov                | need_relmax                | 104 |  51   |  51   |     0     |  -4.67  |   4.63  |   3 |   3 | 1        |       56.7  |
+| m >= 2    |   5 | need_cov                | need_relmax                | 206 |  57.8 |  55.8 |     1.94  |  -2.51  |   6.73  |  14 |  10 | 0.541    |       67.5  |
+| all       |   3 | need_cov                | page_rel                   | 310 |  40.3 |  39.7 |     0.645 |  -1.67  |   2.95  |   8 |   6 | 0.791    |       20    |
+| m = 1     |   3 | need_cov                | page_rel                   | 104 |  34.6 |  35.6 |    -0.962 |  -3.06  |   0     |   0 |   1 | 1        |        5.77 |
+| m >= 2    |   3 | need_cov                | page_rel                   | 206 |  43.2 |  41.7 |     1.46  |  -1.95  |   4.93  |   8 |   5 | 0.581    |       27.2  |
+| all       |   5 | need_cov                | page_rel                   | 310 |  55.5 |  53.5 |     1.94  |   0.633 |   3.54  |   6 |   0 | 0.0312   |       13.2  |
+| m = 1     |   5 | need_cov                | page_rel                   | 104 |  51   |  51   |     0     |   0     |   0     |   0 |   0 | 1        |        3.85 |
+| m >= 2    |   5 | need_cov                | page_rel                   | 206 |  57.8 |  54.9 |     2.91  |   0.971 |   5.26  |   6 |   0 | 0.0312   |       18    |
+| all       |   3 | need_relmax             | page_rel                   | 310 |  39.4 |  39.7 |    -0.323 |  -4.78  |   3.95  |  21 |  22 | 1        |       56.1  |
+| m = 1     |   3 | need_relmax             | page_rel                   | 104 |  30.8 |  35.6 |    -4.81  | -10.1   |   0     |   1 |   6 | 0.125    |       43.3  |
+| m >= 2    |   3 | need_relmax             | page_rel                   | 206 |  43.7 |  41.7 |     1.94  |  -4.51  |   8.22  |  20 |  16 | 0.618    |       62.6  |
+| all       |   5 | need_relmax             | page_rel                   | 310 |  54.2 |  53.5 |     0.645 |  -3.04  |   4.24  |  19 |  17 | 0.868    |       65.2  |
+| m = 1     |   5 | need_relmax             | page_rel                   | 104 |  51   |  51   |     0     |  -4.63  |   4.67  |   3 |   3 | 1        |       56.7  |
+| m >= 2    |   5 | need_relmax             | page_rel                   | 206 |  55.8 |  54.9 |     0.971 |  -4.11  |   5.94  |  16 |  14 | 0.856    |       69.4  |
+
+## longdocurl v2_page_hyb
+
+### k = 5
+
+| selector                   |   all (n=1176) |   m = 1 (n=425) |   m >= 2 (n=751) |   single |
+|:---------------------------|---------------:|----------------:|-----------------:|---------:|
+| page_rel                   |           42.9 |            47.1 |             40.5 |     92.6 |
+| need_rel                   |           41.4 |            45.4 |             39.1 |     92.0 |
+| need_relmax                |           41.8 |            45.4 |             39.7 |     92.4 |
+| need_cov                   |           43.1 |            46.6 |             41.1 |     92.6 |
+| elem_q_rel                 |           40.7 |            46.1 |             37.7 |     92.9 |
+| elem_need_rel              |           38.2 |            38.8 |             37.8 |     90.0 |
+| elem_need_relmax           |           38.2 |            38.8 |             37.8 |     89.8 |
+| elem_cov_mod               |           41.4 |            46.1 |             38.7 |     93.1 |
+| fact_rel+fill_q|plain      |           46.9 |            49.4 |             45.4 |     94.2 |
+| fact_rel+fill_rel|plain    |           45.1 |            45.4 |             44.9 |     94.0 |
+| fact_rel+fill_relmax|plain |           45.3 |            45.4 |             45.3 |     94.0 |
+| fact_rel+fill_cov|plain    |           46.7 |            49.4 |             45.1 |     94.1 |
+| fact_cov+fill_q|plain      |           47.0 |            49.9 |             45.4 |     94.4 |
+| fact_cov+fill_rel|plain    |           45.2 |            45.9 |             44.7 |     94.2 |
+| fact_cov+fill_relmax|plain |           45.4 |            45.9 |             45.1 |     94.1 |
+| fact_cov+fill_cov|plain    |           46.8 |            49.9 |             45.0 |     94.3 |
+| fact_rel+fill_q|full       |           47.7 |            49.4 |             46.7 |     94.4 |
+| fact_rel+fill_rel|full     |           45.9 |            46.1 |             45.8 |     94.1 |
+| fact_rel+fill_relmax|full  |           46.1 |            46.1 |             46.1 |     94.0 |
+| fact_rel+fill_cov|full     |           47.5 |            49.6 |             46.3 |     94.2 |
+| fact_cov+fill_q|full       |           47.6 |            49.6 |             46.5 |     94.6 |
+| fact_cov+fill_rel|full     |           45.8 |            46.4 |             45.5 |     94.3 |
+| fact_cov+fill_relmax|full  |           46.0 |            46.4 |             45.8 |     94.2 |
+| fact_cov+fill_cov|full     |           47.4 |            49.9 |             46.1 |     94.4 |
+
+### k = 3
+
+| selector                   |   all (n=1176) |   m = 1 (n=425) |   m >= 2 (n=751) |   single |
+|:---------------------------|---------------:|----------------:|-----------------:|---------:|
+| page_rel                   |           28.6 |            31.5 |             26.9 |     90.2 |
+| need_rel                   |           28.3 |            30.6 |             27.0 |     89.3 |
+| need_relmax                |           29.3 |            30.6 |             28.5 |     89.6 |
+| need_cov                   |           29.8 |            31.5 |             28.8 |     90.0 |
+| elem_q_rel                 |           27.2 |            32.2 |             24.4 |     91.0 |
+| elem_need_rel              |           26.9 |            29.9 |             25.2 |     87.3 |
+| elem_need_relmax           |           26.8 |            29.9 |             25.0 |     86.6 |
+| elem_cov_mod               |           27.0 |            31.8 |             24.4 |     90.3 |
+| fact_rel+fill_q|plain      |           34.9 |            36.2 |             34.2 |     92.8 |
+| fact_rel+fill_rel|plain    |           34.0 |            35.1 |             33.4 |     92.3 |
+| fact_rel+fill_relmax|plain |           34.0 |            35.1 |             33.4 |     92.1 |
+| fact_rel+fill_cov|plain    |           34.4 |            35.8 |             33.6 |     92.6 |
+| fact_cov+fill_q|plain      |           35.5 |            36.7 |             34.8 |     92.5 |
+| fact_cov+fill_rel|plain    |           34.5 |            35.5 |             34.0 |     92.1 |
+| fact_cov+fill_relmax|plain |           34.6 |            35.5 |             34.1 |     91.9 |
+| fact_cov+fill_cov|plain    |           34.9 |            36.2 |             34.1 |     92.4 |
+| fact_rel+fill_q|full       |           36.0 |            36.5 |             35.7 |     92.9 |
+| fact_rel+fill_rel|full     |           35.1 |            35.5 |             34.9 |     92.3 |
+| fact_rel+fill_relmax|full  |           35.0 |            35.5 |             34.8 |     92.1 |
+| fact_rel+fill_cov|full     |           35.3 |            35.8 |             35.0 |     92.6 |
+| fact_cov+fill_q|full       |           36.5 |            36.9 |             36.2 |     92.6 |
+| fact_cov+fill_rel|full     |           35.6 |            36.0 |             35.4 |     92.1 |
+| fact_cov+fill_relmax|full  |           35.6 |            36.0 |             35.4 |     91.9 |
+| fact_cov+fill_cov|full     |           35.8 |            36.2 |             35.6 |     92.4 |
+
+### Paired, multi-page
+
+| stratum   |   k | a                       | b                          |    n |   a % |   b % |   diff pp |   ci lo |   ci hi |   W |   L |        p |   changed % |
+|:----------|----:|:------------------------|:---------------------------|-----:|------:|------:|----------:|--------:|--------:|----:|----:|---------:|------------:|
+| all       |   3 | elem_cov_mod            | elem_need_relmax           | 1176 |  27   |  26.8 |     0.255 |  -1.78  |   2.17  |  71 |  68 | 0.865    |       63.4  |
+| m = 1     |   3 | elem_cov_mod            | elem_need_relmax           |  425 |  31.8 |  29.9 |     1.88  |  -1.27  |   4.84  |  29 |  21 | 0.322    |       58.1  |
+| m >= 2    |   3 | elem_cov_mod            | elem_need_relmax           |  751 |  24.4 |  25   |    -0.666 |  -3.23  |   1.89  |  42 |  47 | 0.672    |       66.3  |
+| all       |   5 | elem_cov_mod            | elem_need_relmax           | 1176 |  41.4 |  38.2 |     3.23  |   1.04  |   5.62  | 112 |  74 | 0.00651  |       83    |
+| m = 1     |   5 | elem_cov_mod            | elem_need_relmax           |  425 |  46.1 |  38.8 |     7.29  |   3.73  |  10.9   |  48 |  17 | 0.000152 |       76.2  |
+| m >= 2    |   5 | elem_cov_mod            | elem_need_relmax           |  751 |  38.7 |  37.8 |     0.932 |  -1.78  |   3.74  |  64 |  57 | 0.586    |       86.8  |
+| all       |   3 | elem_cov_mod            | elem_q_rel                 | 1176 |  27   |  27.2 |    -0.17  |  -1.31  |   0.898 |  18 |  20 | 0.871    |       23.7  |
+| m = 1     |   3 | elem_cov_mod            | elem_q_rel                 |  425 |  31.8 |  32.2 |    -0.471 |  -1.73  |   0.901 |   3 |   5 | 0.727    |       13.9  |
+| m >= 2    |   3 | elem_cov_mod            | elem_q_rel                 |  751 |  24.4 |  24.4 |     0     |  -1.49  |   1.47  |  15 |  15 | 1        |       29.3  |
+| all       |   5 | elem_cov_mod            | elem_q_rel                 | 1176 |  41.4 |  40.7 |     0.68  |  -0.16  |   1.57  |  16 |   8 | 0.152    |       17.5  |
+| m = 1     |   5 | elem_cov_mod            | elem_q_rel                 |  425 |  46.1 |  46.1 |     0     |   0     |   0     |   0 |   0 | 1        |        9.18 |
+| m >= 2    |   5 | elem_cov_mod            | elem_q_rel                 |  751 |  38.7 |  37.7 |     1.07  |  -0.267 |   2.43  |  16 |   8 | 0.152    |       22.2  |
+| all       |   3 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 1176 |  35.8 |  36.5 |    -0.68  |  -1.4   |   0     |   5 |  13 | 0.0963   |       10.2  |
+| m = 1     |   3 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       |  425 |  36.2 |  36.9 |    -0.706 |  -1.98  |   0.467 |   2 |   5 | 0.453    |        8.24 |
+| m >= 2    |   3 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       |  751 |  35.6 |  36.2 |    -0.666 |  -1.61  |   0.14  |   3 |   8 | 0.227    |       11.3  |
+| all       |   5 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       | 1176 |  47.4 |  47.6 |    -0.17  |  -0.659 |   0.329 |   3 |   5 | 0.727    |       11    |
+| m = 1     |   5 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       |  425 |  49.9 |  49.6 |     0.235 |   0     |   0.75  |   1 |   0 | 1        |        6.82 |
+| m >= 2    |   5 | fact_cov+fill_cov|full  | fact_cov+fill_q|full       |  751 |  46.1 |  46.5 |    -0.399 |  -1.12  |   0.258 |   2 |   5 | 0.453    |       13.3  |
+| all       |   3 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 1176 |  35.8 |  35.6 |     0.17  |  -1.09  |   1.41  |  31 |  29 | 0.897    |       31.9  |
+| m = 1     |   3 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  |  425 |  36.2 |  36   |     0.235 |  -2.35  |   2.67  |  13 |  12 | 1        |       34.8  |
+| m >= 2    |   3 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  |  751 |  35.6 |  35.4 |     0.133 |  -1.41  |   1.68  |  18 |  17 | 1        |       30.2  |
+| all       |   5 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  | 1176 |  47.4 |  46   |     1.45  |  -0.256 |   3.23  |  61 |  44 | 0.118    |       62.8  |
+| m = 1     |   5 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  |  425 |  49.9 |  46.4 |     3.53  |   0.932 |   6.3   |  25 |  10 | 0.0167   |       64    |
+| m >= 2    |   5 | fact_cov+fill_cov|full  | fact_cov+fill_relmax|full  |  751 |  46.1 |  45.8 |     0.266 |  -1.98  |   2.47  |  36 |  34 | 0.905    |       62.2  |
+| all       |   3 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 1176 |  34.9 |  35.5 |    -0.595 |  -1.37  |   0.168 |   6 |  13 | 0.167    |       11.6  |
+| m = 1     |   3 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      |  425 |  36.2 |  36.7 |    -0.471 |  -1.84  |   0.73  |   3 |   5 | 0.727    |        9.88 |
+| m >= 2    |   3 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      |  751 |  34.1 |  34.8 |    -0.666 |  -1.67  |   0.244 |   3 |   8 | 0.227    |       12.5  |
+| all       |   5 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      | 1176 |  46.8 |  47   |    -0.255 |  -0.751 |   0.257 |   3 |   6 | 0.508    |       12.2  |
+| m = 1     |   5 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      |  425 |  49.9 |  49.9 |     0     |   0     |   0     |   0 |   0 | 1        |        8    |
+| m >= 2    |   5 | fact_cov+fill_cov|plain | fact_cov+fill_q|plain      |  751 |  45   |  45.4 |    -0.399 |  -1.2   |   0.387 |   3 |   6 | 0.508    |       14.5  |
+| all       |   3 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 1176 |  34.9 |  34.6 |     0.255 |  -1.19  |   1.65  |  36 |  33 | 0.81     |       35.6  |
+| m = 1     |   3 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain |  425 |  36.2 |  35.5 |     0.706 |  -2.03  |   3.3   |  17 |  14 | 0.72     |       39.1  |
+| m >= 2    |   3 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain |  751 |  34.1 |  34.1 |     0     |  -1.6   |   1.54  |  19 |  19 | 1        |       33.7  |
+| all       |   5 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain | 1176 |  46.8 |  45.4 |     1.36  |  -0.471 |   3.21  |  66 |  50 | 0.163    |       65.6  |
+| m = 1     |   5 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain |  425 |  49.9 |  45.9 |     4     |   1.16  |   7.14  |  29 |  12 | 0.0115   |       65.4  |
+| m >= 2    |   5 | fact_cov+fill_cov|plain | fact_cov+fill_relmax|plain |  751 |  45   |  45.1 |    -0.133 |  -2.43  |   2.04  |  37 |  38 | 1        |       65.8  |
+| all       |   3 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 1176 |  34.9 |  34.9 |    -0.085 |  -0.974 |   0.828 |  15 |  16 | 1        |       19.5  |
+| m = 1     |   3 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      |  425 |  36.2 |  36.2 |     0     |  -1.45  |   1.41  |   5 |   5 | 1        |       13.6  |
+| m >= 2    |   3 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      |  751 |  34.1 |  34.2 |    -0.133 |  -1.32  |   0.994 |  10 |  11 | 1        |       22.8  |
+| all       |   5 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      | 1176 |  46.8 |  46.9 |    -0.085 |  -0.8   |   0.625 |   8 |   9 | 1        |       15.6  |
+| m = 1     |   5 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      |  425 |  49.9 |  49.4 |     0.471 |   0     |   1.23  |   2 |   0 | 0.5      |       10.1  |
+| m >= 2    |   5 | fact_cov+fill_cov|plain | fact_rel+fill_q|plain      |  751 |  45   |  45.4 |    -0.399 |  -1.48  |   0.66  |   6 |   9 | 0.607    |       18.8  |
+| all       |   3 | fact_rel+fill_q|plain   | page_rel                   | 1176 |  34.9 |  28.6 |     6.38  |   3.98  |   8.74  | 120 |  45 | 4.57e-09 |       62.1  |
+| m = 1     |   3 | fact_rel+fill_q|plain   | page_rel                   |  425 |  36.2 |  31.5 |     4.71  |   0.928 |   8.56  |  37 |  17 | 0.00907  |       58.4  |
+| m >= 2    |   3 | fact_rel+fill_q|plain   | page_rel                   |  751 |  34.2 |  26.9 |     7.32  |   4.31  |  10.5   |  83 |  28 | 1.68e-07 |       64.2  |
+| all       |   5 | fact_rel+fill_q|plain   | page_rel                   | 1176 |  46.9 |  42.9 |     4     |   1.79  |   6.21  |  93 |  46 | 8.27e-05 |       70.3  |
+| m = 1     |   5 | fact_rel+fill_q|plain   | page_rel                   |  425 |  49.4 |  47.1 |     2.35  |  -0.691 |   5.53  |  25 |  15 | 0.154    |       65.2  |
+| m >= 2    |   5 | fact_rel+fill_q|plain   | page_rel                   |  751 |  45.4 |  40.5 |     4.93  |   2.03  |   8.16  |  68 |  31 | 0.000255 |       73.2  |
+| all       |   3 | need_cov                | need_relmax                | 1176 |  29.8 |  29.3 |     0.51  |  -1.3   |   2.34  |  46 |  40 | 0.59     |       46.3  |
+| m = 1     |   3 | need_cov                | need_relmax                |  425 |  31.5 |  30.6 |     0.941 |  -1.5   |   3.27  |  14 |  10 | 0.541    |       38.6  |
+| m >= 2    |   3 | need_cov                | need_relmax                |  751 |  28.8 |  28.5 |     0.266 |  -2.03  |   2.59  |  32 |  30 | 0.899    |       50.6  |
+| all       |   5 | need_cov                | need_relmax                | 1176 |  43.1 |  41.8 |     1.36  |  -0.278 |   3.02  |  59 |  43 | 0.137    |       69.6  |
+| m = 1     |   5 | need_cov                | need_relmax                |  425 |  46.6 |  45.4 |     1.18  |  -1.14  |   3.52  |  16 |  11 | 0.442    |       55.8  |
+| m >= 2    |   5 | need_cov                | need_relmax                |  751 |  41.1 |  39.7 |     1.46  |  -0.793 |   3.76  |  43 |  32 | 0.248    |       77.4  |
+| all       |   3 | need_cov                | page_rel                   | 1176 |  29.8 |  28.6 |     1.19  |   0.267 |   2.16  |  21 |   7 | 0.0125   |       15.8  |
+| m = 1     |   3 | need_cov                | page_rel                   |  425 |  31.5 |  31.5 |     0     |  -0.711 |   0.68  |   1 |   1 | 1        |        4.71 |
+| m >= 2    |   3 | need_cov                | page_rel                   |  751 |  28.8 |  26.9 |     1.86  |   0.41  |   3.36  |  20 |   6 | 0.00936  |       22.1  |
+| all       |   5 | need_cov                | page_rel                   | 1176 |  43.1 |  42.9 |     0.255 |  -0.531 |   1.08  |  11 |   8 | 0.648    |       10.4  |
+| m = 1     |   5 | need_cov                | page_rel                   |  425 |  46.6 |  47.1 |    -0.471 |  -1.18  |   0     |   0 |   2 | 0.5      |        2.82 |
+| m >= 2    |   5 | need_cov                | page_rel                   |  751 |  41.1 |  40.5 |     0.666 |  -0.498 |   1.88  |  11 |   6 | 0.332    |       14.6  |
+| all       |   3 | need_relmax             | page_rel                   | 1176 |  29.3 |  28.6 |     0.68  |  -1.3   |   2.66  |  56 |  48 | 0.493    |       51.9  |
+| m = 1     |   3 | need_relmax             | page_rel                   |  425 |  30.6 |  31.5 |    -0.941 |  -3.26  |   1.43  |  10 |  14 | 0.541    |       39.1  |
+| m >= 2    |   3 | need_relmax             | page_rel                   |  751 |  28.5 |  26.9 |     1.6   |  -1.08  |   4.21  |  46 |  34 | 0.219    |       59.1  |
+| all       |   5 | need_relmax             | page_rel                   | 1176 |  41.8 |  42.9 |    -1.11  |  -2.92  |   0.57  |  50 |  63 | 0.259    |       70.2  |
+| m = 1     |   5 | need_relmax             | page_rel                   |  425 |  45.4 |  47.1 |    -1.65  |  -3.79  |   0.475 |   9 |  16 | 0.23     |       55.8  |
+| m >= 2    |   5 | need_relmax             | page_rel                   |  751 |  39.7 |  40.5 |    -0.799 |  -3.28  |   1.8   |  41 |  47 | 0.594    |       78.3  |
+

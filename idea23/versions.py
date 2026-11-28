@@ -144,3 +144,20 @@ VERSIONS["v2_page_tab_plain"] = {**VERSIONS["v2_page_tab_nr"], "name": "evidence
 # 90.9), against 62.9 for v2_page_tab and 62.6 for v2_page_fix_pt (12 wins, 6 losses, p = 0.24). _plain ties on dev for
 # the best selector (67.7) and is behind for evidence_cont (64.6 against 66.7), so v2_page_tab_nr is the version read.
 VERSIONS["v2_page_tab_nr"]["reader"] = VERSIONS["v2_page_fix_pt"]["reader"]
+
+# ---- rq12 (rq12/PLAN.md): RQ1 and RQ2 follow-ups, 2026-11-27 ----
+# Selection-only versions holding page sets of the matched selector comparison (rq12/select_matched.py), so that the
+# frozen readers answer them through the shared answer caches. rq12/export_reader.py writes
+# out*/rq12_<base>/selections.jsonl; nothing is selected by selection.py for these.
+#   rq_ind_plain / rq_ind_full  fact_rel+fill_q (independent fact ranking, fill by question score), plain / full
+#   rq_cov_plain / rq_cov_full  fact_cov+fill_cov (= evidence / evidence_cont_tab0.25, already read)
+#   rq_topk                     page_rel (the version's own top-k, page text fused)
+# P1.2: the VLM reads the candidates of the round-robin hybrid route (rq12/candidates_offline.py hybrid_pt: the page
+# text ranking and the element route alternating), cut to the same number of pages per question as v2_page_tab's
+# candidates, so the visual-token budget is unchanged. Everything else as v2_page_tab_nr; a new aggregation (its own
+# agg_base for reparse and retry). Candidates written by rq12/make_hybrid_candidates.py.
+VERSIONS["v2_page_hyb"] = {**VERSIONS["v2_page_tab_nr"], "name": "evidence_page_vlm_hybrid", "agg_base": "v2_page_hyb",
+                           "rename": {"evidence": "evidence_pagevlm_hyb"}}
+for _b in ("v2_page_fix_pt", "v2_page_tab_nr", "v2_page_hyb"):
+    VERSIONS[f"rq12_{_b}"] = {**VERSIONS[_b], "name": f"rq12_{_b}",
+                              "reader": ["rq_ind_plain", "rq_ind_full", "rq_cov_plain", "rq_cov_full", "rq_topk"]}

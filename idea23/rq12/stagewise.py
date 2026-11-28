@@ -20,7 +20,8 @@ IDEA23 = HERE.parent
 VERSION, METHOD, K = "v2_page_tab_nr", "evidence_cont_tab0.25", 5
 READER = "reader_cot_qwen3vl8b"
 
-CODE = f"""
+def code(VERSION):
+    return f"""
 import sys, json; sys.path.insert(0, {str(IDEA23)!r})
 import pandas as pd
 from common import OUT, load_qa, test_questions, read_jsonl, load_elements, answer_scorer
@@ -62,14 +63,15 @@ sys.stdout.write(pd.DataFrame(rows).to_json(orient="records", lines=True))
 """
 
 
-def load(bench):
+def load(bench, version=VERSION):
     env = {**os.environ, "IDEA23_BENCH": bench}
-    res = subprocess.run([sys.executable, "-c", CODE], env=env, capture_output=True, text=True)
+    res = subprocess.run([sys.executable, "-c", code(version)], env=env, capture_output=True, text=True)
     if res.returncode:
         raise SystemExit(res.stderr[-3000:])
     df = pd.read_json(__import__("io").StringIO(res.stdout), lines=True)
     (HERE / "out" / bench).mkdir(parents=True, exist_ok=True)
-    df.to_json(HERE / "out" / bench / "stagewise.jsonl", orient="records", lines=True)
+    name = "stagewise.jsonl" if version == VERSION else f"stagewise_{version}.jsonl"
+    df.to_json(HERE / "out" / bench / name, orient="records", lines=True)
     return df
 
 
@@ -89,8 +91,11 @@ def main():
              f"first ({READER}). Multi-page questions only. 'Fact on page' means the VLM cites the page in at least one "
              "fact; whether that fact is correct is not checked here.", ""]
     rows, fail = [], []
-    for bench in ("mmlb", "longdocurl"):
-        df = load(bench)
+    runs = [(b, VERSION) for b in ("mmlb", "longdocurl")]
+    runs += [(b, "v2_page_hyb") for b in ("mmlb", "longdocurl")
+             if (IDEA23 / ("out" if b == "mmlb" else f"out_{b}") / "v2_page_hyb" / "unit_scores.pkl").exists()]
+    for bench, version in runs:
+        df = load(bench, version)
         pg = df[["qid", "rank", "in_cand", "fact", "selected", "topk_sel"]].explode(
             ["rank", "in_cand", "fact", "selected", "topk_sel"])
         for c in ("in_cand", "fact", "selected", "topk_sel"):
@@ -102,7 +107,7 @@ def main():
         df["stage"] = df.apply(stage, axis=1)
         known = df.correct.notna()
         rows.append({
-            "benchmark": bench, "questions": len(df), "gold pages": len(pg),
+            "benchmark": f"{bench} {version}", "questions": len(df), "gold pages": len(pg),
             "median doc pages": df.doc_pages.median(),
             "gold pages, median raw ColQwen rank": pg["rank"].median(),
             "gold pages ranked > 20 (%)": 100 * (pg["rank"] > 20).mean(),
@@ -123,7 +128,7 @@ def main():
         })
         f = df.stage.value_counts(normalize=True).mul(100).round(1)
         wrong_complete = 100 * (comp & known & (df.correct == 0)).sum() / len(df)
-        fail.append({"benchmark": bench, **f.to_dict(), "complete but wrong answer (% of all)": round(wrong_complete, 1)})
+        fail.append({"benchmark": f"{bench} {version}", **f.to_dict(), "complete but wrong answer (% of all)": round(wrong_complete, 1)})
     t = pd.DataFrame(rows).set_index("benchmark").T
     lines += ["## Stages", "", t.to_markdown(floatfmt=".1f"), "", "## Where each question is lost (% of multi-page questions)",
               "", pd.DataFrame(fail).set_index("benchmark").T.to_markdown(floatfmt=".1f"), ""]
