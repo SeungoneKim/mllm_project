@@ -211,9 +211,33 @@ The index steps (segmentation and page embeddings) were not timed cleanly, becau
 
 - **LongDocURL candidates.** Find out why the VLM's candidates are weaker than ColQwen's plain top pages there.
 - **Figures.** Figure pages are now missed most, so they are the next retrieval target.
-- **Statistics.** A short list of headline comparisons with bootstrap confidence intervals next to McNemar.
-- **Paper text.** The text for these results, and the H2 negative result.
+- **Statistics.** Done (2026-12-01), see section 5.
+- **Paper text.** Done (2026-12-01): the final report's Research Idea 2 section uses the tables of section 5.
 - **Old plan items.**
   - Stop one page counting for two needs unless the VLM states a separate fact for each.
   - Run the synthetic split cases.
 - **Optional.** The 32B reader on LongDocURL (about 10 GPU hours with short answers, 37 with reasoning).
+
+## 5. Numbers for the final report (2026-12-01)
+
+`rq12/report_final.py` recomputes the final report's tables and a fixed list of headline comparisons from the
+committed outputs only (stored selections, cached reader answers, and the question files of both benchmarks), with an
+exact McNemar test, a 95% interval from a bootstrap over documents and a Holm correction over the ten comparisons. It
+writes `rq12/out/final_tables.md` and `out/tables/tab_final_{ladder,matched}.tex`. On LongDocURL it needs only
+`LongDocURL_public.jsonl` (from `dengchao/LongDocURL` on Hugging Face) in `LDU_DIR`, not the PDFs. Every number it
+prints matches the earlier tables.
+
+The final configuration is `v2_page_hyb` with `evidence_cont_tab0.25`, the one frozen setting run on both benchmarks.
+
+| comparison (multi-page, k = 5) | MMLongBench-Doc | LongDocURL |
+|---|---|---|
+| complete@5, final vs matched top-k (page text fused) | 65.2 vs 53.5, +11.6 [+7.2, +15.9], 45 / 9 | 47.4 vs 42.9, +4.6 [+2.2, +6.8], 106 / 52 |
+| accuracy, Qwen3-VL-8B reasoning | 43.2 vs 37.4, +5.8 [+1.8, +10.0], p = 0.010 (Holm 0.067) | 62.7 vs 61.4, +1.3, p = 0.24 |
+| accuracy, Qwen3-VL-32B reasoning | 49.4 vs 44.2, +5.2 [+1.2, +9.7], p = 0.033 (Holm 0.20) | not run |
+| complete@5, set coverage vs independent ranking of the same facts | 65.2 vs 65.5, -0.3 [-1.4, +0.7] | 47.4 vs 47.7, -0.3 [-0.9, +0.4] |
+| single-page complete@5, final vs matched top-k | +3.1 [+0.0, +6.7], p = 0.020 | +1.8 [+0.9, +3.0], p < 0.001 |
+
+The answer gains over top-k are significant one by one but not after the Holm correction. With
+`v2_page_fix_pt`'s pages the 32B gain was larger (50.3 vs 44.2, p = 0.009), and the steps after the page text channel
+add complete evidence but no accuracy.
+

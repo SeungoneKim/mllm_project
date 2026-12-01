@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{MMLongBench-Doc} & \multicolumn{2}{c}{LongDocURL} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Pages & C@5 & 8B-R & 32B-R & C@5 & 8B-R \\
+\midrule
+Matched top-$k$ & 53.5 & 37.4 & 44.2 & 42.9 & 61.4 \\
+Coverage over needs & 55.5 & 37.7 & 45.8 & 43.1 & -- \\
+Facts, ranked independently & 65.5 & 42.3 & 49.7 & 47.7 & 63.3 \\
+Facts, set coverage & 65.2 & 43.2 & 49.4 & 47.4 & 62.7 \\
+\midrule
+Gold pages & 100 & 51.3 & 56.5 & 100 & 68.4 \\
+\bottomrule
+\end{tabular}
