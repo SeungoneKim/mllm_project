@@ -236,6 +236,7 @@ All steps are CPU only, on a node with the env `/scratch/eunsukim/idea23/env` (o
 | P0.7 | `python rq12/candidates_offline.py`, and with `IDEA23_BENCH=longdocurl` | 30 s, 3 min | `rq12/out/<bench>/candidates/routes.jsonl` |
 | P0.7 tables | `cd rq12 && python report_candidates.py` | 1 min | `rq12/out/candidates_tables.md`, `candidates_comparisons.csv` |
 | P0.6 | `cd rq12 && python stagewise.py` | 2 min | `rq12/out/<bench>/stagewise.jsonl`, `rq12/out/stagewise.md` |
+| final report | `python rq12/report_final.py` (no cache needed; LongDocURL needs `LongDocURL_public.jsonl` in `LDU_DIR`) | 20 s | `rq12/out/final_tables.md`, `out/tables/tab_final_ladder.tex` |
 
 Each selection script first checks that it reproduces the stored selections of the existing selectors page for page
 (`evidence`, `evidence_cont_tab0.25`, `coverage`, `topk`, `elem_coverage_mod`, and the stored candidate pages), and
