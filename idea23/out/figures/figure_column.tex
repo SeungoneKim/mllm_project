@@ -1,0 +1,85 @@
+% ---------------------------------------------------------------------------
+% Option A: the three panels as one file. No extra packages needed.
+% ---------------------------------------------------------------------------
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_budget_column.pdf}
+  \caption{Questions whose every evidence page is selected, against the page budget $k$.
+    (a) the three pipeline versions against the top-k baseline on multi-page questions;
+    (b) the v2 controls, which change what the VLM reads (element crops, whole pages, whole pages at the crops'
+    token budget) or which VLM reads it;
+    (c) the three versions on the single-page control set, where a multi-page selector must not do harm.
+    v0 is need coverage over page scores, v1 adds the expected-evidence-form discount, v2 runs coverage over the
+    facts a VLM reads off the retrieved elements. v1 is drawn dashed because it tracks v0 almost exactly.
+    Note the truncated $y$ axis: the versions are one to four points apart.}
+  \label{fig:budget}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+% Option B: the three panels as separate files, assembled here.
+% fig_panel_*.pdf are already column width, so no scaling is needed.
+% subcaption is only needed if you want (a)/(b)/(c) as real subcaptions; the panels
+% already carry their own label in the top-left corner.
+% ---------------------------------------------------------------------------
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig_panel_a_versions.pdf}\\
+  \includegraphics[width=\columnwidth]{figures/fig_panel_b_v2.pdf}\\
+  \includegraphics[width=\columnwidth]{figures/fig_panel_c_versions_single.pdf}
+  \caption{Questions whose every evidence page is selected, against the page budget $k$.
+    (a) the three pipeline versions against the top-k baseline on multi-page questions;
+    (b) the v2 controls, which change what the VLM reads (element crops, whole pages, whole pages at the crops'
+    token budget) or which VLM reads it;
+    (c) the three versions on the single-page control set, where a multi-page selector must not do harm.
+    v0 is need coverage over page scores, v1 adds the expected-evidence-form discount, v2 runs coverage over the
+    facts a VLM reads off the retrieved elements. v1 is drawn dashed because it tracks v0 almost exactly. (a) and (b)
+    start at $k=3$: a question needing two pages cannot be complete at one page. Note the truncated $y$ axis.}
+  \label{fig:budget}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+% Failure analysis: three figures, each its own file.
+% ---------------------------------------------------------------------------
+\begin{figure}[t]\centering
+  \includegraphics[width=\columnwidth]{figures/fig_failure.pdf}
+  \caption{Where the wrong answers come from, on the 310 multi-page questions at $k=5$. Every question falls in
+    exactly one band. Only the third band (red) is a retrieval problem: the evidence was incomplete and the same
+    reader answers correctly when handed the gold pages. It is 17 to 25 questions wide for every selector, against
+    103 to 112 that are wrong although every evidence page was selected.}
+  \label{fig:failure}
+\end{figure}
+
+\begin{figure}[t]\centering
+  \includegraphics[width=\columnwidth]{figures/fig_reasoning.pdf}
+  \caption{Does reasoning help the reader? The same page sets answered by Qwen2.5-VL-7B asked for a short answer
+    and by the same model asked to reason first. Reasoning is worth a point on retrieved pages and six on the gold
+    pages, so the reader's headroom is largest exactly where the evidence is already right. The ablation was run
+    for top-k, v0 and the gold pages only.}
+  \label{fig:reasoning}
+\end{figure}
+
+\begin{figure}[t]\centering
+  \includegraphics[width=\columnwidth]{figures/fig_missed_form.pdf}
+  \caption{Which modality each selector drops. Per evidence form, the share of the gold pages of multi-page
+    questions that the selector left out at $k=5$; the form of a gold page is the one the reader names for it
+    (\texttt{tag\_pages.py}). Tables are missed roughly half again as often as anything else, and that is the only
+    form on which the versions separate.}
+  \label{fig:missed-form}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+% Ablation: one figure per component the versions add.
+% ---------------------------------------------------------------------------
+\begin{figure}[t]\centering
+  \includegraphics[width=\columnwidth]{figures/fig_ablation_decompose.pdf}\\
+  \includegraphics[width=\columnwidth]{figures/fig_ablation_form.pdf}\\
+  \includegraphics[width=\columnwidth]{figures/fig_ablation_granularity.pdf}\\
+  \includegraphics[width=\columnwidth]{figures/fig_ablation_vlm.pdf}
+  \caption{Each component against the version below it, split by whether the component itself succeeded.
+    Decomposition: on the questions it does not split, v0 and top-k select the same five pages (0/0).
+    Expected evidence form: the gate moves nothing even where the prediction names the form on every gold page.
+    Evidence-level retrieval: the candidate pool is a ceiling, not a gain.
+    VLM facts: v2's value is monotone in the VLM's recall, and negative when its facts land on no gold page.
+    $n$ and the win/loss counts are under each split.}
+  \label{fig:ablation}
+\end{figure}

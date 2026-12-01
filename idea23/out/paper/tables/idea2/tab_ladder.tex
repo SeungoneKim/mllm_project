@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc rrrr}
+\toprule
+  Configuration & Elem & Cov & Form & VLM & All evid. & $\Delta$ full & $\Delta$ step & Acc. \\
+  \midrule
+  \textbf{v2} (full) & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & 53.9 & -- & -- & 26.8 \\
+  \midrule
+  \multicolumn{9}{l}{\textit{remove a part (cumulative, top to bottom)}} \\
+  \quad $-$ VLM facts & $\bullet$ & $\bullet$ & $\bullet$ &  & 51.9 & $-$2.0 & $-$2.0 & 25.5 \\
+  \quad $-$ expected-form discount & $\bullet$ & $\bullet$ &  &  & 52.3 & $-$1.6 & +0.4 & 25.5 \\
+  \quad $-$ set coverage & $\bullet$ &  &  &  & 49.7 & $-$4.2 & $-$2.6 & 25.2 \\
+  \quad $-$ element scoring $=$ top-$k$ &  &  &  &  & 51.3 & $-$2.6 & +1.6 & 24.2 \\
+  \midrule
+  \multicolumn{9}{l}{\textit{keep all four, change what the VLM is given}} \\
+  \quad crops $\rightarrow$ whole pages & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & 57.1 & +3.2 & -- & 27.4 \\
+  \quad whole pages, same token budget & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & 55.8 & +1.9 & -- & 26.8 \\
+  \quad Qwen3-VL-8B $\rightarrow$ 32B & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & 56.5 & +2.6 & -- & 25.8 \\
+  \midrule
+  \multicolumn{9}{l}{\textit{page-level counterparts, for reference}} \\
+  \quad v0: coverage over whole pages &  & $\bullet$ &  &  & 52.9 & $-$1.0 & -- & 24.5 \\
+  \quad v1: + form discount &  & $\bullet$ & $\bullet$ &  & 52.9 & $-$1.0 & -- & 24.2 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{What in v2 does the work, on the multi-page questions at $k=5$. The ticks are the four parts v2 is made of: \emph{Elem}, a page is scored by its best element crop rather than as a whole; \emph{Cov}, set coverage over the decomposed needs; \emph{Form}, the discount on elements whose form the need does not expect; \emph{VLM}, a VLM reads the candidates and coverage runs over the facts it states. Removals are cumulative, so the last row has nothing left and is plain top-$k$. $\Delta$~full is against the full system; $\Delta$~step is against the row above, that is, the effect of removing \emph{only} the part named on the line given that everything above it is already gone. A positive $\Delta$~step means the part was costing the system points: only set coverage and the VLM's facts earn their place, while the form discount ($+0.4$) and element scoring ($+1.6$) are better off removed. The swaps are each a single change to the full system, so their $\Delta$~full is already a one-step effect, and all three beat it.}
+\label{tab:idea2_ladder}
+\end{table}

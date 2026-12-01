@@ -19,7 +19,18 @@ where s^_E is min-max normalised over the document's elements. A page is as rele
 The VLM sees at most 28 candidate elements per question (Elements.candidates): the best elements of the first 8 pages
 of elem_coverage_mod, then per-form retrieval for the question and each need.
 All of them choose from the candidate pool C_E, the 20 pages with the largest max_e s~(q, e), and return k pages.
+
+After the midterm (TODO.md P1), two more, both on top of the above:
+    elem_coverage_tab  elem_coverage with a text channel for tables: a table element's score adds
+                       W_TAB * BM25(x, text of e), min-max normalised over the document's elements, where the text is
+                       the PDF text layer inside the table's box (its caption included). Tables are the form every
+                       selector misses most (46% of table gold pages under top-k); the image score of a dense table
+                       is a weak match for one row of it.
+    evidence_cont      evidence, and after the facts' pages, the next page of a table that runs over a page break
+                       (continuation(), before the elem_coverage_mod fill-up). In 9 of v2's 13 losses against v0 the
+                       dropped gold page was next to a gold page that was kept.
 """
+import re
 import numpy as np
 
 from common import FORMS
@@ -29,6 +40,8 @@ BETA = 0.5
 MAX_CANDIDATES = 28  # elements shown to the VLM per question
 ANCHOR_PAGES = 8     # pages of elem_coverage_mod whose best elements are always candidates
 PER_FORM = (3, 1)    # elements per form for a need: of an expected form, of any other form
+W_TAB = 0.5          # elem_coverage_tab: weight of the table text channel
+CONT_EDGE = (0.7, 0.3)  # continuation: a table ends below 70% of its page and the next one starts above 30%
 
 
 def minmax(x):
@@ -142,3 +155,65 @@ def coverage_with_units(units, r_need, r_q, k, lam):
         pages += best[1]
         absorb()
     return pages, sorted(got)
+
+
+def tokens(text):
+    return re.findall(r"[a-z0-9]+(?:[.,%][0-9]+)?%?", str(text).lower())
+
+
+def bm25(query, docs, k1=1.5, b=0.75):
+    """BM25 of one query against a list of token lists (the document's elements); empty documents score 0."""
+    n = len(docs)
+    lens = np.array([len(d) for d in docs], float)
+    avg = lens.mean() if n and lens.mean() > 0 else 1.0
+    df = {}
+    for d in docs:
+        for t in set(d):
+            df[t] = df.get(t, 0) + 1
+    out = np.zeros(n)
+    for t in set(tokens(query)):
+        if t not in df:
+            continue
+        idf = np.log(1 + (n - df[t] + 0.5) / (df[t] + 0.5))
+        tf = np.array([d.count(t) for d in docs], float)
+        out += idf * tf * (k1 + 1) / (tf + k1 * (1 - b + b * lens / avg))
+    return out
+
+
+def table_channel(E, queries, w=W_TAB):
+    """[len(queries), U] the text-channel bonus of every element for each query: w * minmax(BM25) on tables, 0
+    elsewhere."""
+    docs = [tokens(e.get("text", "")) for e in E.els]
+    is_tab = np.array([f == "Table" for f in E.form], float)
+    return np.stack([w * minmax(bm25(q, docs)) * is_tab for q in queries])
+
+
+def continuation(els, heights):
+    """{p: p + 1} (0-indexed) for every page whose last element is a table reaching below CONT_EDGE[0] of the page
+    while the first element of the next page (headings and titles not skipped: a new heading means a new table) is a
+    table starting above CONT_EDGE[1]."""
+    by_page = {}
+    for e in els:
+        by_page.setdefault(e["page"] - 1, []).append(e)
+    out = {}
+    for p, es in by_page.items():
+        nxt = by_page.get(p + 1)
+        if not nxt or p + 1 >= len(heights):
+            continue
+        a, b = es[-1], nxt[0]
+        if a["form"] == b["form"] == "Table" and a["bbox"][3] >= CONT_EDGE[0] * heights[p] \
+                and b["bbox"][1] <= CONT_EDGE[1] * heights[p + 1]:
+            out[p] = p + 1
+    return out
+
+
+def add_continuations(pages, cont, k, allowed):
+    """The facts' pages, each followed by the page its table continues on (when it is in `allowed` and the budget
+    holds), and preceded by the page it continues from."""
+    out = list(pages)
+    back = {v: u for u, v in cont.items()}
+    for p in pages:
+        for q in (cont.get(p), back.get(p)):
+            if q is not None and q not in out and q in allowed and len(out) < k:
+                out.append(q)
+    return out

@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+  Pages & Qwen2.5-VL-7B & Qwen3-VL-8B & Qwen3-VL-32B & Qwen3-VL-8B, reasons first & Qwen3-VL-32B, reasons first \\
+  \midrule
+  Top-$k$ & 24.2 & 26.1 & 31.9 & 37.4 & 44.2 \\
+  Need coverage & 24.5 & 26.8 & 33.2 & 38.7 & 45.8 \\
+  VLM evidence & 26.1 & 30.6 & 37.1 & 41.3 & 49.0 \\
+  Best selector & 26.1 & 31.0 & 37.7 & 41.9 & 50.3 \\
+  Gold pages & 32.9 & 34.8 & 41.6 & 51.3 & 56.5 \\
+  Best vs.\ top-$k$ (W/L, $p$) & 14/8, 0.286 & 20/5, 0.004 & 25/7, 0.002 & 29/15, 0.049 & 34/15, 0.009 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Reader accuracy on the multi-page questions with five pages from each selector (v2\_page\_fix\_pt) and with the gold pages. Answers are scored as in MMLongBench-Doc. The last row compares the best selector with top-$k$ for each reader.}
+\label{tab:post_readers}
+\end{table}

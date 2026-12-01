@@ -1,0 +1,64 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=8.38cm,paperheight=5.20cm,textwidth=8.38cm,textheight=5.20cm,margin=0pt,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}
+\begin{document}\noindent
+\definecolor{c00897B}{HTML}{00897B}
+\definecolor{c3351A8}{HTML}{3351A8}
+\begin{tikzpicture}[x=1cm,y=1cm,line join=round,line cap=round]
+\useasboundingbox (0,0) rectangle (8.38,5.20);
+\footnotesize
+\draw[black!10,line width=0.3pt] (2.780,1.300) -- (2.780,4.900);
+\node[anchor=north,text=black!55,font=\scriptsize] at (2.780,1.220) {0};
+\draw[black!10,line width=0.3pt] (3.605,1.300) -- (3.605,4.900);
+\node[anchor=north,text=black!55,font=\scriptsize] at (3.605,1.220) {15};
+\draw[black!10,line width=0.3pt] (4.430,1.300) -- (4.430,4.900);
+\node[anchor=north,text=black!55,font=\scriptsize] at (4.430,1.220) {30};
+\draw[black!10,line width=0.3pt] (5.255,1.300) -- (5.255,4.900);
+\node[anchor=north,text=black!55,font=\scriptsize] at (5.255,1.220) {45};
+\draw[black!10,line width=0.3pt] (6.080,1.300) -- (6.080,4.900);
+\node[anchor=north,text=black!55,font=\scriptsize] at (6.080,1.220) {60};
+\draw[black!10,line width=0.3pt] (6.905,1.300) -- (6.905,4.900);
+\node[anchor=north,text=black!55,font=\scriptsize] at (6.905,1.220) {75};
+\draw[black!10,line width=0.3pt] (7.730,1.300) -- (7.730,4.900);
+\node[anchor=north,text=black!55,font=\scriptsize] at (7.730,1.220) {90};
+\draw[black!45,line width=0.5pt] (2.780,1.300) -- (2.780,4.900);
+\node[anchor=north,font=\scriptsize] at (5.255,0.920) {\% of multi-page questions ($k=5$)};
+\node[anchor=east,font=\scriptsize] at (2.660,4.650) {top-k};
+\fill[c3351A8] (2.780,4.620) rectangle (5.601,4.780);
+\node[anchor=west,font=\tiny,text=black!60] at (5.661,4.700) {51.3};
+\fill[c00897B] (2.780,4.420) rectangle (4.111,4.580);
+\node[anchor=west,font=\tiny,text=black!60] at (4.171,4.500) {24.2};
+\node[anchor=east,font=\scriptsize] at (2.660,4.050) {BM25};
+\fill[c3351A8] (2.780,4.020) rectangle (3.984,4.180);
+\node[anchor=west,font=\tiny,text=black!60] at (4.044,4.100) {21.9};
+\node[anchor=east,font=\scriptsize] at (2.660,3.450) {hybrid};
+\fill[c3351A8] (2.780,3.420) rectangle (5.403,3.580);
+\node[anchor=west,font=\tiny,text=black!60] at (5.463,3.500) {47.7};
+\fill[c00897B] (2.780,3.220) rectangle (4.056,3.380);
+\node[anchor=west,font=\tiny,text=black!60] at (4.116,3.300) {23.2};
+\node[anchor=east,font=\scriptsize] at (2.660,2.850) {MMR};
+\fill[c3351A8] (2.780,2.820) rectangle (5.194,2.980);
+\node[anchor=west,font=\tiny,text=black!60] at (5.254,2.900) {43.9};
+\fill[c00897B] (2.780,2.620) rectangle (4.095,2.780);
+\node[anchor=west,font=\tiny,text=black!60] at (4.154,2.700) {23.9};
+\node[anchor=east,font=\scriptsize] at (2.660,2.250) {decompose + RRF};
+\fill[c3351A8] (2.780,2.220) rectangle (5.497,2.380);
+\node[anchor=west,font=\tiny,text=black!60] at (5.557,2.300) {49.4};
+\fill[c00897B] (2.780,2.020) rectangle (4.056,2.180);
+\node[anchor=west,font=\tiny,text=black!60] at (4.116,2.100) {23.2};
+\node[anchor=east,font=\scriptsize] at (2.660,1.650) {v0 coverage};
+\fill[c3351A8] (2.780,1.620) rectangle (5.690,1.780);
+\node[anchor=west,font=\tiny,text=black!60] at (5.750,1.700) {52.9};
+\fill[c00897B] (2.780,1.420) rectangle (4.127,1.580);
+\node[anchor=west,font=\tiny,text=black!60] at (4.187,1.500) {24.5};
+\fill[c3351A8] (2.780,0.120) rectangle (3.040,0.380);
+\node[anchor=west,font=\scriptsize] at (3.180,0.250) {all evidence selected};
+\fill[c00897B] (5.980,0.120) rectangle (6.240,0.380);
+\node[anchor=west,font=\scriptsize] at (6.380,0.250) {reader correct};
+\end{tikzpicture}
+\end{document}

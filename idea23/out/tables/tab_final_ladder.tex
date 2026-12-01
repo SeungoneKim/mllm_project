@@ -1,0 +1,28 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{MMLongBench-Doc} & \multicolumn{2}{c}{LongDocURL} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+Selector & Multi & Test & Single & 32B-R & Multi & 8B-R \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Midterm}} \\
+Top-$k$ (M3DocRAG) & 51.3 & 51.4 & 86.3 & -- & 42.2 & 61.2 \\
+v0: coverage over needs & 52.9 & 52.8 & 86.5 & -- & 43.0 & 61.4 \\
+v1: + expected forms & 52.9 & 53.3 & 86.8 & -- & -- & -- \\
+v2: crops, VLM facts & 53.9 & 53.7 & 88.3 & -- & -- & -- \\
+v2$_\text{page}$: whole pages & 57.1 & 56.1 & 88.7 & -- & -- & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Final, each row adds one change}} \\
+whole pages, rebuilt index & 57.7 & 55.6 & 89.2 & -- & -- & -- \\
++ continuation pages & 59.0 & 57.0 & 89.2 & -- & -- & -- \\
++ table text in fill-up & 61.0 & 59.3 & 89.2 & -- & -- & -- \\
++ page text channel & 62.6 & 60.7 & 89.2 & 50.3 & -- & -- \\
++ table-aware candidates & 64.5 & 63.1 & 90.9 & 50.0 & 44.8 & 62.6 \\
++ hybrid candidates & 65.2 & 63.6 & 90.5 & 49.4 & 47.4 & 62.7 \\
+\midrule
+Matched top-$k$ & 53.5 & 52.3 & 87.4 & 44.2 & 42.9 & 61.4 \\
+Coverage over needs & 55.5 & 54.2 & 87.6 & 45.8 & 43.1 & -- \\
+Facts, ranked independently & 65.5 & 64.0 & 90.7 & 49.7 & 47.7 & 63.3 \\
+\midrule
+Gold pages & 100 & 100 & 100 & 56.5 & 100 & 68.4 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+  & \multicolumn{2}{c}{Multi-page (310)} & \multicolumn{2}{c}{Single-page (453)} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+  Selector & All evid. & Acc. & All evid. & Acc. \\
+  \midrule
+  Top-$k$ (M3DocRAG) & 51.3 & 24.2 & 86.3 & 53.4 \\
+  \textbf{v0}: need coverage & 52.9 & 24.5 & 86.5 & 53.9 \\
+  \textbf{v1}: + expected form & 52.9 & 24.2 & 86.8 & 53.9 \\
+  \textbf{v2}: evidence facts & 53.9 & 26.8 & 88.3 & 54.3 \\
+  \midrule
+  Gold pages (reader ceiling) & -- & 32.9 & -- & 59.8 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{The three pipeline versions at $k=5$; the v2 variants are in Table~\ref{tab:idea2_ladder}. \emph{All evid.} is the share of questions whose every labelled evidence page is selected; \emph{Acc.} is reader accuracy on the same pages. The single-page set is the control a multi-page selector must not damage.}
+\label{tab:idea2_main}
+\end{table}

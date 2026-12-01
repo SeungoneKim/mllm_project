@@ -1,0 +1,78 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=8.10cm,paperheight=5.75cm,textwidth=8.10cm,textheight=5.75cm,margin=0pt,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}
+\begin{document}\noindent
+\definecolor{c00897B}{HTML}{00897B}
+\definecolor{c3351A8}{HTML}{3351A8}
+\definecolor{cB5820A}{HTML}{B5820A}
+\begin{tikzpicture}[x=1cm,y=1cm,line join=round,line cap=round]
+\useasboundingbox (0,0) rectangle (8.10,5.75);
+\footnotesize
+\draw[black!10,line width=0.3pt] (1.650,1.950) -- (7.750,1.950);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,1.950) {0};
+\draw[black!10,line width=0.3pt] (1.650,2.650) -- (7.750,2.650);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,2.650) {20};
+\draw[black!10,line width=0.3pt] (1.650,3.350) -- (7.750,3.350);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,3.350) {40};
+\draw[black!10,line width=0.3pt] (1.650,4.050) -- (7.750,4.050);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,4.050) {60};
+\draw[black!10,line width=0.3pt] (1.650,4.750) -- (7.750,4.750);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,4.750) {80};
+\draw[black!10,line width=0.3pt] (1.650,5.450) -- (7.750,5.450);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,5.450) {100};
+\draw[black!45,line width=0.5pt] (1.650,1.950) -- (7.750,1.950);
+\draw[black!45,line width=0.5pt] (1.650,1.950) -- (1.650,5.450);
+\node[rotate=90,anchor=south,font=\scriptsize] at (0.970,3.700) {\%};
+\node[anchor=north,font=\tiny] at (2.260,1.850) {Text};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (2.260,1.550) {$n=115$};
+\fill[c3351A8] (1.834,1.950) rectangle (2.091,3.935);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (1.962,3.975) {56.7};
+\fill[cB5820A] (2.131,1.950) rectangle (2.389,3.623);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (2.260,3.663) {47.8};
+\fill[c00897B] (2.429,1.950) rectangle (2.686,4.169);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (2.558,4.209) {63.4};
+\node[anchor=north,font=\tiny] at (3.480,1.850) {Layout};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (3.480,1.550) {$n=48$};
+\fill[c3351A8] (3.054,1.950) rectangle (3.311,3.298);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (3.182,3.338) {38.5};
+\fill[cB5820A] (3.351,1.950) rectangle (3.609,2.678);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (3.480,2.718) {20.8};
+\fill[c00897B] (3.649,1.950) rectangle (3.906,3.308);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (3.778,3.348) {38.8};
+\node[anchor=north,font=\tiny] at (4.700,1.850) {Table};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (4.700,1.550) {$n=106$};
+\fill[c3351A8] (4.274,1.950) rectangle (4.531,3.767);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (4.402,3.807) {51.9};
+\fill[cB5820A] (4.571,1.950) rectangle (4.829,4.691);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (4.700,4.731) {78.3};
+\fill[c00897B] (4.869,1.950) rectangle (5.126,4.768);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (4.998,4.808) {80.5};
+\node[anchor=north,font=\tiny] at (5.920,1.850) {Chart};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (5.920,1.550) {$n=66$};
+\fill[c3351A8] (5.494,1.950) rectangle (5.751,3.613);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (5.622,3.653) {47.5};
+\fill[cB5820A] (5.791,1.950) rectangle (6.049,3.966);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (5.920,4.006) {57.6};
+\fill[c00897B] (6.089,1.950) rectangle (6.346,4.533);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (6.218,4.573) {73.8};
+\node[anchor=north,font=\tiny] at (7.140,1.850) {Figure};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (7.140,1.550) {$n=101$};
+\fill[c3351A8] (6.714,1.950) rectangle (6.971,5.006);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (6.842,5.046) {87.3};
+\fill[cB5820A] (7.011,1.950) rectangle (7.269,3.857);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (7.140,3.897) {54.5};
+\fill[c00897B] (7.309,1.950) rectangle (7.566,3.970);
+\node[anchor=south,font=\tiny,text=black!60,rotate=90,anchor=west] at (7.438,4.010) {57.7};
+\fill[c3351A8] (1.650,0.720) rectangle (1.910,0.980);
+\node[anchor=west,font=\scriptsize] at (2.050,0.850) {precision};
+\fill[cB5820A] (3.400,0.720) rectangle (3.660,0.980);
+\node[anchor=west,font=\scriptsize] at (3.800,0.850) {recall};
+\fill[c00897B] (5.150,0.720) rectangle (5.410,0.980);
+\node[anchor=west,font=\scriptsize] at (5.550,0.850) {form on the gold page predicted};
+\end{tikzpicture}
+\end{document}

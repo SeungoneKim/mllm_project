@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lllrl}
+\toprule
+  Component & Model & Its own metric & Value & For reference \\
+  \midrule
+  Decomposition & Qwen3-8B & gold pages ranked first by some need & 39.0\% & every gold page of a question for 14.5\%; it splits 44.2\% of questions \\
+  Expected evidence form & Qwen3-8B & micro F1 vs.\ the evidence-source labels & 55.9\% & 41.9\% for the constant ``Table + Text'' \\
+  Evidence form detection & PP-DocLayoutV3 & --- & \emph{not measured} & no layout annotation in the benchmark \\
+  Element-level retrieval & ColQwen2.5 & gold pages reaching the candidate pool & 80.1\% & all of a question's for 70.0\% of questions \\
+  VLM fact aggregation & Qwen3-VL-8B & gold pages it saw and stated a fact about & 51.8\% & 56.5\% reading whole pages; no fact at all for 25.2\% \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{How well each component does its own job, before asking whether the selector converts it. Decomposition has no reference to score against -- the benchmark carries no gold decomposition -- so its figure is functional: whether a sub-query ranks an evidence page first in the document. The reference column is what the number should be read against: the form predictor is clearly better than a constant answer, and the question is therefore not whether it works but whether the selector uses it (Table~\ref{tab:idea2_ablation}). Evidence form detection has no entry: MMLongBench-Doc carries no layout annotation. The form predictor is broken down per form in the appendix.}
+\label{tab:idea2_component_quality}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+  Selector & All evidence & Reader acc. & vs.\ top-$k$ & $p$ \\
+  \midrule
+  top-k & 51.3 & 24.2 & -- & -- \\
+  BM25 & 21.9 & -- & -- & -- \\
+  hybrid & 47.7 & 23.2 & 13/24 & 0.0989 \\
+  MMR & 43.9 & 23.9 & 10/33 & 0.0006 \\
+  decompose + RRF & 49.4 & 23.2 & 8/14 & 0.2863 \\
+  \midrule
+  \textbf{v0: set coverage} & 52.9 & 24.5 & 6/1 & 0.1250 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Set coverage against the published baselines on the 310 multi-page questions at $k=5$. \emph{All evidence} is the share of questions whose every labelled evidence page is selected. Wins/losses and the exact McNemar $p$ are against top-$k$ on the same questions. BM25 is scored but not read.}
+\label{tab:idea2_baselines}
+\end{table}

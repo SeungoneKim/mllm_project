@@ -1,6 +1,7 @@
 """Index step (GPU, v1 and v2): the evidence forms each decomposed need expects, predicted from the question only.
 
   python need_forms.py [--limit N]       # reads out/decomp.jsonl, writes out/need_forms.jsonl (resumable)
+  DECOMP=d3 python need_forms.py         # the needs of out/decomp_d3.jsonl -> out/need_forms_d3.jsonl
 
 For every need d_j of a question, Qwen3-8B lists the forms its evidence most likely takes, at most two of Text, Layout,
 Table, Chart, Figure (the evidence sources of MMLongBench-Doc), or "any" when it cannot tell. The benchmark's own
@@ -12,7 +13,7 @@ import json
 import re
 
 from common import FORMS, OUT, load_qa, read_jsonl, test_questions
-from decompose import BATCH, MODEL
+from decompose import BATCH, MODEL, OUT_FILE, VARIANT
 
 MAX_FORMS = 2
 
@@ -80,8 +81,8 @@ def main(limit):
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
     qs = test_questions(load_qa()).set_index("qid")
-    decomp = read_jsonl(OUT / "decomp.jsonl")
-    out_file = OUT / "need_forms.jsonl"
+    decomp = read_jsonl(OUT_FILE)
+    out_file = OUT / ("need_forms.jsonl" if VARIANT == "d1" else f"need_forms_{VARIANT}.jsonl")
     done = {r["qid"] for r in read_jsonl(out_file)}
     todo = [r for r in decomp if r["qid"] not in done][: limit or None]
     print(f"{len(decomp)} decomposed questions, {len(done)} done, {len(todo)} to go", flush=True)

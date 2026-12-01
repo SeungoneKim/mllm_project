@@ -1,0 +1,86 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=9.20cm,paperheight=6.30cm,textwidth=9.20cm,textheight=6.30cm,margin=0pt,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}
+\begin{document}\noindent
+\definecolor{c00897B}{HTML}{00897B}
+\definecolor{c3351A8}{HTML}{3351A8}
+\definecolor{c868E8C}{HTML}{868E8C}
+\definecolor{cB5820A}{HTML}{B5820A}
+\definecolor{cC23B22}{HTML}{C23B22}
+\begin{tikzpicture}[x=1cm,y=1cm,line join=round,line cap=round]
+\useasboundingbox (0,0) rectangle (9.20,6.30);
+\footnotesize
+\draw[black!10,line width=0.3pt] (1.250,1.208) -- (8.650,1.208);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.110,1.208) {65};
+\draw[black!10,line width=0.3pt] (1.250,1.998) -- (8.650,1.998);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.110,1.998) {70};
+\draw[black!10,line width=0.3pt] (1.250,2.789) -- (8.650,2.789);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.110,2.789) {75};
+\draw[black!10,line width=0.3pt] (1.250,3.579) -- (8.650,3.579);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.110,3.579) {80};
+\draw[black!10,line width=0.3pt] (1.250,4.369) -- (8.650,4.369);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.110,4.369) {85};
+\draw[black!10,line width=0.3pt] (1.250,5.160) -- (8.650,5.160);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.110,5.160) {90};
+\draw[black!10,line width=0.3pt] (1.250,5.950) -- (8.650,5.950);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.110,5.950) {95};
+\draw[black!45,line width=0.5pt] (1.250,1.050) -- (8.650,1.050);
+\draw[black!45,line width=0.5pt] (1.250,1.050) -- (1.250,5.950);
+\draw[black!45,line width=0.5pt] (1.250,1.050) -- (1.250,0.980);
+\node[anchor=north,text=black!55,font=\scriptsize] at (1.250,0.950) {1};
+\draw[black!45,line width=0.5pt] (3.717,1.050) -- (3.717,0.980);
+\node[anchor=north,text=black!55,font=\scriptsize] at (3.717,0.950) {3};
+\draw[black!45,line width=0.5pt] (6.183,1.050) -- (6.183,0.980);
+\node[anchor=north,text=black!55,font=\scriptsize] at (6.183,0.950) {5};
+\draw[black!45,line width=0.5pt] (8.650,1.050) -- (8.650,0.980);
+\node[anchor=north,text=black!55,font=\scriptsize] at (8.650,0.950) {10};
+\node[anchor=north,font=\scriptsize] at (4.950,0.590) {pages given to the reader ($k$)};
+\node[rotate=90,anchor=south,font=\scriptsize] at (0.530,3.500) {complete-evidence recall (\%)};
+\draw[c868E8C,line width=1.2pt,dash pattern=on 3pt off 2pt] (1.250,2.141) -- (3.717,4.116) -- (6.183,4.606) -- (8.650,5.586);
+\fill[c868E8C] (1.250,2.141) circle (1.5pt);
+\fill[c868E8C] (3.717,4.116) circle (1.5pt);
+\fill[c868E8C] (6.183,4.606) circle (1.5pt);
+\fill[c868E8C] (8.650,5.586) circle (1.5pt);
+\draw[c00897B,line width=1.2pt] (1.250,2.172) -- (3.717,4.512) -- (6.183,4.891) -- (8.650,5.586);
+\fill[c00897B] (1.250,2.237) -- (1.305,2.172) -- (1.250,2.107) -- (1.195,2.172) -- cycle;
+\fill[c00897B] (3.717,4.577) -- (3.772,4.512) -- (3.717,4.447) -- (3.662,4.512) -- cycle;
+\fill[c00897B] (6.183,4.956) -- (6.238,4.891) -- (6.183,4.826) -- (6.128,4.891) -- cycle;
+\fill[c00897B] (8.650,5.651) -- (8.705,5.586) -- (8.650,5.521) -- (8.595,5.586) -- cycle;
+\draw[c3351A8,line width=1.2pt] (1.250,3.358) -- (3.717,4.780) -- (6.183,4.954) -- (8.650,5.586);
+\fill[c3351A8] (1.205,3.313) rectangle (1.295,3.403);
+\fill[c3351A8] (3.672,4.735) rectangle (3.762,4.825);
+\fill[c3351A8] (6.138,4.909) rectangle (6.228,4.999);
+\fill[c3351A8] (8.605,5.541) rectangle (8.695,5.631);
+\draw[cB5820A,line width=1.2pt] (1.250,2.868) -- (3.717,4.654) -- (6.183,4.954) -- (8.650,5.586);
+\fill[cB5820A] (1.250,2.926) -- (1.195,2.828) -- (1.305,2.828) -- cycle;
+\fill[cB5820A] (3.717,4.712) -- (3.662,4.614) -- (3.772,4.614) -- cycle;
+\fill[cB5820A] (6.183,5.012) -- (6.128,4.914) -- (6.238,4.914) -- cycle;
+\fill[cB5820A] (8.650,5.644) -- (8.595,5.546) -- (8.705,5.546) -- cycle;
+\draw[cC23B22,line width=1.2pt] (1.250,1.398) -- (3.717,4.290) -- (6.183,4.717) -- (8.650,5.555);
+\draw[cC23B22,line width=1.1pt] (1.200,1.348) -- (1.300,1.448) (1.200,1.448) -- (1.300,1.348);
+\draw[cC23B22,line width=1.1pt] (3.667,4.240) -- (3.767,4.340) (3.667,4.340) -- (3.767,4.240);
+\draw[cC23B22,line width=1.1pt] (6.133,4.667) -- (6.233,4.767) (6.133,4.767) -- (6.233,4.667);
+\draw[cC23B22,line width=1.1pt] (8.600,5.505) -- (8.700,5.605) (8.600,5.605) -- (8.700,5.505);
+\draw[c868E8C,line width=1.2pt,dash pattern=on 3pt off 2pt] (7.890,3.030) -- (8.430,3.030);
+\fill[c868E8C] (8.160,3.030) circle (1.5pt);
+\node[anchor=east,font=\scriptsize] at (7.790,3.030) {v0};
+\draw[c00897B,line width=1.2pt] (7.890,2.590) -- (8.430,2.590);
+\fill[c00897B] (8.160,2.655) -- (8.215,2.590) -- (8.160,2.525) -- (8.105,2.590) -- cycle;
+\node[anchor=east,font=\scriptsize] at (7.790,2.590) {v2};
+\draw[c3351A8,line width=1.2pt] (7.890,2.150) -- (8.430,2.150);
+\fill[c3351A8] (8.115,2.105) rectangle (8.205,2.195);
+\node[anchor=east,font=\scriptsize] at (7.790,2.150) {v2$_\text{page}$};
+\draw[cB5820A,line width=1.2pt] (7.890,1.710) -- (8.430,1.710);
+\fill[cB5820A] (8.160,1.768) -- (8.105,1.670) -- (8.215,1.670) -- cycle;
+\node[anchor=east,font=\scriptsize] at (7.790,1.710) {v2$_\text{page-eq}$};
+\draw[cC23B22,line width=1.2pt] (7.890,1.270) -- (8.430,1.270);
+\draw[cC23B22,line width=1.1pt] (8.110,1.220) -- (8.210,1.320) (8.110,1.320) -- (8.210,1.220);
+\node[anchor=east,font=\scriptsize] at (7.790,1.270) {v2$_\text{32B}$};
+\node[anchor=north west,text=black!55,font=\scriptsize] at (1.410,5.870) {single-page questions ($n=453$)};
+\end{tikzpicture}
+\end{document}

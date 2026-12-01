@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+  Selector & Multi & Dev & Test & Single & vs.\ top-$k$ & $p$ \\
+  \midrule
+  Top-$k$ (M3DocRAG) & 51.3 & 51.0 & 51.4 & 86.3 & -- & -- \\
+  v0: need coverage & 52.9 & 53.1 & 52.8 & 86.5 & 6/1 & 0.125 \\
+  v2: element coverage, expected form & 51.9 & 52.1 & 51.9 & 87.4 & 15/13 & 0.851 \\
+  VLM facts from whole pages & 57.7 & 62.5 & 55.6 & 89.2 & 31/11 & 0.003 \\
+  + page a table continues on & 59.0 & 63.5 & 57.0 & 89.2 & 35/11 & <0.001 \\
+  + table text in the fill-up & 61.0 & 64.6 & 59.3 & 89.2 & 42/12 & <0.001 \\
+  + page text channel & 62.6 & 66.7 & 60.7 & 89.2 & 46/11 & <0.001 \\
+  + statement needs, table headings and rows for the VLM's candidates & 64.5 & 67.7 & 63.1 & 90.9 & 54/13 & <0.001 \\
+  Top-$k$, page text channel & 53.5 & 56.2 & 52.3 & 87.4 & 12/5 & 0.143 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Share of questions whose every gold page is among the $k=5$ selected pages, as each step is added. Multi: the 310 multi-page questions (96 on dev documents, 214 on test); single: the 453 single-page questions. W/L against top-$k$ on the multi-page questions, exact McNemar $p$.}
+\label{tab:post_retrieval}
+\end{table}

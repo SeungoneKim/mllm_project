@@ -1,9 +1,12 @@
 """Step 2 (GPU): ColQwen2.5 page embeddings, and page scores for every question and every decomposed need.
 
-  python embed.py pages     # embeds every page of the test documents -> cache/colqwen/<doc>.pt (resumable)
+  python embed.py pages [shard nshards]     # embeds every page of the test documents -> cache/colqwen/<doc>.pt (resumable)
   python embed.py score     # questions + needs of out/decomp.jsonl vs all pages of their document -> out/scores.pkl
   python embed.py elements [shard nshards]   # v2: embeds every element of segment.py -> cache/colqwen_elements/
   python embed.py score_elements             # v2: questions + needs vs all elements -> out/element_scores.pkl
+  python embed.py tables_head                # tables: table crops with their headings -> cache/colqwen_tables_head/
+  python embed.py score_elements d3 1        # the needs of out/decomp_d3.jsonl, tables by their widened crops
+                                             #   -> out/element_scores_d3_tabhead.pkl
 
 out/scores.pkl holds
   q       {qid: float32[N]}       ColQwen2.5 MaxSim score of the question against each of the N pages
@@ -29,6 +32,7 @@ MAX_VISUAL_TOKENS = 768
 BATCH = 8
 EMB = CACHE / "colqwen"
 ELEM_EMB = CACHE / "colqwen_elements"
+TAB_HEAD_EMB = CACHE / "colqwen_tables_head"  # tables_head(): table crops widened to take in their headings
 ELEM_BATCH = 16
 
 
@@ -63,8 +67,8 @@ def embed_texts(model, proc, texts):
     return out
 
 
-def pages():
-    docs = sorted(set(test_questions(load_qa()).doc_id) - BAD_DOCS)
+def pages(shard=0, nshards=1):
+    docs = sorted(set(test_questions(load_qa()).doc_id) - BAD_DOCS)[shard::nshards]
     EMB.mkdir(parents=True, exist_ok=True)
     model, proc = load_model()
     for n, d in enumerate(docs, 1):
@@ -77,9 +81,12 @@ def pages():
               flush=True)
 
 
-def score():
+def score(variant=None):
+    """variant (e.g. "d2"): score only the needs of out/decomp_<variant>.jsonl into out/scores_<variant>.pkl, with the
+    question scores and pooled page vectors copied from out/scores.pkl, so that only the needs differ."""
     qs = test_questions(load_qa())
-    decomp = {r["qid"]: r["needs"] for r in read_jsonl(OUT / "decomp.jsonl")}
+    src = OUT / (f"decomp_{variant}.jsonl" if variant else "decomp.jsonl")
+    decomp = {r["qid"]: r["needs"] for r in read_jsonl(src)}
     missing = set(qs.qid) - set(decomp)
     if missing:
         print(f"warning: {len(missing)} questions have no decomposition yet; their needs are left out", flush=True)
@@ -103,8 +110,14 @@ def score():
             if rows:
                 res["need"][r.qid] = np.stack(rows)
         print(f"[{n}/{qs.doc_id.nunique()}] {d}: {len(g)} questions, {len(texts)} queries", flush=True)
-    pd.to_pickle(res, OUT / "scores.pkl")
-    print("wrote", OUT / "scores.pkl", flush=True)
+    dst = OUT / (f"scores_{variant}.pkl" if variant else "scores.pkl")
+    if variant:  # the question side as in the midterm run; the fresh one is kept to check the rebuild
+        old = pd.read_pickle(OUT / "scores.pkl")
+        drift = [float(np.abs(res["q"][q] - old["q"][q]).max()) for q in res["q"] if q in old["q"]]
+        print(f"question scores against out/scores.pkl: max abs difference {max(drift):.4f}", flush=True)
+        res["q_rebuilt"], res["q"], res["pooled"] = res["q"], old["q"], old["pooled"]
+    pd.to_pickle(res, dst)
+    print("wrote", dst, flush=True)
 
 
 def element_crops(doc_id):
@@ -119,15 +132,19 @@ def element_crops(doc_id):
     return out
 
 
-def elements(shard=0, nshards=1):
+def elements(shard=0, nshards=1, reverse=0):
     docs = sorted(set(test_questions(load_qa()).doc_id) - BAD_DOCS)[shard::nshards]
     ELEM_EMB.mkdir(parents=True, exist_ok=True)
     todo = [d for d in docs if not (ELEM_EMB / f"{doc_stem(d)}.pt").exists()]
+    if reverse:  # a second worker on the same shard starts from the other end
+        todo = todo[::-1]
     print(f"shard {shard}/{nshards}: {len(todo)} of {len(docs)} documents to embed", flush=True)
     if not todo:
         return
     model, proc = load_model()
     for n, d in enumerate(todo, 1):
+        if (ELEM_EMB / f"{doc_stem(d)}.pt").exists():  # done by the other worker meanwhile
+            continue
         crops, emb = element_crops(d), []
         for k in range(0, len(crops), ELEM_BATCH):
             emb += run(model, proc.process_images(crops[k:k + ELEM_BATCH]).to(model.device))
@@ -136,13 +153,47 @@ def elements(shard=0, nshards=1):
               flush=True)
 
 
-def score_elements():
+def tables_head():
+    """Every table crop widened to take in its heading (table_text.tables), embedded: {element index: embedding} per
+    document, for the tables that have a heading above their box (the others keep their crop)."""
+    from table_text import tables
+    docs = sorted(set(test_questions(load_qa()).doc_id) - BAD_DOCS)
+    TAB_HEAD_EMB.mkdir(parents=True, exist_ok=True)
+    todo = [d for d in docs if not (TAB_HEAD_EMB / f"{doc_stem(d)}.pt").exists()]
+    print(f"{len(todo)} of {len(docs)} documents to embed", flush=True)
+    if not todo:
+        return
+    model, proc = load_model()
+    for n, d in enumerate(todo, 1):
+        ts = [t for t in tables(d) if t["head_box"]]
+        els, crops = load_elements(d), []
+        with pymupdf.open(DOC_DIR / d) as doc:
+            for t in ts:
+                page = doc[t["page"] - 1]
+                b, h = els[t["element"]]["bbox"], t["head_box"]
+                box = [min(b[0], h[0]), min(b[1], h[1]), max(b[2], h[2]), max(b[3], h[3])]
+                crops.append(crop(render(page), box, zoom(page)))
+        emb = []
+        for k in range(0, len(crops), ELEM_BATCH):
+            emb += run(model, proc.process_images(crops[k:k + ELEM_BATCH]).to(model.device))
+        torch.save({t["element"]: e for t, e in zip(ts, emb)}, TAB_HEAD_EMB / f"{doc_stem(d)}.pt")
+        print(f"[{n}/{len(todo)}] {d}: {len(ts)} tables with a heading", flush=True)
+
+
+def score_elements(variant="d1", tabhead=0):
+    """Element scores of the question and the needs of out/decomp_<variant>.jsonl (d1: out/decomp.jsonl) ->
+    out/element_scores[_<variant>][_tabhead].pkl; with tabhead, each table with a heading is scored by its widened
+    crop (tables_head)."""
     qs = test_questions(load_qa())
-    decomp = {r["qid"]: r["needs"] for r in read_jsonl(OUT / "decomp.jsonl")}
+    src = OUT / ("decomp.jsonl" if variant == "d1" else f"decomp_{variant}.jsonl")
+    decomp = {r["qid"]: r["needs"] for r in read_jsonl(src)}
     model, proc = load_model()
     res = {"q": {}, "need": {}}
     for n, (d, g) in enumerate(qs.groupby("doc_id"), 1):
         emb = torch.load(ELEM_EMB / f"{doc_stem(d)}.pt")
+        if tabhead:
+            for i, e in torch.load(TAB_HEAD_EMB / f"{doc_stem(d)}.pt").items():
+                emb[i] = e
         texts, keys = [], []
         for r in g.itertuples():
             texts.append(r.question); keys.append((r.qid, None))
@@ -155,10 +206,12 @@ def score_elements():
             if rows:
                 res["need"][r.qid] = np.stack(rows)
         print(f"[{n}/{qs.doc_id.nunique()}] {d}: {len(g)} questions, {len(emb)} elements", flush=True)
-    pd.to_pickle(res, OUT / "element_scores.pkl")
-    print("wrote", OUT / "element_scores.pkl", flush=True)
+    dst = OUT / ("element_scores" + ("" if variant == "d1" else f"_{variant}") + ("_tabhead" if tabhead else "") + ".pkl")
+    pd.to_pickle(res, dst)
+    print("wrote", dst, flush=True)
 
 
 if __name__ == "__main__":
-    {"pages": pages, "score": score, "elements": elements, "score_elements": score_elements}[sys.argv[1]](
-        *map(int, sys.argv[2:]))
+    args = [int(a) if a.isdigit() else a for a in sys.argv[2:]]
+    {"pages": pages, "score": score, "elements": elements, "score_elements": score_elements,
+     "tables_head": tables_head}[sys.argv[1]](*args)

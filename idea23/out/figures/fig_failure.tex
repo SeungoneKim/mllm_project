@@ -1,0 +1,52 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=8.10cm,paperheight=5.75cm,textwidth=8.10cm,textheight=5.75cm,margin=0pt,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}
+\begin{document}\noindent
+\definecolor{c00897B}{HTML}{00897B}
+\definecolor{cC23B22}{HTML}{C23B22}
+\definecolor{cC9CEC9}{HTML}{C9CEC9}
+\begin{tikzpicture}[x=1cm,y=1cm,line join=round,line cap=round]
+\useasboundingbox (0,0) rectangle (8.10,5.75);
+\footnotesize
+\node[anchor=east,font=\scriptsize] at (1.530,4.920) {top-k};
+\fill[c00897B] (1.650,4.690) rectangle (3.126,5.150);
+\node[font=\scriptsize,text=white] at (2.388,4.920) {75};
+\fill[cC23B22] (3.126,4.690) rectangle (3.834,5.150);
+\node[font=\scriptsize,text=white] at (3.480,4.920) {36};
+\fill[cC9CEC9] (3.834,4.690) rectangle (7.750,5.150);
+\node[font=\scriptsize,text=black] at (5.792,4.920) {199};
+\node[anchor=east,font=\scriptsize] at (1.530,4.100) {v0};
+\fill[c00897B] (1.650,3.870) rectangle (3.145,4.330);
+\node[font=\scriptsize,text=white] at (2.398,4.100) {76};
+\fill[cC23B22] (3.145,3.870) rectangle (3.815,4.330);
+\node[font=\scriptsize,text=white] at (3.480,4.100) {34};
+\fill[cC9CEC9] (3.815,3.870) rectangle (7.750,4.330);
+\node[font=\scriptsize,text=black] at (5.782,4.100) {200};
+\node[anchor=east,font=\scriptsize] at (1.530,3.280) {v1};
+\fill[c00897B] (1.650,3.050) rectangle (3.126,3.510);
+\node[font=\scriptsize,text=white] at (2.388,3.280) {75};
+\fill[cC23B22] (3.126,3.050) rectangle (3.815,3.510);
+\node[font=\scriptsize,text=white] at (3.470,3.280) {35};
+\fill[cC9CEC9] (3.815,3.050) rectangle (7.750,3.510);
+\node[font=\scriptsize,text=black] at (5.782,3.280) {200};
+\node[anchor=east,font=\scriptsize] at (1.530,2.460) {v2};
+\fill[c00897B] (1.650,2.230) rectangle (3.283,2.690);
+\node[font=\scriptsize,text=white] at (2.467,2.460) {83};
+\fill[cC23B22] (3.283,2.230) rectangle (3.933,2.690);
+\node[font=\scriptsize,text=white] at (3.608,2.460) {33};
+\fill[cC9CEC9] (3.933,2.230) rectangle (7.750,2.690);
+\node[font=\scriptsize,text=black] at (5.841,2.460) {194};
+\node[anchor=north west,text=black!55,font=\scriptsize] at (1.650,1.750) {310 multi-page questions, $k=5$};
+\fill[c00897B] (1.650,1.140) rectangle (1.910,1.400);
+\node[anchor=west,font=\scriptsize] at (2.050,1.270) {answered right};
+\fill[cC23B22] (1.650,0.740) rectangle (1.910,1.000);
+\node[anchor=west,font=\scriptsize] at (2.050,0.870) {wrong, right with gold pages};
+\fill[cC9CEC9] (1.650,0.340) rectangle (1.910,0.600);
+\node[anchor=west,font=\scriptsize] at (2.050,0.470) {wrong even with gold pages};
+\end{tikzpicture}
+\end{document}

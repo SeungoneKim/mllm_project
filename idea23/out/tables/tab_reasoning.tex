@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+  Pages given & Short answer & Reason first & $\Delta$ & W/L & $p$ \\
+  \midrule
+  Top-$k$'s five pages & 24.2 & 25.5 & +1.3 & 28/24 & 0.678 \\
+  v0's five pages & 24.5 & 26.8 & +2.3 & 31/24 & 0.419 \\
+  The gold pages only & 32.9 & 38.7 & +5.8 & 39/21 & 0.027 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Reader accuracy on the multi-page questions when the same reader is asked to reason before answering, on the same page sets. Run for top-$k$, v0 and the gold pages only: the cache does not hold v1's or v2's page sets.}
+\label{tab:idea2_reasoning}
+\end{table}

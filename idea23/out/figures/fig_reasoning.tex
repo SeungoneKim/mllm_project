@@ -1,0 +1,52 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=8.10cm,paperheight=6.20cm,textwidth=8.10cm,textheight=6.20cm,margin=0pt,headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}\setlength{\lineskip}{0pt}\setlength{\lineskiplimit}{0pt}
+\begin{document}\noindent
+\definecolor{c00897B}{HTML}{00897B}
+\definecolor{c3351A8}{HTML}{3351A8}
+\begin{tikzpicture}[x=1cm,y=1cm,line join=round,line cap=round]
+\useasboundingbox (0,0) rectangle (8.10,6.20);
+\footnotesize
+\draw[black!10,line width=0.3pt] (1.650,2.400) -- (7.750,2.400);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,2.400) {0};
+\draw[black!10,line width=0.3pt] (1.650,3.178) -- (7.750,3.178);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,3.178) {10};
+\draw[black!10,line width=0.3pt] (1.650,3.956) -- (7.750,3.956);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,3.956) {20};
+\draw[black!10,line width=0.3pt] (1.650,4.733) -- (7.750,4.733);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,4.733) {30};
+\draw[black!10,line width=0.3pt] (1.650,5.511) -- (7.750,5.511);
+\node[anchor=east,text=black!55,font=\scriptsize] at (1.530,5.511) {40};
+\draw[black!45,line width=0.5pt] (1.650,2.400) -- (7.750,2.400);
+\draw[black!45,line width=0.5pt] (1.650,2.400) -- (1.650,5.900);
+\node[rotate=90,anchor=south,font=\scriptsize] at (0.970,4.150) {reader accuracy (\%)};
+\node[anchor=north,font=\scriptsize] at (2.667,2.300) {top-k};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (2.667,2.000) {+28 / $-$24\\$p=0.68$};
+\fill[c3351A8] (2.267,2.400) rectangle (2.647,4.282);
+\node[anchor=south,font=\tiny,text=black!60] at (2.457,4.322) {24.2};
+\fill[c00897B] (2.687,2.400) rectangle (3.067,4.383);
+\node[anchor=south,font=\tiny,text=black!60] at (2.877,4.423) {25.5};
+\node[anchor=north,font=\scriptsize] at (4.700,2.300) {v0};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (4.700,2.000) {+31 / $-$24\\$p=0.42$};
+\fill[c3351A8] (4.300,2.400) rectangle (4.680,4.306);
+\node[anchor=south,font=\tiny,text=black!60] at (4.490,4.346) {24.5};
+\fill[c00897B] (4.720,2.400) rectangle (5.100,4.484);
+\node[anchor=south,font=\tiny,text=black!60] at (4.910,4.524) {26.8};
+\node[anchor=north,font=\scriptsize] at (6.733,2.300) {gold pages};
+\node[anchor=north,align=center,font=\tiny,text=black!55] at (6.733,2.000) {+39 / $-$21\\$p=0.03$};
+\fill[c3351A8] (6.333,2.400) rectangle (6.713,4.959);
+\node[anchor=south,font=\tiny,text=black!60] at (6.523,4.999) {32.9};
+\fill[c00897B] (6.753,2.400) rectangle (7.133,5.410);
+\node[anchor=south,font=\tiny,text=black!60] at (6.943,5.450) {38.7};
+\fill[c3351A8] (1.650,1.170) rectangle (1.910,1.430);
+\node[anchor=west,font=\scriptsize] at (2.050,1.300) {short answer};
+\fill[c00897B] (1.650,0.770) rectangle (1.910,1.030);
+\node[anchor=west,font=\scriptsize] at (2.050,0.900) {reason, then answer};
+\node[anchor=north west,text=black!55,font=\scriptsize] at (1.750,5.850) {multi-page questions, $k=5$};
+\end{tikzpicture}
+\end{document}

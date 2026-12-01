@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+  Split & $n$ & Before & After & $\Delta$ & W/L & $p$ \\
+  \midrule
+  \multicolumn{7}{l}{\textbf{Set coverage over needs} (\emph{Cov}; top-$k$ $\rightarrow$ v0)} \\
+  \quad one need, no split & 173 & 39.9 & 39.9 & $\pm$0.0 & 0/0 & 1.000 \\
+  \quad two or more needs & 137 & 65.7 & 69.3 & +3.6 & 6/1 & 0.125 \\
+  \midrule
+  \multicolumn{7}{l}{\textbf{Evidence-form gate} (\emph{Form}; v0 $\rightarrow$ v1)} \\
+  \quad predicts the form of no evidence page & 91 & 60.4 & 60.4 & $\pm$0.0 & 0/0 & 1.000 \\
+  \quad predicts the form of some evidence pages & 21 & 47.6 & 47.6 & $\pm$0.0 & 0/0 & 1.000 \\
+  \quad predicts the form of every evidence page & 197 & 49.7 & 49.7 & $\pm$0.0 & 1/1 & 1.000 \\
+  \midrule
+  \multicolumn{7}{l}{\textbf{The same gate, by where the evidence sits} (\emph{Form}; v0 $\rightarrow$ v1)} \\
+  \quad evidence in one modality & 201 & 47.8 & 48.3 & +0.5 & 1/0 & 1.000 \\
+  \quad evidence across modalities & 109 & 62.4 & 61.5 & $-$0.9 & 0/1 & 1.000 \\
+  \midrule
+  \multicolumn{7}{l}{\textbf{Element-level retrieval} (\emph{Elem}; v0 $\rightarrow$ v2)} \\
+  \quad an evidence page never reaches the VLM & 93 & 2.2 & 0.0 & $-$2.2 & 0/2 & 0.500 \\
+  \quad every evidence page reaches the VLM & 217 & 74.7 & 77.0 & +2.3 & 16/11 & 0.442 \\
+\bottomrule
+\end{tabular}%
+}%
+\caption{Each component against the version below it, with the multi-page questions split by whether that component did its job. The blocks are the parts named in Tables~\ref{tab:idea2_pipeline_versions} and~\ref{tab:idea2_ladder}, with the tick-grid abbreviation in italics. \emph{Before} and \emph{After} are the two versions in each block header; both numbers are complete-evidence recall at $k=5$ on that split alone, and W/L counts questions \emph{After} completes and \emph{Before} does not, and the reverse. A component that matters shows a large $\Delta$ where it succeeded and none where it failed. Every split here is decided before any version runs, so the groups are not an artefact of what a version chose to do. Three notes on reading it. \emph{Cov} is the component, while the split is by what the decomposer handed it: with a single need the coverage objective reduces to top-$k$ by construction. \emph{Form} is the gate as a whole, since the expected form and the detected form are only ever compared with each other and disabling either one disables the gate identically; the first split grades the prediction side, the only side with a reference to score against, and the second asks whether the gate pays off where Idea~3 predicts it should. The VLM's own facts are not a block here: splitting by where they landed would condition on what v2 itself produced, and since v2 takes the pages its facts point at first, the positive row would be true by construction; its unconditioned contribution is the $-2.0$ in Table~\ref{tab:idea2_ladder}. The splits were chosen after seeing the aggregate results, so the $p$-values are descriptive.}
+\label{tab:idea2_ablation}
+\end{table}

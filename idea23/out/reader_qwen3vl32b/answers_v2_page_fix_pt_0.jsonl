@@ -1,0 +1,284 @@
+{"qid": 11, "pages": [10, 11, 19, 20, 22], "pred": "0", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 14, "pages": [1, 2, 8, 12, 14], "pred": "21%", "input_tokens": 3984, "image_tokens": 3885}
+{"qid": 15, "pages": [2, 3, 5, 9, 10], "pred": "0 - 375", "input_tokens": 3985, "image_tokens": 3885}
+{"qid": 17, "pages": [2, 7, 12, 14, 15], "pred": "Watching films", "input_tokens": 3986, "image_tokens": 3885}
+{"qid": 21, "pages": [6, 7, 8, 9, 19], "pred": "2015-2016", "input_tokens": 3876, "image_tokens": 3795}
+{"qid": 28, "pages": [19, 25, 26, 27, 33], "pred": "https://w.wiki/6ew", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 30, "pages": [8, 63, 81, 82, 84], "pred": "#6A5ACD", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 31, "pages": [3, 8, 102, 107, 108], "pred": "Building a stand-alone off-Wiki layered map using Wikidata & SPARQL", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 32, "pages": [1, 10, 11, 48, 89], "pred": "3", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 41, "pages": [6, 18, 26, 27, 28], "pred": "300", "input_tokens": 3957, "image_tokens": 3840}
+{"qid": 42, "pages": [11, 12, 14, 36, 46], "pred": "['STATISTICAL ANALYSIS', 'FORECASTING', 'PREDICTIVE MODELLING', 'OPTIMISATION']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 54, "pages": [10, 11, 31, 32, 33], "pred": "['Google Play Store', '1.3']", "input_tokens": 4006, "image_tokens": 3885}
+{"qid": 55, "pages": [29, 30, 31, 32, 33], "pred": "UC Browser Tiếng Việt", "input_tokens": 3988, "image_tokens": 3885}
+{"qid": 63, "pages": [6, 8, 22, 23, 24], "pred": "blue", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 69, "pages": [6, 7, 8, 18, 22], "pred": "['19', '20']", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 72, "pages": [2, 3, 4, 5, 16], "pred": "['red', 'blue']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 75, "pages": [3, 4, 5, 6, 18], "pred": "return S₀ ∪ S₁ ∪ S₂ ∪ ... ∪ Sₖ", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 76, "pages": [1, 2, 5, 8, 17], "pred": "Pre-training", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 81, "pages": [2, 3, 5, 6, 10], "pred": "['Iterative Retrieval']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 82, "pages": [5, 7, 9, 10, 16], "pred": "PKG", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 84, "pages": [18, 19, 23, 25, 27], "pred": "Yellow", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 90, "pages": [9, 26, 28, 29, 30], "pred": "Set white balance", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 95, "pages": [6, 7, 14, 17, 18], "pred": "2.5-3 cm", "input_tokens": 3926, "image_tokens": 3795}
+{"qid": 97, "pages": [2, 3, 9, 10, 11], "pred": "Wake up the voice assistant.", "input_tokens": 3882, "image_tokens": 3795}
+{"qid": 100, "pages": [2, 3, 5, 21, 22], "pred": "Most Beautiful Campus", "input_tokens": 3901, "image_tokens": 3795}
+{"qid": 101, "pages": [3, 9, 12, 18, 22], "pred": "Medicine", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 103, "pages": [6, 10, 14, 17, 24], "pred": "['College of Engineering', 'Nanyang Business School']", "input_tokens": 3905, "image_tokens": 3795}
+{"qid": 106, "pages": [9, 10, 23, 25, 29], "pred": "6", "input_tokens": 3772, "image_tokens": 3680}
+{"qid": 111, "pages": [5, 9, 16, 25, 27], "pred": "200", "input_tokens": 3973, "image_tokens": 3840}
+{"qid": 119, "pages": [3, 11, 13, 16, 17], "pred": "['UK', 'France', 'China', 'Canada', 'Israel', 'Mexico', 'Russia', 'Japan', 'Austria', 'EU']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 120, "pages": [4, 5, 10, 15, 17], "pred": "49", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 121, "pages": [4, 6, 7, 9, 17], "pred": "['Sharp divides in German and American views of security issues, from use of force to defense budgeting', 'Americans and Germans differ in their views of international organizations and leaders']", "input_tokens": 3975, "image_tokens": 3840}
+{"qid": 130, "pages": [7, 8, 10, 11, 15], "pred": "1884 April 7, 7 19 p.m.", "input_tokens": 3975, "image_tokens": 3850}
+{"qid": 134, "pages": [1, 3, 6, 8, 13], "pred": "['Is the service safe?', 'Is the service effective?', 'Is the service caring?', 'Is the service responsive?', 'Is the service well-led?']", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 141, "pages": [5, 8, 11, 14, 17], "pred": "2", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 146, "pages": [1, 2, 6, 9, 15], "pred": "2014-10-06", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 147, "pages": [1, 5, 6, 10, 14], "pred": "0", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 148, "pages": [1, 5, 6, 11, 13], "pred": "89104", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 157, "pages": [3, 8, 11, 16, 25], "pred": "2", "input_tokens": 3975, "image_tokens": 3885}
+{"qid": 161, "pages": [3, 9, 10, 11, 12], "pred": "44", "input_tokens": 3879, "image_tokens": 3795}
+{"qid": 163, "pages": [4, 9, 10, 11, 12], "pred": "102", "input_tokens": 3884, "image_tokens": 3795}
+{"qid": 177, "pages": [5, 6, 8, 43, 44], "pred": "0", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 181, "pages": [37, 38, 42, 44, 62], "pred": "2", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 183, "pages": [1, 2, 5, 14, 16], "pred": "1.4", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 192, "pages": [7, 8, 9, 18, 19], "pred": "1.7", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 194, "pages": [18, 19, 23, 24, 36], "pred": "0", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 196, "pages": [16, 17, 19, 34, 35], "pred": "E", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 201, "pages": [5, 10, 26, 30, 31], "pred": "['Headphone jack', 'USB 2.0 port', 'Micro-DVI port']", "input_tokens": 2528, "image_tokens": 2420}
+{"qid": 203, "pages": [36, 41, 43, 54, 55], "pred": "www.apple.com/contact/phone_contacts.html", "input_tokens": 2528, "image_tokens": 2420}
+{"qid": 204, "pages": [2, 10, 12, 26, 27], "pred": "Ambient light sensor", "input_tokens": 2515, "image_tokens": 2420}
+{"qid": 212, "pages": [4, 8, 11, 12, 14], "pred": "48", "input_tokens": 3977, "image_tokens": 3840}
+{"qid": 227, "pages": [5, 8, 10, 18, 20], "pred": "47", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 238, "pages": [1, 2, 3, 6, 7], "pred": "combs hj@unk.edu", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 239, "pages": [1, 9, 10, 11, 12], "pred": "538", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 242, "pages": [3, 5, 8, 12, 13], "pred": "18.4%", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 243, "pages": [5, 8, 9, 13, 14], "pred": "435000000", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 260, "pages": [18, 31, 32, 34, 37], "pred": "6", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 265, "pages": [7, 11, 15, 16, 25], "pred": "5", "input_tokens": 3980, "image_tokens": 3885}
+{"qid": 272, "pages": [12, 47, 56, 59, 60], "pred": "Increased or sustained value", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 274, "pages": [16, 17, 18, 74, 94], "pred": "Customer Focused", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 277, "pages": [11, 36, 83, 126, 195], "pred": "3", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 278, "pages": [108, 131, 132, 160, 167], "pred": "1.5 + 1.5 + 1 = 4.0 (from Page 108: Paid Search Conversions for 2007 and 2008 are both 1.5, and for 2010 it's 1.5, but the question asks for 2007 and 2008 only, so 1.5 + 1.5 = 3.0)\n2", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 293, "pages": [2, 4, 5, 6, 7], "pred": "Blue", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 311, "pages": [3, 29, 33, 35, 36], "pred": "3840 x 2160 at 30 Hz", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 311, "pages": [29, 33, 34, 35, 36], "pred": "3840 x 2160 at 30 Hz", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 315, "pages": [11, 30, 33, 34, 48], "pred": "0.00", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 317, "pages": [12, 14, 15, 38, 40], "pred": "2.0", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 318, "pages": [22, 23, 24, 25, 52], "pred": "55", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 324, "pages": [12, 13, 32, 36, 37], "pred": "The benefit of Level 2 (servers) in the system is that it uses FRUs (Field Replaceable Units) and is protected by Erasure Code, contributing to the overall reliability and data durability of the OBS system. However, the TRUCS certification mentioned on page 8 is a general security certification for the entire OBS service, not a specific benefit of Level 2 alone.", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 328, "pages": [1, 4, 9, 13, 17], "pred": "1", "input_tokens": 3813, "image_tokens": 3726}
+{"qid": 331, "pages": [2, 7, 10, 13, 14], "pred": "[]", "input_tokens": 3796, "image_tokens": 3680}
+{"qid": 341, "pages": [4, 16, 17, 20, 23], "pred": "['7', '2', '2']", "input_tokens": 3848, "image_tokens": 3720}
+{"qid": 342, "pages": [4, 7, 12, 19, 20], "pred": "['Central Library', 'Medical Library', 'CJ Koh Law Library', 'Hon Sui Sen Memorial Library', 'Science Library']", "input_tokens": 3830, "image_tokens": 3720}
+{"qid": 343, "pages": [6, 7, 8, 9, 16], "pred": "26", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 355, "pages": [7, 8, 19, 20, 21], "pred": "Liberal Democrats", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 359, "pages": [7, 8, 11, 14, 15], "pred": "11", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 362, "pages": [5, 7, 8, 14, 16], "pred": "11", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 363, "pages": [8, 16, 17, 18, 20], "pred": "11", "input_tokens": 3956, "image_tokens": 3840}
+{"qid": 364, "pages": [8, 9, 10, 12, 18], "pred": "['State Bank of India', 'Bank of Baroda', 'Bank of India', 'Citibank N.A.', 'State Bank of Hyderabad', 'State Bank of Travancore', 'The Hongkong and Shanghai Banking Corporation', 'Union Bank of India']", "input_tokens": 3901, "image_tokens": 3795}
+{"qid": 372, "pages": [9, 10, 11, 12, 18], "pred": "['Mr. R.A. Shah', 'Mr. Lalit Bhasin', 'Mr. Anup N. Kothari', 'Mr. C.M. Maniar', 'Mr. O.P. Vaish']", "input_tokens": 3913, "image_tokens": 3795}
+{"qid": 377, "pages": [4, 6, 13, 19, 20], "pred": "[]", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 378, "pages": [5, 14, 16, 18, 20], "pred": "0", "input_tokens": 3882, "image_tokens": 3795}
+{"qid": 391, "pages": [1, 3, 10, 11, 17], "pred": "Strategy Map", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 401, "pages": [4, 5, 71, 72, 73], "pred": "3", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 412, "pages": [4, 6, 11, 18, 21], "pred": "milk giving black young buffalo 20 liter per day", "input_tokens": 3973, "image_tokens": 3885}
+{"qid": 418, "pages": [1, 8, 12, 15, 22], "pred": "399 million", "input_tokens": 3982, "image_tokens": 3885}
+{"qid": 420, "pages": [8, 11, 14, 17, 21], "pred": "14.7", "input_tokens": 3981, "image_tokens": 3885}
+{"qid": 442, "pages": [1, 13, 17, 19, 20], "pred": "2", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 454, "pages": [1, 2, 3, 5, 6], "pred": "73.2%", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 460, "pages": [3, 6, 7, 12, 19], "pred": "40.4", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 469, "pages": [4, 22, 28, 47, 150], "pred": "4", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 474, "pages": [29, 31, 50, 68, 74], "pred": "06:00", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 493, "pages": [3, 9, 13, 16, 27], "pred": "['cat', 'dog']", "input_tokens": 3801, "image_tokens": 3700}
+{"qid": 494, "pages": [4, 10, 11, 13, 19], "pred": "5%", "input_tokens": 3812, "image_tokens": 3700}
+{"qid": 496, "pages": [5, 6, 12, 16, 19], "pred": "3", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 497, "pages": [5, 9, 12, 19, 22], "pred": "15", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 501, "pages": [10, 15, 17, 21, 22], "pred": "53", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 503, "pages": [14, 15, 56, 57, 66], "pred": "Cuban", "input_tokens": 3960, "image_tokens": 3840}
+{"qid": 504, "pages": [22, 36, 96, 97, 98], "pred": "46", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 513, "pages": [4, 5, 6, 9, 10], "pred": "13", "input_tokens": 3925, "image_tokens": 3840}
+{"qid": 516, "pages": [5, 6, 8, 9, 10], "pred": "no", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 519, "pages": [11, 13, 15, 18, 23], "pred": "Pew Research Center's Internet Project Combined Omnibus Survey", "input_tokens": 3977, "image_tokens": 3840}
+{"qid": 531, "pages": [12, 14, 18, 19, 20], "pred": "00:04:14", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 533, "pages": [12, 14, 16, 18, 20], "pred": "Direct", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 534, "pages": [2, 8, 21, 25, 30], "pred": "AWS", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 535, "pages": [19, 21, 23, 29, 31], "pred": "504", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 536, "pages": [18, 19, 25, 28, 31], "pred": "Recreation / Travel", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 537, "pages": [21, 23, 24, 25, 31], "pred": "137", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 538, "pages": [12, 18, 19, 20, 31], "pred": "/category1/subcat2/product3", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 539, "pages": [17, 65, 70, 84, 153], "pred": "Red", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 541, "pages": [135, 138, 139, 140, 141], "pred": "149.99", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 560, "pages": [75, 76, 78, 247, 251], "pred": "7", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 570, "pages": [8, 14, 15, 78, 82], "pred": "14", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 571, "pages": [6, 9, 13, 59, 68], "pred": "Earning less than a man doing the same job, being treated as if not competent, experiencing repeated small slights, and receiving less support from senior leaders.", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 575, "pages": [10, 29, 31, 32, 84], "pred": "77.0", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 578, "pages": [3, 5, 7, 12, 15], "pred": "2003-10-07", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 579, "pages": [3, 4, 10, 15, 17], "pred": "no", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 581, "pages": [1, 8, 10, 12, 17], "pred": "1", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 583, "pages": [3, 11, 12, 13, 14], "pred": "2021-02-08", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 585, "pages": [2, 3, 13, 14, 15], "pred": "514-312-0292", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 588, "pages": [1, 5, 13, 14, 15], "pred": "lnahmiash@infavocats.com", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 605, "pages": [3, 33, 41, 42, 43], "pred": "\"+1-615-591-2955\"", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 607, "pages": [14, 37, 38, 39, 40], "pred": "122", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 611, "pages": [9, 14, 37, 38, 39], "pred": "85", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 613, "pages": [19, 55, 65, 72, 73], "pred": "Lower thoracic esophagus", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 616, "pages": [65, 67, 75, 76, 77], "pred": "bottom", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 618, "pages": [14, 32, 36, 75, 76], "pred": "0", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 620, "pages": [36, 41, 48, 53, 56], "pred": "2", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 628, "pages": [7, 9, 15, 17, 19], "pred": "5", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 634, "pages": [1, 2, 4, 5, 8], "pred": "['Predict', 'Question', 'Verify']", "input_tokens": 3924, "image_tokens": 3795}
+{"qid": 636, "pages": [5, 6, 14, 15, 20], "pred": "4", "input_tokens": 3883, "image_tokens": 3795}
+{"qid": 642, "pages": [2, 5, 6, 7, 8], "pred": "['75.6', '70.1', '66.1', '65.7', '65.7']", "input_tokens": 3926, "image_tokens": 3795}
+{"qid": 643, "pages": [2, 4, 5, 6, 7], "pred": "Post-hoc Correction", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 655, "pages": [2, 4, 9, 25, 28], "pred": "Department of Sociology", "input_tokens": 3776, "image_tokens": 3680}
+{"qid": 662, "pages": [12, 13, 16, 18, 21], "pred": "['12', '13', '16', '18']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 668, "pages": [10, 12, 13, 15, 17], "pred": "3.0", "input_tokens": 3864, "image_tokens": 3770}
+{"qid": 669, "pages": [2, 8, 14, 20, 24], "pred": "Elastic Compute Service", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 677, "pages": [2, 3, 9, 21, 22], "pred": "['GS5002 (Academic Professional Skills and Techniques)', 'GS6001 (Research Ethics and Scientific Integrity)', 'GS6883A (Interface Sciences and Engineering)']", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 680, "pages": [2, 3, 4, 5, 14], "pred": "3", "input_tokens": 3878, "image_tokens": 3795}
+{"qid": 682, "pages": [3, 4, 12, 13, 18], "pred": "['Jun', 'Aug']", "input_tokens": 3919, "image_tokens": 3795}
+{"qid": 684, "pages": [4, 10, 14, 16, 22], "pred": "Men", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 702, "pages": [5, 6, 10, 13, 14], "pred": "FN54", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 708, "pages": [6, 7, 8, 14, 16], "pred": "Phenylalanine", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 721, "pages": [6, 14, 17, 18, 49], "pred": "6", "input_tokens": 3984, "image_tokens": 3885}
+{"qid": 725, "pages": [6, 16, 34, 54, 55], "pred": "2", "input_tokens": 3981, "image_tokens": 3885}
+{"qid": 729, "pages": [7, 9, 10, 11, 16], "pred": "41", "input_tokens": 3980, "image_tokens": 3885}
+{"qid": 731, "pages": [7, 8, 11, 13, 16], "pred": "['colorful', 'black and white']", "input_tokens": 3997, "image_tokens": 3885}
+{"qid": 737, "pages": [6, 9, 16, 18, 19], "pred": "18", "input_tokens": 3968, "image_tokens": 3885}
+{"qid": 756, "pages": [4, 5, 6, 7, 11], "pred": "System Message + visual annotation", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 757, "pages": [1, 2, 4, 8, 9], "pred": "Soccer", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 772, "pages": [1, 2, 3, 6, 10], "pred": "Text tokens", "input_tokens": 3925, "image_tokens": 3840}
+{"qid": 795, "pages": [6, 7, 8, 9, 15], "pred": "ILF00000006", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 801, "pages": [6, 7, 11, 12, 17], "pred": "['Traceability', 'Data Lake', 'Integration', 'Security', 'Orchestration']", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 805, "pages": [1, 6, 10, 15, 20], "pred": "Advantage Online", "input_tokens": 3883, "image_tokens": 3795}
+{"qid": 811, "pages": [10, 12, 13, 14, 15], "pred": "60", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 819, "pages": [6, 9, 11, 17, 27], "pred": "50", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 821, "pages": [7, 21, 23, 24, 27], "pred": "4594", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 825, "pages": [12, 14, 15, 16, 17], "pred": "389", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 835, "pages": [4, 5, 6, 7, 10], "pred": "7", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 837, "pages": [4, 14, 15, 16, 22], "pred": "6", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 857, "pages": [8, 17, 28, 45, 51], "pred": "['Oracle', 'IBM']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 859, "pages": [10, 11, 12, 17, 28], "pred": "4", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 862, "pages": [9, 13, 26, 28, 50], "pred": "1", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 865, "pages": [2, 4, 7, 110, 112], "pred": "0", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 871, "pages": [8, 42, 75, 92, 93], "pred": "['Perceptual Error', 'Lack of Knowledge', 'Reasoning Error']", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 874, "pages": [2, 49, 50, 52, 69], "pred": "0", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 876, "pages": [4, 6, 8, 13, 58], "pred": "['Vicuna 33b-v1.3', 'PaLM Bison', 'ChatGPT 0301']", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 884, "pages": [19, 30, 31, 34, 43], "pred": "0", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 889, "pages": [3, 14, 16, 34, 43], "pred": "finetune with confidence loss", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 902, "pages": [19, 20, 130, 131, 133], "pred": "The charging time will increase, and the music playback time after 10 minutes of charging will decrease.", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 907, "pages": [4, 5, 8, 9, 27], "pred": "3", "input_tokens": 3882, "image_tokens": 3795}
+{"qid": 908, "pages": [20, 22, 23, 24, 30], "pred": "726 Broadway, 7th Floor, New York, NY 10003", "input_tokens": 3883, "image_tokens": 3795}
+{"qid": 910, "pages": [1, 22, 25, 28, 29], "pred": "8", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 912, "pages": [16, 22, 23, 24, 26], "pred": "['Residence Hall Director (RHD)', 'Residence Hall Assistant Director (RHAD)', 'Residence Hall Resource Manager (RHRM)', 'Resident Assistant (RA)']", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 916, "pages": [7, 8, 9, 10, 11], "pred": "1914", "input_tokens": 3878, "image_tokens": 3795}
+{"qid": 918, "pages": [6, 7, 12, 13, 17], "pred": "3614", "input_tokens": 3889, "image_tokens": 3795}
+{"qid": 919, "pages": [2, 8, 16, 17, 18], "pred": "Ibrahim is in Core Assurance.", "input_tokens": 3875, "image_tokens": 3795}
+{"qid": 921, "pages": [1, 3, 15, 16, 17], "pred": "4", "input_tokens": 3880, "image_tokens": 3795}
+{"qid": 922, "pages": [4, 5, 6, 10, 11], "pred": "4", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 925, "pages": [4, 9, 10, 11, 13], "pred": "Ages 18-34", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 926, "pages": [5, 7, 11, 12, 13], "pred": "15", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 927, "pages": [4], "pred": "21", "input_tokens": 847, "image_tokens": 768}
+{"qid": 929, "pages": [5], "pred": "54", "input_tokens": 885, "image_tokens": 768}
+{"qid": 930, "pages": [7, 10, 14, 15, 17], "pred": "58", "input_tokens": 3976, "image_tokens": 3840}
+{"qid": 932, "pages": [1], "pred": "Medical Informatics and HIT Systems", "input_tokens": 825, "image_tokens": 768}
+{"qid": 933, "pages": [1], "pred": "David Lubliner", "input_tokens": 825, "image_tokens": 768}
+{"qid": 935, "pages": [1, 7, 11, 12, 20], "pred": "['2005', '2006']", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 937, "pages": [4], "pred": "['Patient registration/demographics', 'Insurance validation', 'Billing systems', 'Appointment systems', 'Computerized Physician Order Entry (CPOE)', 'EMR/EHR/CPR', 'Pharmacy systems', 'Lab systems', 'Imaging systems', 'Telemedicine', 'Patient education', 'Decision Support', 'Library resources', 'Sensors']", "input_tokens": 834, "image_tokens": 768}
+{"qid": 948, "pages": [1, 2, 3, 6, 7], "pred": "LIBERTARIAN PARTY OF GEORGIA, INC.", "input_tokens": 3919, "image_tokens": 3840}
+{"qid": 949, "pages": [2, 3, 6, 7, 8], "pred": "21-13199", "input_tokens": 3920, "image_tokens": 3840}
+{"qid": 950, "pages": [2, 6, 8, 11, 13], "pred": "2022-01-05", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 958, "pages": [8, 9, 12, 13, 16], "pred": "['shiny object', 'mirror']", "input_tokens": 3980, "image_tokens": 3885}
+{"qid": 960, "pages": [13, 14, 16, 20, 21], "pred": "yes", "input_tokens": 3981, "image_tokens": 3885}
+{"qid": 961, "pages": [3, 5, 16, 20, 21], "pred": "Ozone thinning reaction involving CFCs", "input_tokens": 3969, "image_tokens": 3885}
+{"qid": 962, "pages": [1, 8, 9, 10, 21], "pred": "2", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 964, "pages": [2, 3, 8, 28, 38], "pred": "2", "input_tokens": 3924, "image_tokens": 3840}
+{"qid": 974, "pages": [2, 3, 7, 9, 23], "pred": "6", "input_tokens": 3925, "image_tokens": 3840}
+{"qid": 976, "pages": [2, 5, 6, 7, 22], "pred": "Semantic Parsing", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 980, "pages": [1, 3, 8, 24, 25], "pred": "70.40", "input_tokens": 3923, "image_tokens": 3840}
+{"qid": 984, "pages": [2, 5, 6, 7, 8], "pred": "16.76", "input_tokens": 3886, "image_tokens": 3795}
+{"qid": 986, "pages": [3, 8, 11, 15, 16], "pred": "Entity", "input_tokens": 3882, "image_tokens": 3795}
+{"qid": 991, "pages": [3, 5, 14, 32, 33], "pred": "4", "input_tokens": 3811, "image_tokens": 3720}
+{"qid": 995, "pages": [3, 7, 9, 41, 60], "pred": "88", "input_tokens": 3132, "image_tokens": 3045}
+{"qid": 996, "pages": [3, 15, 32, 33, 40], "pred": "NTIC", "input_tokens": 3137, "image_tokens": 3045}
+{"qid": 1000, "pages": [6, 7, 8, 9, 20], "pred": "['Land Law', 'Urban Economics', 'Real Estate Investment Analysis', 'Urban Planning', 'Principles of Real Estate Valuation', 'REIT and Business Trust Management']", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1001, "pages": [1, 13, 16, 23, 24], "pred": "3", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 1002, "pages": [10, 16, 19, 21, 22], "pred": "2", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1003, "pages": [11, 16], "pred": "16", "input_tokens": 1609, "image_tokens": 1536}
+{"qid": 1004, "pages": [6, 15, 17, 19, 48], "pred": "3", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 1006, "pages": [19, 21, 22, 24, 49], "pred": "4", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1008, "pages": [66, 69, 70, 71, 174], "pred": "2.64", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 1008, "pages": [69, 75, 90, 96, 114], "pred": "2.88", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 1010, "pages": [69, 77, 91, 95, 96], "pred": "0.03", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 1011, "pages": [31, 74, 75, 124, 174], "pred": "Not available in the provided pages.", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 1012, "pages": [28, 29, 69, 75, 120], "pred": "0", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 1012, "pages": [29, 69, 72, 120, 124], "pred": "0", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 1013, "pages": [37, 38, 39, 41, 60], "pred": "17,564", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 1014, "pages": [38], "pred": "2,415", "input_tokens": 841, "image_tokens": 768}
+{"qid": 1017, "pages": [36, 37, 38, 39, 60], "pred": "7,311", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1020, "pages": [36, 38, 39, 52, 60], "pred": "0.23", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1021, "pages": [36, 37, 38, 39, 60], "pred": "0.657", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 1023, "pages": [36, 37, 38, 39, 60], "pred": "0.49", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1024, "pages": [23, 36, 38, 40, 41], "pred": "0.294", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1025, "pages": [29], "pred": "1,358,000", "input_tokens": 832, "image_tokens": 768}
+{"qid": 1027, "pages": [9], "pred": "U.S. and Canadian operations", "input_tokens": 834, "image_tokens": 768}
+{"qid": 1027, "pages": [23, 36, 37, 41, 60], "pred": "Controlling costs", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1028, "pages": [3, 6, 19, 41, 71], "pred": "815", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 1030, "pages": [17, 39, 40, 41, 43], "pred": "1,902,216", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1031, "pages": [39, 40, 41, 43, 45], "pred": "2.87", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1032, "pages": [24, 25, 40, 41, 42], "pred": "133.2", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1034, "pages": [40, 41, 42, 43, 47], "pred": "0.123", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 1037, "pages": [15, 16, 39, 44, 45], "pred": "Netflix did not pay any cash dividends in FY2015.", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1038, "pages": [40, 41, 42, 43, 54], "pred": "34.7", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1039, "pages": [19], "pred": "30.0", "input_tokens": 848, "image_tokens": 768}
+{"qid": 1041, "pages": [36, 38, 61, 88, 92], "pred": "2.87", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1042, "pages": [31, 35, 36, 38, 88], "pred": "1.87", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1043, "pages": [59, 61], "pred": "16.45", "input_tokens": 1615, "image_tokens": 1536}
+{"qid": 1044, "pages": [61], "pred": "0.34", "input_tokens": 839, "image_tokens": 768}
+{"qid": 1045, "pages": [37, 38, 60, 61, 62], "pred": "10.57", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1046, "pages": [30, 31, 38, 60, 61], "pred": "1.00", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1047, "pages": [30, 31, 36, 38, 62], "pred": "1.03", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1047, "pages": [36, 38, 62, 88, 92], "pred": "1.47", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1048, "pages": [19, 31, 36, 38, 62], "pred": "1.23", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1049, "pages": [61, 62, 72, 89, 94], "pred": "6,063", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1050, "pages": [2, 3, 4, 5, 17], "pred": "['Running', 'NIKE Basketball', 'the Jordan Brand', 'Football (Soccer)', 'Training', 'Sportswear']", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1050, "pages": [3, 4, 5, 35, 65], "pred": "['Running', 'NIKE Basketball', 'the Jordan Brand', 'Football (Soccer)', 'Training', 'Sportswear']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 1051, "pages": [38, 40], "pred": "36.52", "input_tokens": 1616, "image_tokens": 1536}
+{"qid": 1052, "pages": [32, 38, 42, 54, 68], "pred": "0.023", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 1053, "pages": [2, 25, 49, 69, 77], "pred": "0.023", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1053, "pages": [36, 40, 43, 49, 68], "pred": "0.102", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1054, "pages": [36, 38, 40, 43, 49], "pred": "0.113", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1055, "pages": [12, 29, 32, 38, 67], "pred": "0.188", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1056, "pages": [29, 37, 38, 40, 57], "pred": "0.034", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1057, "pages": [40, 42, 50, 57, 74], "pred": "0.364", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1058, "pages": [34, 36, 40, 57, 74], "pred": "0.345", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1059, "pages": [39, 43, 46, 67, 70], "pred": "11.4", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 1060, "pages": [27, 38, 44, 49, 63], "pred": "['purchase price of consumer products', 'digital media content costs', 'packaging supplies', 'sortation and delivery center and related equipment costs', 'inbound and outbound shipping costs']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1062, "pages": [14, 37, 40, 48, 49], "pred": "3.0", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1063, "pages": [37, 40, 46, 52, 71], "pred": "8.8", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1064, "pages": [37, 52, 53, 54, 55], "pred": "3,362", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 1065, "pages": [23, 47, 52, 58, 59], "pred": "8438", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1066, "pages": [4, 13, 64, 96, 97], "pred": "[]", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 1066, "pages": [59, 63], "pred": "['1.469502']", "input_tokens": 1619, "image_tokens": 1536}
+{"qid": 1067, "pages": [33, 40, 95, 98, 116], "pred": "0.13", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1068, "pages": [33, 77, 78, 99, 104], "pred": "0.12", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1069, "pages": [4, 13, 33, 64, 102], "pred": "Software subscription model", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1069, "pages": [13, 33, 40, 42, 64], "pred": "software subscription model", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1070, "pages": [22, 25, 26, 27, 51], "pred": "-0.27", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 1071, "pages": [4, 22, 29, 42, 44], "pred": "Operating activities", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1072, "pages": [29, 40, 44, 52, 75], "pred": "0.375", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 1073, "pages": [22, 40, 41, 59, 61], "pred": "0.059", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 1075, "pages": [22, 31, 32, 36, 75], "pred": "0.8", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 1075, "pages": [39], "pred": "47.5", "input_tokens": 852, "image_tokens": 768}
+{"qid": 1078, "pages": [22, 32, 37, 44, 46], "pred": "1383", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1079, "pages": [22, 32, 36, 39, 44], "pred": "0.078", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 1080, "pages": [7], "pred": "25%", "input_tokens": 849, "image_tokens": 768}
+{"qid": 1081, "pages": [5, 19, 26, 27, 44], "pred": "978", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 1082, "pages": [3, 22, 27, 39, 44], "pred": "8802", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1085, "pages": [22, 32, 44, 64, 69], "pred": "23.5", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 1086, "pages": [22, 32, 36, 44, 69], "pred": "10000", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1087, "pages": [60], "pred": "1,577", "input_tokens": 843, "image_tokens": 768}
+{"qid": 1088, "pages": [4, 5, 15, 32, 125], "pred": "['Industrial', 'Safety and Graphics', 'Health Care', 'Electronics and Energy', 'Consumer']", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1089, "pages": [104], "pred": "93", "input_tokens": 842, "image_tokens": 768}
+{"qid": 1090, "pages": [5, 15, 52, 58, 64], "pred": "1.47", "input_tokens": 3950, "image_tokens": 3840}

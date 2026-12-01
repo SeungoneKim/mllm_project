@@ -1,0 +1,4 @@
+__pycache__/
+# Large per-question outputs (20 to 55 MB each). Regenerate with the commands in PLAN.md ("How to reproduce").
+out/*/*/selections.jsonl
+out/*/candidates/routes.jsonl

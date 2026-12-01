@@ -1,0 +1,339 @@
+{"qid": 1, "pages": [24, 31, 33, 88, 98], "pred": "['Afmetingen', 'Lichtstroom (Lm=Lumen)', 'Lichtkleur (K=Kelvin)', 'Electronische lichtkracht en wattage', 'CRI waarde', 'Dimensies', 'Flux lumineux (Lm=Lumen)', 'Couleur lumineuse (K=Kelvin)', 'Puissance lumineuse électronique et les watts', 'Valeur CRI']", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 10, "pages": [1, 5, 6, 26, 42], "pred": "Franklin Maggi", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 15, "pages": [2, 4, 43, 44, 45], "pred": "['Evening Thoughts', 'The Dream of the Earth']", "input_tokens": 3961, "image_tokens": 3840}
+{"qid": 19, "pages": [8, 10, 13, 36, 42], "pred": "E-SUGAM", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 23, "pages": [10, 16, 22, 33, 49], "pred": "fencing", "input_tokens": 3838, "image_tokens": 3740}
+{"qid": 32, "pages": [33, 35, 36, 37, 51], "pred": "13", "input_tokens": 3909, "image_tokens": 3795}
+{"qid": 40, "pages": [35, 53, 56, 57, 62], "pred": "223720", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 45, "pages": [10, 36, 38, 40, 65], "pred": "Table 25", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 60, "pages": [45, 51, 53, 54, 100], "pred": "['Power card', 'Control Card']", "input_tokens": 3897, "image_tokens": 3795}
+{"qid": 66, "pages": [89, 97, 104, 105, 113], "pred": "Matterbridge", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 69, "pages": [74, 86, 87, 88, 91], "pred": "No", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 71, "pages": [20, 56, 73, 76, 91], "pred": "4.4.2 Age", "input_tokens": 4048, "image_tokens": 3840}
+{"qid": 72, "pages": [18, 46, 50, 55, 56], "pred": "['THE BOOK OF RESTING PLACES', 'BEYOND THE HIGH BLUE AIR', 'SIN BRAVELY', 'GUESSWORK', 'A PELICAN IN THE WILDERNESS', 'PRACTICE RESURRECTION', 'THANATOLOGY']", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 76, "pages": [10, 37, 38, 44, 68], "pred": "['2020 NHS Staff Survey Results > Theme results > Trends > Morale', '2020 NHS Staff Survey Results > Theme results > Detailed information > Morale 2/3', '2020 NHS Staff Survey Results > Theme results > Detailed information > Morale 3/3', '2020 NHS Staff Survey Results > Theme results > Detailed information > Staff engagement – Motivation', 'Appendix B: Significance testing -", "input_tokens": 3927, "image_tokens": 3795}
+{"qid": 77, "pages": [12, 15, 17, 43, 45], "pred": "1928 Building", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 81, "pages": [21, 30, 50, 55, 56], "pred": "Yes", "input_tokens": 3911, "image_tokens": 3795}
+{"qid": 87, "pages": [4, 9, 53, 100, 101], "pred": "Yes", "input_tokens": 3901, "image_tokens": 3795}
+{"qid": 111, "pages": [8, 11, 12, 13, 15], "pred": "0.00032", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 155, "pages": [4, 6, 56, 62, 66], "pred": "['Channel', 'Sensor', 'Gage', 'Segment Vector']", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 182, "pages": [50, 60, 63, 64, 65], "pred": "1.8", "input_tokens": 3955, "image_tokens": 3840}
+{"qid": 190, "pages": [60, 61, 67, 68, 70], "pred": "['Local Supply Survey', 'Conservation Savings Model', 'Retail Demand Model MWD-EDM']", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 197, "pages": [34, 57, 58, 59, 60], "pred": "['Figure 92 Global Block/Sector Unlock Sequence Diagram (QPI)']", "input_tokens": 3916, "image_tokens": 3795}
+{"qid": 204, "pages": [11, 29, 57, 68, 76], "pred": "['Employment Summary', 'Budgetary resources', 'Change in obligated balance', 'Budget authority and outlays, net']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 207, "pages": [6, 32, 37, 47, 57], "pred": "['Table 7']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 214, "pages": [27, 61, 73, 74, 83], "pred": "no", "input_tokens": 3907, "image_tokens": 3795}
+{"qid": 221, "pages": [5, 6, 24, 26, 49], "pred": "['Stimuli', 'Motivations']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 224, "pages": [7, 33, 34, 36, 37], "pred": "Yes", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 228, "pages": [5, 8, 14, 24, 34], "pred": "['Matrix Multiply in OpenMP', 'OpenMP Pitfall #4: Parallel Overhead']", "input_tokens": 3964, "image_tokens": 3840}
+{"qid": 229, "pages": [2, 5, 32, 51, 57], "pred": "['Central London Community Healthcare NHS Trust', 'Community Trusts']", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 242, "pages": [5, 6, 116, 117, 126], "pred": "About the UTRC", "input_tokens": 4092, "image_tokens": 3840}
+{"qid": 245, "pages": [61, 64, 66, 68, 74], "pred": "['FIGURE_5.7: Geometric resolution test', 'TABLE_5.3: Image enhancement tests']", "input_tokens": 3914, "image_tokens": 3795}
+{"qid": 246, "pages": [3, 19, 51, 97, 121], "pred": "Maximize the amount of time that all people spend at the safer end.", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 261, "pages": [3, 8, 10, 37, 59], "pred": "['Puente Hills', 'West Coyote Hills']", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 263, "pages": [10, 56, 81, 85, 86], "pred": "4.7", "input_tokens": 2376, "image_tokens": 2280}
+{"qid": 267, "pages": [3, 9, 75, 77, 129], "pred": "3", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 275, "pages": [33, 37, 57, 59, 61], "pred": "B", "input_tokens": 3951, "image_tokens": 3795}
+{"qid": 288, "pages": [15, 65, 66, 67, 69], "pred": "No", "input_tokens": 4018, "image_tokens": 3910}
+{"qid": 290, "pages": [24, 40, 45, 47, 53], "pred": "1.20", "input_tokens": 2377, "image_tokens": 2280}
+{"qid": 303, "pages": [31, 65, 68, 73, 95], "pred": "['Chapter 3: Species Traits', '3.1.1 Functional Traits', '3.1.1.2 Trait-Based Habitat Quality Monitoring', '3.1.4 Species Traits Research Goals', '3.4.2.2 Traits Influenced by Disturbance: Trait-Based Habitat Quality monitoring']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 306, "pages": [15, 16, 20, 23, 24], "pred": "['Spill Response Drills & Exercises', 'Exercise Involvement: Spill Response/Mass Rescue']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 308, "pages": [8, 28, 29, 32, 33], "pred": "['Table 3.1: Key Objectives of Limerick 2030 Economic Strategy', 'Table 3.3: Key Objectives of Limerick 2030 Spatial Plan']", "input_tokens": 3930, "image_tokens": 3795}
+{"qid": 312, "pages": [9, 14, 23, 27, 35], "pred": "[]", "input_tokens": 3970, "image_tokens": 3840}
+{"qid": 318, "pages": [12, 34, 85, 87, 88], "pred": "Login", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 322, "pages": [3, 10, 13, 37, 54], "pred": "['Osterzeit in der Alten Post', 'Bastelzeit', 'Sommerzeit in der Alten Post']", "input_tokens": 3917, "image_tokens": 3795}
+{"qid": 327, "pages": [4, 21, 27, 28, 29], "pred": "No", "input_tokens": 3992, "image_tokens": 3885}
+{"qid": 335, "pages": [6, 24, 25, 26, 27], "pred": "8583", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 340, "pages": [13, 24, 29, 42, 57], "pred": "D", "input_tokens": 4016, "image_tokens": 3840}
+{"qid": 341, "pages": [55, 61, 88, 93, 94], "pred": "12", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 352, "pages": [72, 74, 87, 103, 137], "pred": "100% Polyester", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 354, "pages": [2, 31, 37, 43, 46], "pred": "['FIFTH', 'SIXTH', 'SEVENTH']", "input_tokens": 3961, "image_tokens": 3840}
+{"qid": 370, "pages": [19, 67, 79, 80, 91], "pred": "['-0.9', '-0.2', '-0.3']", "input_tokens": 3991, "image_tokens": 3840}
+{"qid": 373, "pages": [14, 27, 58, 59, 61], "pred": "seven-day", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 378, "pages": [20, 26, 28, 30, 36], "pred": "Fe₃O₄, 13.4 nm", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 382, "pages": [11, 21, 45, 54, 73], "pred": "['Fielding Partner Response Rates']", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 397, "pages": [6, 31, 34, 67, 68], "pred": "Table II-6: PJM RTO Fleet-based Unit Performance", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 401, "pages": [11, 12, 24, 30, 36], "pred": "80", "input_tokens": 1271, "image_tokens": 1170}
+{"qid": 407, "pages": [29, 48, 49, 59, 60], "pred": "['Figure 60 Chip Erase Sequence Diagram (SPI)', 'Figure 61 Chip Erase Sequence Diagram (QPI)', 'Figure 62 Enable QPI mode command Sequence Diagram']", "input_tokens": 3912, "image_tokens": 3795}
+{"qid": 419, "pages": [42, 88, 90, 91, 93], "pred": "Policy GE4", "input_tokens": 3937, "image_tokens": 3831}
+{"qid": 423, "pages": [82, 87, 88, 90, 91], "pred": "10", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 425, "pages": [8, 20, 21, 46, 50], "pred": "['Panel Van', 'Doublecab', 'Combi', 'Tourer', 'Platform Cab']", "input_tokens": 3897, "image_tokens": 3795}
+{"qid": 427, "pages": [4, 14, 42, 43, 45], "pred": "No Biometric Barriers to Housing Act (S 2689) introduced", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 433, "pages": [47, 48, 63, 79, 80], "pred": "Fig. 1", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 441, "pages": [2, 27, 49, 60, 72], "pred": "['7.5']", "input_tokens": 3899, "image_tokens": 3795}
+{"qid": 448, "pages": [4, 17, 28, 30, 50], "pred": "10572305", "input_tokens": 3932, "image_tokens": 3831}
+{"qid": 450, "pages": [34, 35, 73, 75, 89], "pred": "Yes", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 453, "pages": [1, 9, 14, 35, 48], "pred": "['Affidavit of Committee Treasurer', 'Affidavit of Candidate']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 458, "pages": [12, 39, 48, 59, 65], "pred": "27", "input_tokens": 3955, "image_tokens": 3840}
+{"qid": 460, "pages": [6, 7, 9, 28, 29], "pred": "17.9", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 467, "pages": [6, 7, 32, 33, 34], "pred": "24", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 469, "pages": [31, 40, 42, 43, 45], "pred": "35", "input_tokens": 3869, "image_tokens": 3780}
+{"qid": 475, "pages": [48, 60, 65, 114, 115], "pred": "375.5", "input_tokens": 3914, "image_tokens": 3795}
+{"qid": 481, "pages": [3, 48, 51, 52, 54], "pred": "['Table 1: Insurance Industry Overview']", "input_tokens": 3909, "image_tokens": 3795}
+{"qid": 500, "pages": [9, 40, 41, 42, 57], "pred": "C", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 504, "pages": [123, 136, 137, 138, 139], "pred": "If F(A) and F(B) are not isomorphic in D, then A and B are not isomorphic in C.", "input_tokens": 3958, "image_tokens": 3840}
+{"qid": 519, "pages": [72, 73, 76, 116, 118], "pred": "538,257", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 526, "pages": [11, 12, 23, 60, 61], "pred": "COVID-19 Pandemic", "input_tokens": 4042, "image_tokens": 3840}
+{"qid": 536, "pages": [42, 46, 47, 94, 95], "pred": "No", "input_tokens": 3965, "image_tokens": 3840}
+{"qid": 538, "pages": [12, 14, 15, 16, 38], "pred": "['culturalist', 'constructivist']", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 556, "pages": [28, 29, 30, 48, 52], "pred": "560", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 560, "pages": [26, 27, 35, 43, 46], "pred": "285", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 572, "pages": [26, 27, 41, 42, 43], "pred": "OREA and OREB", "input_tokens": 3927, "image_tokens": 3840}
+{"qid": 586, "pages": [12, 13, 85, 90, 96], "pred": "Linear regression analysis", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 592, "pages": [6, 7, 14, 20, 42], "pred": "RACING'S TAX CONTRIBUTION", "input_tokens": 4011, "image_tokens": 3795}
+{"qid": 608, "pages": [8, 13, 28, 30, 62], "pred": "4", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 609, "pages": [20, 21, 22, 23, 36], "pred": "To create a community platform and take collaborative action on the 'stray animal' issue.", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 623, "pages": [11, 92, 98, 99, 117], "pred": "the outbreak of the COVID-19 pandemic", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 633, "pages": [4, 18, 21, 22, 73], "pred": "88.6", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 635, "pages": [12, 50, 52, 53, 54], "pred": "Yes", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 639, "pages": [9, 35, 57, 59, 61], "pred": "0", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 642, "pages": [2, 12, 15, 16, 17], "pred": "07/01/2019", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 646, "pages": [9, 69, 70, 71, 119], "pred": "Figure 31", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 651, "pages": [7, 17, 20, 26, 29], "pred": "Roadways: centerline", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 656, "pages": [5, 46, 48, 49, 59], "pred": "Yes", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 664, "pages": [27, 47, 55, 56, 57], "pred": "['FAM-01C01', 'FAL-01D02', 'FAG-08C01', 'FAQ-11G04', 'FAA-01C09']", "input_tokens": 3904, "image_tokens": 3795}
+{"qid": 665, "pages": [70, 71, 72, 73, 146], "pred": "['Desk Project Ideas', 'Workstation Project Ideas and Details']", "input_tokens": 3963, "image_tokens": 3840}
+{"qid": 666, "pages": [1, 17, 21, 34, 38], "pred": "['Introduction', 'Qualification Pack - Housekeeper cum Cook']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 678, "pages": [30, 31, 37, 47, 50], "pred": "67.86", "input_tokens": 3881, "image_tokens": 3795}
+{"qid": 688, "pages": [39, 42, 52, 56, 62], "pred": "Gian Biserni, Friday the thirteenth", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 707, "pages": [4, 7, 17, 18, 28], "pred": "10804854", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 708, "pages": [4, 6, 8, 106, 107], "pred": "Part 2 – Image credits", "input_tokens": 3974, "image_tokens": 3795}
+{"qid": 709, "pages": [14, 15, 22, 23, 24], "pred": "['Figure 4. TRACE_CLKOUT specifications', 'Figure 5. Trace data specifications']", "input_tokens": 3955, "image_tokens": 3840}
+{"qid": 711, "pages": [30, 31, 32, 34, 35], "pred": "83", "input_tokens": 3908, "image_tokens": 3795}
+{"qid": 721, "pages": [2, 13, 23, 32, 34], "pred": "['Progress on Implementation of Limerick 2030 Economic and Spatial Plan']", "input_tokens": 3928, "image_tokens": 3795}
+{"qid": 722, "pages": [10, 31, 37, 50, 51], "pred": "['chef', 'service staff']", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 724, "pages": [100, 102, 103, 104, 106], "pred": "Resonance Raman Spectroscopy", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 731, "pages": [4, 24, 39, 69, 73], "pred": "['Page 4', 'Page 24', 'Page 39', 'Page 69', 'Page 73']", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 750, "pages": [9, 19, 36, 40, 57], "pred": "negative", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 763, "pages": [42, 43, 48, 49, 57], "pred": "July 27, 2018", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 766, "pages": [1, 2, 9, 29, 37], "pred": "64933961", "input_tokens": 3923, "image_tokens": 3840}
+{"qid": 770, "pages": [8, 10, 17, 19, 23], "pred": "100", "input_tokens": 3842, "image_tokens": 3740}
+{"qid": 775, "pages": [85, 88, 96, 97, 105], "pred": "Yes", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 776, "pages": [9, 35, 36, 37, 39], "pred": "Table 5", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 778, "pages": [7, 10, 21, 22, 41], "pred": "4", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 781, "pages": [72, 81, 83, 97, 99], "pred": "357", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 785, "pages": [20, 23, 24, 26, 27], "pred": "2", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 792, "pages": [14, 16, 19, 24, 53], "pred": "Z500.391", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 802, "pages": [11, 12, 33, 34, 43], "pred": "0.036", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 809, "pages": [3, 27, 77, 98, 99], "pred": "Behaviour code", "input_tokens": 3974, "image_tokens": 3795}
+{"qid": 810, "pages": [2, 22, 24, 35, 48], "pred": "['Table 11. Debug trace operating behaviors']", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 819, "pages": [10, 12, 13, 14, 15], "pred": "0.0475", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 822, "pages": [16, 131, 135, 139, 140], "pred": "['Set', 'Grp', 'Abl', 'Vec(F)', 'Lat', 'Set*']", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 824, "pages": [106, 107, 117, 118, 119], "pred": "2", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 826, "pages": [12, 13, 14, 21, 55], "pred": "['Build and maintain a strong agency leadership pipeline and talent pool for leadership continuity and viability', 'Develop future leaders who are ready to step into higher positions', 'Enhance and grow and strong pan-institutional leadership team']", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 831, "pages": [45, 48, 49, 51, 92], "pred": "5", "input_tokens": 3883, "image_tokens": 3795}
+{"qid": 833, "pages": [43, 48, 49, 50, 52], "pred": "['Modified', 'Owned', 'Exclusive', 'Shared', 'Invalid']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 843, "pages": [4, 12, 39, 40, 41], "pred": "$60 – $80 million", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 853, "pages": [11, 18, 19, 66, 71], "pred": "126", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 864, "pages": [107, 109, 110, 111, 114], "pred": "400", "input_tokens": 3961, "image_tokens": 3840}
+{"qid": 866, "pages": [10, 47, 74, 75, 76], "pred": "30517", "input_tokens": 2371, "image_tokens": 2280}
+{"qid": 869, "pages": [37, 38, 39, 45, 47], "pred": "CPI plus 5.5% per annum on average over 20 years.", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 873, "pages": [7, 12, 61, 90, 111], "pred": "['Secondary Dendrite Arm Spacing (SDAS) Measurement', 'Quantitative Image Analysis', 'Phase Microanalysis']", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 884, "pages": [1, 8, 9, 17, 23], "pred": "9.6055", "input_tokens": 3882, "image_tokens": 3795}
+{"qid": 890, "pages": [6, 8, 74, 78, 79], "pred": "Table 4 Ball Description for WLCSP (3-2-3 ball array) package", "input_tokens": 3909, "image_tokens": 3795}
+{"qid": 892, "pages": [35, 55, 61, 62, 63], "pred": "10", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 898, "pages": [91, 92, 97, 98, 117], "pred": "['Rename conversation', 'Copy link', 'Conversation settings']", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 902, "pages": [6, 7, 10, 45, 47], "pred": "$1.0 million", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 903, "pages": [10, 20, 42, 55, 64], "pred": "['Passover', 'Tabernacles', 'Tu Bishvat']", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 916, "pages": [39, 109, 124, 127, 128], "pred": "89", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 918, "pages": [2, 12, 40, 49, 59], "pred": "1.8 million", "input_tokens": 3899, "image_tokens": 3804}
+{"qid": 920, "pages": [7, 17, 40, 45, 48], "pred": "['Europe and Asia', 'USA, South America and Asia', 'USA']", "input_tokens": 3903, "image_tokens": 3795}
+{"qid": 923, "pages": [20, 21, 22, 29, 40], "pred": "['Figure 2']", "input_tokens": 3986, "image_tokens": 3795}
+{"qid": 925, "pages": [55, 56, 66, 79, 80], "pred": "2. Atari", "input_tokens": 4063, "image_tokens": 3795}
+{"qid": 930, "pages": [9, 31, 32, 62, 63], "pred": "['Additional Information']", "input_tokens": 3834, "image_tokens": 3700}
+{"qid": 932, "pages": [3, 9, 33, 37, 53], "pred": "['Table 3.10: Tourism Performance of Limerick County', 'Table 3.11: Levels of Footfall in Limerick City Centre (millions)']", "input_tokens": 3919, "image_tokens": 3795}
+{"qid": 951, "pages": [7, 12, 16, 17, 40], "pred": "['hard skills about cooking in general', 'skills that I can use both in my professional and personal life']", "input_tokens": 3900, "image_tokens": 3795}
+{"qid": 958, "pages": [1, 32, 35, 39, 59], "pred": "22/03/95", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 962, "pages": [46, 49, 50, 51, 52], "pred": "-10555", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 964, "pages": [11, 13, 31, 43, 44], "pred": "A", "input_tokens": 4005, "image_tokens": 3840}
+{"qid": 965, "pages": [12, 44, 47, 48, 76], "pred": "1958 Lobby Addition", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 974, "pages": [11, 13, 14, 21, 54], "pred": "2.1.3 Which information for conservation researchers?", "input_tokens": 4019, "image_tokens": 3795}
+{"qid": 978, "pages": [13, 43, 45, 52, 57], "pred": "$200 to $300 million", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 979, "pages": [8, 21, 25, 27, 59], "pred": "1,447,358", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 981, "pages": [9, 10, 32, 125, 126], "pred": "Bibliography", "input_tokens": 4032, "image_tokens": 3795}
+{"qid": 983, "pages": [25, 27, 34, 70, 71], "pred": "Pilbara Fractured Rock Aquifer", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 992, "pages": [53, 57, 59, 60, 68], "pred": "['INNOVATION PLAYS KEY ROLE IN CUMMINS’ PAST, PRESENT AND FUTURE', 'PARTNERING FOR PROGRESS', 'SUPPORTING CUSTOMERS THROUGH DIGITAL SOLUTIONS']", "input_tokens": 3903, "image_tokens": 3780}
+{"qid": 994, "pages": [25, 27, 55, 80, 91], "pred": "(B). players", "input_tokens": 3846, "image_tokens": 3740}
+{"qid": 1000, "pages": [48, 52, 53, 56, 65], "pred": "['Smoking', 'Alcohol']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1011, "pages": [80, 83, 84, 97, 98], "pred": "Standards for Calculating Environmental Data (CO2 Emissions)", "input_tokens": 4009, "image_tokens": 3795}
+{"qid": 1012, "pages": [37, 47, 51, 56, 59], "pred": "['15.1.1 Proportion of forest land that is degraded over total forest area', '15.1.2 Proportion of forest land with ongoing initiatives to halt deforestation', '15.1.3 Proportion of forest land with active efforts at fighting forest degradation through afforestation and reforestation', '15.2 Promote the implementation of sustainable management of all types of forests, halt deforestation, restore degraded forests and substantially increase aff", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 1020, "pages": [3, 10, 20, 40, 45], "pred": "['Residence Act of 2007, Section 60 (2), (3), (5), (7)', 'Persons otherwise in need of protection']", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 1031, "pages": [106, 113, 114, 117, 146], "pred": "['T-Mold', 'Edgeband', 'Black', 'Platinum', 'Glides', 'Casters', 'T-Leg Glide', 'Nesting Base/T-Leg Caster', 'Post Leg Glide', 'Post Leg Caster']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 1039, "pages": [2, 11, 18, 20, 31], "pred": "N/A", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1058, "pages": [13, 23, 50, 51, 52], "pred": "20", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1060, "pages": [6, 29, 30, 32, 51], "pred": "I.2. Uses of animals in research and testing", "input_tokens": 4083, "image_tokens": 3831}
+{"qid": 1067, "pages": [6, 31, 34, 67, 68], "pred": "Table II-6: PJM RTO Fleet-based Unit Performance", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1068, "pages": [9, 10, 12, 13, 19], "pred": "68,164,234", "input_tokens": 3923, "image_tokens": 3840}
+{"qid": 1073, "pages": [5, 6, 16, 39, 48], "pred": "12.2", "input_tokens": 3900, "image_tokens": 3795}
+{"qid": 1077, "pages": [75, 88, 91, 93, 94], "pred": "No", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 1082, "pages": [6, 40, 45, 48, 142], "pred": "['hole drilling', 'sectioning', 'strain gauges', 'X-ray diffraction', 'neutron diffraction']", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1088, "pages": [26, 46, 49, 55, 69], "pred": "267", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 1090, "pages": [15, 34, 43, 44, 49], "pred": "11", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1092, "pages": [11, 17, 32, 33, 46], "pred": "N/A", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1093, "pages": [11, 33, 51, 69, 71], "pred": "C", "input_tokens": 4017, "image_tokens": 3840}
+{"qid": 1103, "pages": [38, 39, 52, 72, 86], "pred": "To adjust the upper thread tension for all programs at once.", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 1107, "pages": [23, 25, 92, 105, 107], "pred": "['Adarsh Kumar', 'Alok Aggarwal', 'Neelu Jyoti Ahuja', 'Neeraj Chugh', 'Himanshu Chaudhary']", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 1113, "pages": [7, 9, 17, 30, 37], "pred": "No", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1134, "pages": [8, 19, 27, 46, 50], "pred": "No", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1152, "pages": [71, 73, 75, 76, 77], "pred": "C", "input_tokens": 3929, "image_tokens": 3795}
+{"qid": 1158, "pages": [36, 70, 74, 76, 78], "pred": "['200', '50']", "input_tokens": 3906, "image_tokens": 3795}
+{"qid": 1162, "pages": [42, 50, 79, 99, 115], "pred": "It produces 2-HG, which inhibits TET enzymes and leads to hypermethylation of DNA and histones, promoting tumorigenesis.", "input_tokens": 3882, "image_tokens": 3795}
+{"qid": 1165, "pages": [1, 5, 9, 58, 60], "pred": "Yes", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1171, "pages": [8, 34, 35, 36, 59], "pred": "Figure 2.3", "input_tokens": 3951, "image_tokens": 3840}
+{"qid": 1183, "pages": [31, 33, 34, 37, 48], "pred": "5.26%", "input_tokens": 3893, "image_tokens": 3795}
+{"qid": 1189, "pages": [62, 67, 68, 70, 72], "pred": "['Equity securities', 'Investments in partnerships', 'Government and public bonds', 'Special bonds', 'Financial bonds', 'Corporate bonds', 'Beneficiary certificates', 'Other securities']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 1200, "pages": [69, 71, 81, 84, 92], "pred": "['Table 10', 'Table 11', 'Table 14', 'Table 15', 'Table 26', 'Table 27']", "input_tokens": 3977, "image_tokens": 3840}
+{"qid": 1203, "pages": [5, 22, 23, 25, 27], "pred": "['EU registered breeder', 'EU non registered breeder', 'Rest of EU', 'Rest of world']", "input_tokens": 3957, "image_tokens": 3840}
+{"qid": 1205, "pages": [6, 7, 18, 19, 57], "pred": "Table 2 Maximum torque per part", "input_tokens": 3898, "image_tokens": 3795}
+{"qid": 1213, "pages": [91, 92, 93, 94, 96], "pred": "3", "input_tokens": 3929, "image_tokens": 3840}
+{"qid": 1216, "pages": [3, 7, 61, 63, 68], "pred": "10", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1229, "pages": [39, 49, 64, 74, 84], "pred": "International Conference on Startup Ventures: Technology Developments and Future Strategies", "input_tokens": 3926, "image_tokens": 3840}
+{"qid": 1235, "pages": [28, 36, 69, 70, 71], "pred": "82", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1249, "pages": [35, 36, 41, 57, 93], "pred": "US$3.6b", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 1253, "pages": [59, 64, 79, 80, 86], "pred": "['Reserve for outstanding claims', 'Unearned premium reserve', 'Reinsurance reserve']", "input_tokens": 3958, "image_tokens": 3840}
+{"qid": 1260, "pages": [9, 28, 44, 49, 50], "pred": "['III. THE PARTIAL CONTROL METHOD APPLIED ON VARIABLES']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 1262, "pages": [3, 6, 53, 55, 62], "pred": "3115", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 1269, "pages": [28, 30, 41, 45, 46], "pred": "7.4", "input_tokens": 3911, "image_tokens": 3795}
+{"qid": 1271, "pages": [10, 52, 53, 54, 55], "pred": "58", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 1277, "pages": [6, 8, 9, 14, 27], "pred": "21909", "input_tokens": 3958, "image_tokens": 3840}
+{"qid": 1285, "pages": [5, 6, 7, 8, 76], "pred": "['Figure 1 Connection Diagram for SOP16 package']", "input_tokens": 3907, "image_tokens": 3795}
+{"qid": 1287, "pages": [86, 87, 90, 103, 105], "pred": "Consolidated power, led to political instability, and established a plebiscitary dictatorship.", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1291, "pages": [39, 43, 44, 45, 47], "pred": "['4.2 Skill base of Labour Force in Limerick', '4.3 Future Skill Requirements for Limerick']", "input_tokens": 3929, "image_tokens": 3795}
+{"qid": 1319, "pages": [18, 23, 25, 28, 62], "pred": "Roll A", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1323, "pages": [20, 30, 44, 48, 52], "pred": "No", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 1343, "pages": [20, 21, 23, 28, 62], "pred": "-0.4", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 1346, "pages": [64, 78, 88, 92, 93], "pred": "4,993,663", "input_tokens": 3948, "image_tokens": 3840}
+{"qid": 1363, "pages": [10, 56, 77, 78, 79], "pred": "Yes", "input_tokens": 2381, "image_tokens": 2280}
+{"qid": 1370, "pages": [89, 91, 93, 113, 114], "pred": "Yes", "input_tokens": 3945, "image_tokens": 3840}
+{"qid": 1374, "pages": [34, 36, 37, 38, 117], "pred": "['Global Sustainable Seafood Initiative (GSSI)', 'Aquaculture Stewardship Council (ASC)', 'Global G.A.P.', 'CDP', 'FAIRR', 'World Benchmarking Alliance']", "input_tokens": 3904, "image_tokens": 3795}
+{"qid": 1376, "pages": [12, 57, 59, 60, 64], "pred": "JBoss Seam", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1379, "pages": [14, 19, 102, 118, 120], "pred": "['steepest gradient algorithm', \"Newton's method\"]", "input_tokens": 3954, "image_tokens": 3840}
+{"qid": 1393, "pages": [28, 55, 56, 57, 59], "pred": "Procurement", "input_tokens": 4064, "image_tokens": 3840}
+{"qid": 1399, "pages": [26, 31, 45, 100, 105], "pred": "['FightBack', 'HelPls', 'Safety shield']", "input_tokens": 3884, "image_tokens": 3780}
+{"qid": 1407, "pages": [42, 45, 63, 88, 91], "pred": "['Maternity', 'Sickness', 'Invalidity', 'Retirement', 'Survivorship', 'Funeral', 'Employment injury', 'Confinement fees and medical expense', 'Death Benefit', 'Disablement']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1413, "pages": [34, 45, 46, 49, 50], "pred": "['FBQS (Intact and befoiled servers)']", "input_tokens": 3970, "image_tokens": 3840}
+{"qid": 1418, "pages": [91, 92, 93, 96, 97], "pred": "1.31", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 1419, "pages": [14, 32, 42, 43, 44], "pred": "3.4", "input_tokens": 3799, "image_tokens": 3700}
+{"qid": 1426, "pages": [54, 77, 80, 81, 86], "pred": "No", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 1430, "pages": [5, 6, 9, 15, 66], "pred": "['THE FIRST STEPS', 'DEVELOPMENT']", "input_tokens": 3919, "image_tokens": 3795}
+{"qid": 1444, "pages": [2, 8, 23, 29, 30], "pred": "['Financial Statements', 'Management’s Discussion and Analysis of Financial Condition and Results of Operations', 'Quantitative and Qualitative Disclosures About Market Risk', 'Controls and Procedures']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 1447, "pages": [12, 13, 22, 23, 24], "pred": "194", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 1453, "pages": [6, 25, 32, 37, 42], "pred": "5.6", "input_tokens": 3793, "image_tokens": 3700}
+{"qid": 1461, "pages": [37, 49, 65, 77, 95], "pred": "Top 20 Directories Sorted by Disk Space", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 1467, "pages": [22, 44, 69, 70, 72], "pred": "S1100DO2", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 1483, "pages": [36, 38, 39, 40, 41], "pred": "0.727", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1495, "pages": [3, 6, 8, 76, 123], "pred": "Field Guide to Training Evaluation", "input_tokens": 4032, "image_tokens": 3840}
+{"qid": 1506, "pages": [6, 43, 44, 45, 63], "pred": "Figure 3.3", "input_tokens": 3953, "image_tokens": 3840}
+{"qid": 1514, "pages": [49, 53, 54, 66, 79], "pred": "STATEMENT OF CASH FLOWS", "input_tokens": 4001, "image_tokens": 3795}
+{"qid": 1516, "pages": [6, 78, 80, 82, 84], "pred": "B", "input_tokens": 3932, "image_tokens": 3795}
+{"qid": 1517, "pages": [9, 43, 57, 59, 61], "pred": "15000", "input_tokens": 3895, "image_tokens": 3795}
+{"qid": 1520, "pages": [5, 22, 26, 29, 57], "pred": "['Table 2']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 1541, "pages": [5, 25, 29, 31, 68], "pred": "Figure II-1: PJM RTO Capacity", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1546, "pages": [1, 3, 21, 32, 73], "pred": "KARRATHA PRIMARY TRADE AREA RETAIL & COMMERCIAL STRATEGY (2009)", "input_tokens": 4025, "image_tokens": 3795}
+{"qid": 1549, "pages": [4, 14, 15, 21, 68], "pred": "272", "input_tokens": 3885, "image_tokens": 3795}
+{"qid": 1558, "pages": [12, 22, 27, 36, 59], "pred": "Coordination and Cooperation", "input_tokens": 4150, "image_tokens": 3840}
+{"qid": 1566, "pages": [3, 9, 28, 102, 107], "pred": "['How Central Europe lost its right to housing, and how to get it back', 'Inequalities, discrimination, racism', 'The social life of credit', 'Bratislava. A city with no apartments that has decided to address the housing crisis']", "input_tokens": 4045, "image_tokens": 3920}
+{"qid": 1567, "pages": [14, 19, 33, 88, 89], "pred": "Sock Monkeys", "input_tokens": 3876, "image_tokens": 3780}
+{"qid": 1576, "pages": [22, 23, 37, 49, 50], "pred": "['EUROPA']", "input_tokens": 3848, "image_tokens": 3740}
+{"qid": 1578, "pages": [33, 35, 36, 37, 42], "pred": "14.4", "input_tokens": 3950, "image_tokens": 3840}
+{"qid": 1592, "pages": [7, 32, 34, 37, 84], "pred": "['Table 1', 'Table 2', 'Table 4']", "input_tokens": 3981, "image_tokens": 3840}
+{"qid": 1601, "pages": [31, 37, 39, 50, 51], "pred": "4", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 1620, "pages": [48, 49, 50, 54, 55], "pred": "['Community Center building', 'pool', 'Entry driveway', 'Winchester Mystery House tank house', 'Typical internal street in mobile home park']", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1649, "pages": [9, 11, 24, 25, 59], "pred": "2003-2012", "input_tokens": 3938, "image_tokens": 3840}
+{"qid": 1654, "pages": [12, 92, 111, 116, 119], "pred": "500", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1656, "pages": [42, 47, 50, 100, 105], "pred": "No", "input_tokens": 3946, "image_tokens": 3840}
+{"qid": 1659, "pages": [26, 33, 39, 44, 69], "pred": "34", "input_tokens": 3813, "image_tokens": 3700}
+{"qid": 1666, "pages": [60, 63, 64, 68, 69], "pred": "No", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 1670, "pages": [40, 48, 55, 78, 79], "pred": "7.3.7 TRAC", "input_tokens": 4009, "image_tokens": 3795}
+{"qid": 1674, "pages": [18, 22, 31, 39, 48], "pred": "(B). DWC/N0107", "input_tokens": 3978, "image_tokens": 3840}
+{"qid": 1695, "pages": [20, 49, 52, 59, 60], "pred": "75", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 1702, "pages": [46, 47, 49, 53, 59], "pred": "Yes", "input_tokens": 3889, "image_tokens": 3795}
+{"qid": 1704, "pages": [1, 5, 10, 22, 52], "pred": "3", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 1714, "pages": [16, 17, 35, 36, 39], "pred": "['{1,2,3,4}']", "input_tokens": 3943, "image_tokens": 3840}
+{"qid": 1716, "pages": [25, 29, 30, 38, 40], "pred": "0.1", "input_tokens": 3900, "image_tokens": 3795}
+{"qid": 1718, "pages": [38, 42, 45, 47, 62], "pred": "Gian Biserni", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 1721, "pages": [82, 85, 91, 101, 102], "pred": "['Furet', 'David Bell', 'Hegel']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1741, "pages": [12, 14, 19, 20, 21], "pred": "['7', '19', '32']", "input_tokens": 3955, "image_tokens": 3840}
+{"qid": 1745, "pages": [3, 8, 23, 27, 59], "pred": "Training", "input_tokens": 4072, "image_tokens": 3840}
+{"qid": 1750, "pages": [22, 23, 26, 54, 55], "pred": "RACECOURSES", "input_tokens": 4075, "image_tokens": 3795}
+{"qid": 1753, "pages": [8, 14, 17, 18, 40], "pred": "['Maekelawi', 'Jail Ogaden']", "input_tokens": 3947, "image_tokens": 3840}
+{"qid": 1775, "pages": [19, 20, 27, 30, 87], "pred": "['genetic engineering', 'bioinformatics', 'brain interfaces', 'pharmaceuticals']", "input_tokens": 3896, "image_tokens": 3795}
+{"qid": 1784, "pages": [36, 55, 56, 57, 58], "pred": "No", "input_tokens": 3907, "image_tokens": 3795}
+{"qid": 1790, "pages": [2, 8, 64, 66, 68], "pred": "['February 22nd through February 25th', 'February 28th through March 4th of 2018']", "input_tokens": 3942, "image_tokens": 3840}
+{"qid": 1793, "pages": [54, 55, 82, 91, 94], "pred": "Yes", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 1796, "pages": [11, 12, 32, 41, 45], "pred": "0.5", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1810, "pages": [71, 76, 79, 80, 92], "pred": "Yes", "input_tokens": 3935, "image_tokens": 3840}
+{"qid": 1812, "pages": [11, 16, 21, 22, 23], "pred": "44.5", "input_tokens": 3891, "image_tokens": 3795}
+{"qid": 1820, "pages": [49, 53, 70, 82, 85], "pred": "$3,823 thousand", "input_tokens": 3936, "image_tokens": 3840}
+{"qid": 1821, "pages": [53, 54, 55, 86, 87], "pred": "['Table 1']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 1827, "pages": [6, 28, 29, 30, 32], "pred": "IV.2.1.1. Main categories of scientific purposes", "input_tokens": 4104, "image_tokens": 3840}
+{"qid": 1828, "pages": [5, 10, 31, 39, 67], "pred": "3288", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 1834, "pages": [47, 48, 49, 50, 53], "pred": "['William Anderson', 'Alvaro Cardenas', 'Lunjin Chen', 'Gregory Dussor', 'Robert Gregg', 'Kevin Hamlen', 'Seth Hays', 'Rashaunda Henderson', 'Majid Minary', 'Theodore Price', 'Mihaela Stefan']", "input_tokens": 3820, "image_tokens": 3700}
+{"qid": 1838, "pages": [1, 15, 19, 69, 97], "pred": "C", "input_tokens": 3944, "image_tokens": 3795}
+{"qid": 1844, "pages": [60, 62, 66, 69, 81], "pred": "No", "input_tokens": 3890, "image_tokens": 3795}
+{"qid": 1848, "pages": [2, 19, 20, 23, 24], "pred": "['Review of Last Lecture (1/3)']", "input_tokens": 3969, "image_tokens": 3840}
+{"qid": 1851, "pages": [50, 52, 53, 54, 55], "pred": "['Reports Evaluated (1/9)', 'Reports Evaluated (2/9)', 'Reports Evaluated (3/9)', 'Reports Evaluated (4/9)']", "input_tokens": 3823, "image_tokens": 3700}
+{"qid": 1853, "pages": [48, 49, 51, 52, 54], "pred": "['Table 11: Accuracy GPU Sampler vs NVprof, Rodinia BFS', 'Table 13: NVprof/GPU Sampler Event Groups']", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 1871, "pages": [3, 4, 10, 33, 37], "pred": "['Osterzeit in der Alten Post', 'Sommerzeit in der Alten Post']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 1874, "pages": [56, 57, 58, 59, 60], "pred": "['Basic research', 'Translational and applied research']", "input_tokens": 3903, "image_tokens": 3795}
+{"qid": 1900, "pages": [28, 29, 30, 34, 50], "pred": "Yes", "input_tokens": 3888, "image_tokens": 3795}
+{"qid": 1912, "pages": [2, 14, 18, 19, 20], "pred": "1.7 Supply block", "input_tokens": 4035, "image_tokens": 3795}
+{"qid": 1919, "pages": [97, 98, 103, 111, 113], "pred": "3", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 1925, "pages": [32, 39, 41, 42, 44], "pred": "$0 - $50", "input_tokens": 3937, "image_tokens": 3840}
+{"qid": 1939, "pages": [6, 7, 11, 24, 27], "pred": "20 m and 50 m", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 1940, "pages": [18, 46, 68, 70, 71], "pred": "3049", "input_tokens": 3939, "image_tokens": 3840}
+{"qid": 1947, "pages": [10, 97, 99, 100, 102], "pred": "['Wilma Mankiller', 'Gwendolyn Mink', 'Marysa Navarro', 'Barbara Smith', 'Gloria Steinem']", "input_tokens": 3949, "image_tokens": 3840}
+{"qid": 1952, "pages": [11, 22, 34, 37, 50], "pred": "['Building Competency in Tribal Engagement']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 1953, "pages": [18, 22, 55, 61, 70], "pred": "['Tillage', 'Grassland', 'Landfill capping', 'Landscaping', 'Garden centre', 'Amateur gardening', 'Use in peat products']", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 1961, "pages": [41, 64, 74, 77, 103], "pred": "Representatives of City of Atwater and Professional", "input_tokens": 3930, "image_tokens": 3840}
+{"qid": 1972, "pages": [20, 29, 47, 51, 59], "pred": "100.00 plus cap and shirt", "input_tokens": 3933, "image_tokens": 3840}
+{"qid": 1974, "pages": [19, 20, 43, 45, 53], "pred": "['Senior String Division Repertoire', 'SENIOR STRING DIVISION REPERTOIRE', 'SENIOR WIND DIVISION REPERTOIRE']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 1978, "pages": [4, 7, 42, 55, 56], "pred": "['Support Increased Healthy Food Availability and Access through Innovation']", "input_tokens": 3959, "image_tokens": 3840}
+{"qid": 1980, "pages": [5, 27, 29, 30, 85], "pred": "low-wage workers", "input_tokens": 3941, "image_tokens": 3840}
+{"qid": 2019, "pages": [10, 22, 26, 47, 71], "pred": "100", "input_tokens": 3892, "image_tokens": 3795}
+{"qid": 2022, "pages": [1, 2, 38, 53, 54], "pred": "yes", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 2023, "pages": [2, 4, 5, 18, 31], "pred": "['CORE WINE PAIRING']", "input_tokens": 3917, "image_tokens": 3795}
+{"qid": 2025, "pages": [2, 14, 15, 64, 72], "pred": "10 years", "input_tokens": 3931, "image_tokens": 3840}
+{"qid": 2026, "pages": [24, 51, 106, 120, 121], "pred": "Page 120 and Page 121", "input_tokens": 4085, "image_tokens": 3840}
+{"qid": 2034, "pages": [5, 8, 15, 20, 35], "pred": "Table 3", "input_tokens": 3902, "image_tokens": 3795}
+{"qid": 2035, "pages": [34, 36, 99, 100, 103], "pred": "Culture needs public and private investment", "input_tokens": 4046, "image_tokens": 3795}
+{"qid": 2038, "pages": [42, 55, 56, 59, 68], "pred": "['Jan - 31', 'Jan - 06', 'Jan - 21']", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 2041, "pages": [8, 29, 37, 38, 94], "pred": "B", "input_tokens": 3998, "image_tokens": 3840}
+{"qid": 2044, "pages": [17, 39, 43, 44, 45], "pred": "schools where the majority are 'white-collar'", "input_tokens": 3952, "image_tokens": 3840}
+{"qid": 2046, "pages": [11, 22, 25, 41, 43], "pred": "A", "input_tokens": 4015, "image_tokens": 3840}
+{"qid": 2059, "pages": [15, 21, 22, 27, 29], "pred": "No", "input_tokens": 3897, "image_tokens": 3795}
+{"qid": 2061, "pages": [56, 61, 114, 118, 132], "pred": "['It is difficult to attract fathers to attend these classes', 'There is often a high attrition rate among the men']", "input_tokens": 3913, "image_tokens": 3795}
+{"qid": 2065, "pages": [11, 23, 24, 39, 45], "pred": "35.2", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 2079, "pages": [4, 6, 25, 27, 28], "pred": "['Section 3: Cause of death/findings summary tables', '3.1 Cause of death; direct anthropogenic versus other causes of death']", "input_tokens": 3921, "image_tokens": 3795}
+{"qid": 2087, "pages": [42, 44, 45, 46, 78], "pred": "['Low Gradient, Cold, Headwaters & Creeks', 'Low Gradient, Cool, Headwaters & Creeks', 'Low Gradient, Warm, Headwaters & Creeks', 'Moderate Gradient, Cold, Headwaters & Creeks', 'Moderate Gradient, Cool, Headwaters & Creeks', 'Moderate Gradient, Warm, Headwaters & Creeks', 'High Gradient, Cold, Headwaters & Creeks', 'High Gradient, Cool, Headwaters &", "input_tokens": 3940, "image_tokens": 3840}
+{"qid": 2089, "pages": [6, 12, 22, 25, 43], "pred": "0.080", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 2091, "pages": [2, 3, 6, 9, 117], "pred": "['How Central Europe lost its right to housing, and how to get it back', 'Empty agora. Housing constellations of the Third Polish Republic', 'From tower blocks to tower blocks', 'Restitution, re-privatization, deregulation.', 'Town for sale', 'Farewell to TBS?', 'People will take to the streets', 'Denial syndrome', 'The social life of credit', 'Non-housing', 'The need for new modern", "input_tokens": 4039, "image_tokens": 3920}
+{"qid": 2097, "pages": [28, 93, 106, 108, 126], "pred": "57.4", "input_tokens": 3934, "image_tokens": 3840}
+{"qid": 2114, "pages": [8, 35, 36, 49, 61], "pred": "8", "input_tokens": 3883, "image_tokens": 3795}
+{"qid": 2118, "pages": [31, 58, 59, 60, 61], "pred": "51", "input_tokens": 4022, "image_tokens": 3910}
+{"qid": 2124, "pages": [5, 22, 26, 27, 48], "pred": "['Table 2']", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 2134, "pages": [7, 43, 45, 60, 61], "pred": "Table 3.1: Some parameters of 87Rb D2 transition", "input_tokens": 3975, "image_tokens": 3840}
+{"qid": 2140, "pages": [35, 36, 76, 77, 78], "pred": "Apple/Microsoft", "input_tokens": 4054, "image_tokens": 3795}
+{"qid": 2153, "pages": [22, 29, 32, 49, 51], "pred": "['The method we use', 'The method we use', 'Methods', 'Methods']", "input_tokens": 3922, "image_tokens": 3795}
+{"qid": 2167, "pages": [15, 23, 44, 45, 49], "pred": "['(c) Option holdings of Key Management Personnel', '(d) Shareholdings of Key Management Personnel', '(e) Other transactions and balances with Key Management personnel']", "input_tokens": 3911, "image_tokens": 3795}
+{"qid": 2177, "pages": [6, 21, 22, 24, 25], "pred": "In-place Rent Versus Estimated Market Rent", "input_tokens": 3944, "image_tokens": 3840}
+{"qid": 2178, "pages": [4, 12, 49, 50, 72], "pred": "0", "input_tokens": 3968, "image_tokens": 3840}
+{"qid": 2182, "pages": [8, 53, 54, 86, 87], "pred": "['Table 1']", "input_tokens": 3967, "image_tokens": 3840}
+{"qid": 2184, "pages": [7, 36, 38, 82, 83], "pred": "['Animal Diseases and Disorders', 'Human Cancer', 'Human Nervous and Mental Disorders', 'Human Infectious Disorders']", "input_tokens": 3943, "image_tokens": 3831}
+{"qid": 2188, "pages": [10, 47, 74, 75, 76], "pred": "8.23", "input_tokens": 2374, "image_tokens": 2280}
+{"qid": 2201, "pages": [16, 64, 67, 100, 104], "pred": "['Family Relationship Centre Broadmeadows', 'Federal Magistrates Court component of the “Dandenong Project”', 'The Family Relationship Centre Broadmeadows']", "input_tokens": 3914, "image_tokens": 3795}
+{"qid": 2211, "pages": [39, 41, 72, 86, 87], "pred": "2306B", "input_tokens": 3897, "image_tokens": 3795}
+{"qid": 2213, "pages": [43, 44, 46, 47, 50], "pred": "Section 7", "input_tokens": 3894, "image_tokens": 3795}
+{"qid": 2229, "pages": [27, 35, 36, 46, 59], "pred": "Chess-player", "input_tokens": 3827, "image_tokens": 3740}
+{"qid": 2233, "pages": [5, 7, 9, 16, 17], "pred": "0.05", "input_tokens": 3881, "image_tokens": 3795}
+{"qid": 2253, "pages": [2, 16, 29, 48, 51], "pred": "['TRACKING BODHIDHARMA', 'A BOOK OF SILENCE', 'FROM THE MONASTERY TO THE WORLD', 'TRACKS ALONG THE LEFT COAST', 'AND YOUR DAUGHTERS SHALL PROPHESY']", "input_tokens": 3958, "image_tokens": 3840}
+{"qid": 2256, "pages": [69, 71, 90, 91, 92], "pred": "['Table 10', 'Table 11', 'Table 14', 'Table 15', 'Table 22', 'Table 23', 'Table 24', 'Table 25', 'Table 26', 'Table 27']", "input_tokens": 3975, "image_tokens": 3840}
+{"qid": 2263, "pages": [15, 17, 23, 24, 32], "pred": "['EP 1650', 'EP 1651']", "input_tokens": 3840, "image_tokens": 3740}
+{"qid": 2265, "pages": [42, 66, 67, 68, 87], "pred": "216", "input_tokens": 3928, "image_tokens": 3840}
+{"qid": 2285, "pages": [5, 56, 60, 65, 66], "pred": "No", "input_tokens": 3903, "image_tokens": 3795}
+{"qid": 2287, "pages": [5, 10, 11, 39, 69], "pred": "5126", "input_tokens": 3887, "image_tokens": 3795}
+{"qid": 2295, "pages": [30, 58, 68, 70, 71], "pred": "510", "input_tokens": 3962, "image_tokens": 3840}
+{"qid": 2301, "pages": [22, 23, 24, 25, 46], "pred": "['Scope', 'Performance Criteria(PC) w.r.t. the Scope']", "input_tokens": 3966, "image_tokens": 3840}
+{"qid": 2315, "pages": [4, 5, 18, 29, 30], "pred": "NOTES TO FINANCIAL STATEMENTS", "input_tokens": 4014, "image_tokens": 3780}
+{"qid": 2316, "pages": [11, 14, 43, 45, 107], "pred": "4", "input_tokens": 3932, "image_tokens": 3840}
+{"qid": 2317, "pages": [26, 53, 62, 75, 92], "pred": "(B) Form 402: 72 hours; Form 403: 15 days", "input_tokens": 4053, "image_tokens": 3840}
