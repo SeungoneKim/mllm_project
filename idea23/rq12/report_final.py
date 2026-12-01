@@ -1,6 +1,6 @@
 """Final report tables and headline statistics (CPU), recomputed from the committed outputs only.
 
-  python rq12/report_final.py      writes rq12/out/final_tables.md and out/tables/tab_final_{ladder,matched}.tex
+  python rq12/report_final.py      writes rq12/out/final_tables.md and out/tables/tab_final_ladder.tex
 
 Unlike the other rq12 reports this needs no element cache. It reads the stored selections
 (out*/<version>/selections.jsonl and the reader page sets out*/rq12_<version>/selections.jsonl), the cached reader
@@ -52,7 +52,10 @@ LADDER = [
     ("final", "+ page text channel", {"mmlb": ("v2_page_fix_pt", BEST)}),
     ("final", "+ table-aware candidates", {"mmlb": ("v2_page_tab_nr", BEST), "longdocurl": ("v2_page_tab_nr", BEST)}),
     ("final", "+ hybrid candidates", {"mmlb": (FINAL, BEST), "longdocurl": (FINAL, BEST)}),
+    # selectors on the final configuration's scores and facts (RQ2: only the selection rule differs from the row above)
     ("ref", "Matched top-$k$", {"mmlb": (FINAL, "topk"), "longdocurl": (FINAL, "topk")}),
+    ("ref", "Coverage over needs", {"mmlb": (FINAL, "coverage"), "longdocurl": (FINAL, "coverage")}),
+    ("ref", "Facts, ranked independently", {"mmlb": (FINAL, "rq_ind_full"), "longdocurl": (FINAL, "rq_ind_full")}),
     ("ref", "Gold pages", {"mmlb": (FINAL, "gold"), "longdocurl": (FINAL, "gold")}),
 ]
 
@@ -275,7 +278,7 @@ def main():
     lines += ["", *missed_by_form(B["mmlb"]), "", *lost_stage()]
     (HERE / "out" / "final_tables.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
-    latex(lad, mat)
+    latex(lad)
 
 
 FORM_ROWS = [("Top-$k$ (M3DocRAG)", "v0", "topk"), ("Top-$k$, page text channel", FINAL, "topk"),
@@ -323,9 +326,9 @@ def lost_stage():
     return out
 
 
-def latex(lad, mat):
-    """The two tables of the final report: the retrieval ladder and the matched selectors (tabular only; the report
-    wraps them in its own table environment and caption)."""
+def latex(lad):
+    """The final report's table (tabular only; the report wraps it in its own table environment and caption): the
+    retrieval ladder, then the selectors that share the final configuration's scores and facts."""
     tab = IDEA23 / "out" / "tables"
     head = ("\\begin{tabular}{@{}lrrrrrr@{}}\n\\toprule\n"
             "& \\multicolumn{4}{c}{MMLongBench-Doc} & \\multicolumn{2}{c}{LongDocURL} \\\\\n"
@@ -335,23 +338,12 @@ def latex(lad, mat):
     for r in lad:
         if r["stage"] == "final" and r["label"].startswith("whole pages"):
             rows += ["\\midrule", "\\multicolumn{7}{@{}l}{\\emph{Final, each row adds one change}} \\\\"]
-        if r["stage"] == "ref" and r["label"].startswith("Matched"):
+        if r["stage"] == "ref" and r["label"].startswith(("Matched", "Gold")):
             rows.append("\\midrule")
         rows.append(" & ".join([r["label"]] + [fmt(r.get(k)) for k in (
             "mmlb_multi", "mmlb_test", "mmlb_single", "mmlb_32B-R", "longdocurl_multi", "longdocurl_8B-R")])
             + " \\\\")
     (tab / "tab_final_ladder.tex").write_text(head + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
-    rows = ["Pages & C@5 & 8B-R & 32B-R & C@5 & 8B-R \\\\", "\\midrule"]
-    for label, m in MATCHED:
-        a, b = mat[("mmlb", m)], mat[("longdocurl", m)]
-        rows.append(" & ".join([label] + [fmt(x) for x in (a["multi"], a["8B-R"], a["32B-R"], b["multi"],
-                                                           b["8B-R"])]) + " \\\\")
-        if m == "rq_cov_full":
-            rows.append("\\midrule")
-    (tab / "tab_final_matched.tex").write_text(
-        "\\begin{tabular}{@{}lrrrrr@{}}\n\\toprule\n"
-        "& \\multicolumn{3}{c}{MMLongBench-Doc} & \\multicolumn{2}{c}{LongDocURL} \\\\\n"
-        "\\cmidrule(lr){2-4}\\cmidrule(l){5-6}\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
 if __name__ == "__main__":

@@ -223,7 +223,7 @@ The index steps (segmentation and page embeddings) were not timed cleanly, becau
 `rq12/report_final.py` recomputes the final report's tables and a fixed list of headline comparisons from the
 committed outputs only (stored selections, cached reader answers, and the question files of both benchmarks), with an
 exact McNemar test, a 95% interval from a bootstrap over documents and a Holm correction over the ten comparisons. It
-writes `rq12/out/final_tables.md` and `out/tables/tab_final_{ladder,matched}.tex`. On LongDocURL it needs only
+writes `rq12/out/final_tables.md` and `out/tables/tab_final_ladder.tex`. On LongDocURL it needs only
 `LongDocURL_public.jsonl` (from `dengchao/LongDocURL` on Hugging Face) in `LDU_DIR`, not the PDFs. Every number it
 prints matches the earlier tables.
 

@@ -18,6 +18,8 @@ Multi-page complete@5 (%) unless marked; accuracy is the share of multi-page que
 | final | + table-aware candidates | 64.5 | 63.1 | 90.9 | -- | 42.6 | 50.0 | 44.8 | 93.9 | 61.7 | 62.6 |
 | final | + hybrid candidates | 65.2 | 63.6 | 90.5 | -- | 43.2 | 49.4 | 47.4 | 94.4 | 61.9 | 62.7 |
 | ref | Matched top-$k$ | 53.5 | 52.3 | 87.4 | 24.2 | 37.4 | 44.2 | 42.9 | 92.6 | 60.5 | 61.4 |
+| ref | Coverage over needs | 55.5 | 54.2 | 87.6 | -- | 37.7 | 45.8 | 43.1 | 92.6 | -- | -- |
+| ref | Facts, ranked independently | 65.5 | 64.0 | 90.7 | -- | 42.3 | 49.7 | 47.7 | 94.4 | 61.9 | 63.3 |
 | ref | Gold pages | 100 | 100 | 100 | 32.9 | 51.3 | 56.5 | 100 | 100 | 69.1 | 68.4 |
 
 ## Matched selectors on v2_page_hyb (k = 5)
